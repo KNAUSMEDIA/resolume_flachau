@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "actualCompanionHoldRelease": true,
+  "fxPageEntryAndReturn": true,
+  "bpmBypassAlternates": true,
+  "staleReleaseProtected": true,
+  "softPulseRelease": true,
+  "imagLiveTest": "Notfallmeldung sperrt IMAG; unverändert erhalten",
+  "mediaPlaybackUnchanged": true,
+  "deckUnchanged": true,
+  "allStrobesOff": true
+}

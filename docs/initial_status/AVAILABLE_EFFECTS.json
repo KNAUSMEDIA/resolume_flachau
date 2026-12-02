@@ -1,0 +1,1714 @@
+{
+  "schema_version": 1,
+  "inventory_type": "resolume_effects",
+  "audit": {
+    "observed_at": "2026-11-30T16:46:41+01:00",
+    "timezone": "Europe/Vienna",
+    "product": {
+      "name": "Arena",
+      "major": 7,
+      "minor": 29,
+      "micro": 0,
+      "revision": 33052
+    },
+    "composition": {
+      "name": "Flachau_2026",
+      "width": 3840.0,
+      "height": 2160.0,
+      "framerate_setting": 50.0,
+      "bpm": 120.0,
+      "transport": "Stop",
+      "layer_count": 3,
+      "group_count": 0,
+      "column_count_active_deck": 9,
+      "decks": [
+        {
+          "id": 1796053320252,
+          "name": "empty",
+          "active": true,
+          "closed": false
+        },
+        {
+          "id": 1796053320258,
+          "name": "empty",
+          "active": false,
+          "closed": false
+        },
+        {
+          "id": 1796053320264,
+          "name": "empty",
+          "active": false,
+          "closed": false
+        }
+      ]
+    },
+    "api_base_url": "http://127.0.0.1:8080/api/v1",
+    "api_listener": "127.0.0.1:8080",
+    "http_status": 200,
+    "local_openapi_schema": "/Applications/Resolume Arena/rest/docs/swagger.yaml",
+    "local_openapi_schema_sha256": "101477c0b54f61451732e7a4f7174b2f1314a81fbbd3f847c66621bff211b64a",
+    "composition_modified_by_audit": false,
+    "limitations": [
+      "Inventar der aktuellen Installation, keine Funktions- oder Lastfreigabe.",
+      "Parameterbereiche von Instanzen wurden nicht durch Laden/Anlegen getestet.",
+      "Preset-Metadaten sind keine Bestätigung eines verfügbaren Apply-/Save-Befehls.",
+      "Capture-Enumeration belegt kein laufendes Signal und keine unterstützten Capture-Modi."
+    ]
+  },
+  "provenance": {
+    "primary": "GET /effects",
+    "cross_check": "MCP catalog action=effects verbose=false",
+    "raw_response_preserved": true
+  },
+  "counts": {
+    "video": 115,
+    "audio": 6,
+    "video_by_category": {
+      "Video Effects": 114,
+      "Wire Effects": 1
+    }
+  },
+  "video_effect_names": [
+    "Acuarela",
+    "Add Subtract",
+    "Auto Mask",
+    "Background Removal",
+    "Bendoscope",
+    "Bloom",
+    "Blow",
+    "Blur",
+    "Bright.Contrast",
+    "CRT",
+    "ChromaKey",
+    "Circles",
+    "Color Pass",
+    "Colorize",
+    "Crop",
+    "Cube Tiles",
+    "Delay RGB",
+    "Depth Blur",
+    "Depth Displace",
+    "Depth Estimation",
+    "Depth Field",
+    "Depth Pixelation",
+    "Depth Shift",
+    "Dilate",
+    "Displace",
+    "Distortion",
+    "Dither",
+    "Dot Screen",
+    "Drop Shadow",
+    "Edge Detection",
+    "Exposure",
+    "Fish Eye",
+    "Flip",
+    "Fragment",
+    "Freeze",
+    "Goo",
+    "Grid",
+    "Grid Cloner",
+    "Hatched",
+    "Heat",
+    "Hue Rotate",
+    "Infinite Zoom",
+    "Invert RGB",
+    "Iterate",
+    "Kaleidoscope",
+    "Keystone",
+    "Keystone Crop",
+    "Keystone Mask",
+    "Kuwahara",
+    "LUT",
+    "Levels",
+    "Linear Cloner",
+    "LoRez",
+    "Mask",
+    "Meta Shape",
+    "Mirror",
+    "Mirror Quad",
+    "Noisy",
+    "Particle System",
+    "Pixel Blur",
+    "Pixel High Pass",
+    "Point Grid",
+    "PolarKaleido",
+    "Polkadot",
+    "Posterize",
+    "Radar",
+    "Radial Cloner",
+    "RadialBlur",
+    "Raster",
+    "Recolor",
+    "Reveal",
+    "Ripples",
+    "Saturation",
+    "SearchLight",
+    "Shape Mask",
+    "Shaper",
+    "Sharpen",
+    "Shift Glitch",
+    "Shift RGB",
+    "Slice Delay",
+    "Slice Frame",
+    "Slice Transform",
+    "Slide",
+    "Snow",
+    "Snowy",
+    "Solid Color",
+    "Sparkles",
+    "Sphere",
+    "Static",
+    "Stingy Sphere",
+    "Stop Motion",
+    "Stripper",
+    "Strobe",
+    "Strokes",
+    "Suckr",
+    "Terrain",
+    "Text Animator",
+    "Text Block",
+    "Threshold",
+    "Tile",
+    "Tilt Shift",
+    "Tint",
+    "Trails",
+    "Transform",
+    "Triangulate",
+    "Tunnel",
+    "Twisted",
+    "Twitch",
+    "UV Map",
+    "Vibrance",
+    "VideoWall",
+    "Vignette",
+    "WarpSpeed",
+    "Wave Warp",
+    "vlc"
+  ],
+  "audio_effect_names": [
+    " Bitcrusher",
+    " Distortion",
+    " EQ",
+    " Flanger",
+    " High-Pass",
+    " Low-Pass"
+  ],
+  "planned_recipes_not_built": [
+    {
+      "name": "Camera Clean",
+      "effects": [
+        "Transform",
+        "Levels",
+        "Saturation"
+      ],
+      "notes": "Levels/Saturation optional, neutral und am realen Output testen."
+    },
+    {
+      "name": "Camera Mono",
+      "effects": [
+        "Saturation",
+        "Levels"
+      ]
+    },
+    {
+      "name": "Camera Echo",
+      "effects": [
+        "Trails",
+        "Colorize"
+      ],
+      "notes": "Colorize optional; Trails Feedback und alpha/luma-Verhalten testen."
+    },
+    {
+      "name": "Camera Prism",
+      "effects": [
+        "Mirror",
+        "Kaleidoscope",
+        "Colorize"
+      ]
+    },
+    {
+      "name": "Camera Glitch",
+      "effects": [
+        "Shift RGB",
+        "Shift Glitch",
+        "Stop Motion"
+      ]
+    },
+    {
+      "name": "Camera Freeze",
+      "effects": [
+        "Freeze"
+      ],
+      "observed_catalog_parameters": [
+        "Black BG",
+        "Frozen solid",
+        "X",
+        "Y"
+      ]
+    },
+    {
+      "name": "Content Geometry",
+      "effects": [
+        "Mirror",
+        "Tile",
+        "Bloom"
+      ],
+      "notes": "Mirror oder Tile; nach Source Shaper, Rings oder Lines."
+    },
+    {
+      "name": "Content Organic",
+      "effects": [
+        "Colorize",
+        "Trails"
+      ]
+    }
+  ],
+  "raw_api_response": {
+    "audio": [
+      {
+        "idstring": "Resolume Bitcrusher",
+        "name": " Bitcrusher",
+        "description": "Resolume Bitcrusher",
+        "category": "Audio Effects",
+        "presets": []
+      },
+      {
+        "idstring": "Resolume Distortion",
+        "name": " Distortion",
+        "description": "Resolume Distortion",
+        "category": "Audio Effects",
+        "presets": []
+      },
+      {
+        "idstring": "Resolume EQ",
+        "name": " EQ",
+        "description": "Resolume EQ-3",
+        "category": "Audio Effects",
+        "presets": []
+      },
+      {
+        "idstring": "Resolume Flanger",
+        "name": " Flanger",
+        "description": "Resolume Flanger",
+        "category": "Audio Effects",
+        "presets": []
+      },
+      {
+        "idstring": "Resolume High-Pass",
+        "name": " High-Pass",
+        "description": "Resolume High-Pass",
+        "category": "Audio Effects",
+        "presets": []
+      },
+      {
+        "idstring": "Resolume Low-Pass",
+        "name": " Low-Pass",
+        "description": "Resolume Low-Pass",
+        "category": "Audio Effects",
+        "presets": []
+      }
+    ],
+    "video": [
+      {
+        "idstring": "c_c7106a57-878e-429a-ae83-313d07e6d943",
+        "name": "Acuarela",
+        "description": "Turns your content into watery smoke. Smoooooke on the waaaaater!",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A101",
+        "name": "Add Subtract",
+        "description": "Manipulate the RGB channels of the clip by adding or subtracting to/from each individual channel.",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188717,
+            "name": "Blue"
+          },
+          {
+            "id": 1796053188718,
+            "name": "Green"
+          },
+          {
+            "id": 1796053188719,
+            "name": "Red"
+          }
+        ]
+      },
+      {
+        "idstring": "A120",
+        "name": "Auto Mask",
+        "description": "Creates alpha channel based on luminance or a color channel. This is very useful to get rid of black backgrounds in your content.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "c_0b5fa671-c810-401a-ba3e-cf97112ac1aa",
+        "name": "Background Removal",
+        "description": "Tip! Place before Transform: AI works best at native resolution.\nUses a human segmentation model to separate the subject from the background. It has options to output the mask, invert, smooth edges and filter the mask boundaries.\n\n",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053192841,
+            "name": "Light-Weight"
+          },
+          {
+            "id": 1796053192842,
+            "name": "Low-Light"
+          },
+          {
+            "id": 1796053192843,
+            "name": "Moving Subject"
+          },
+          {
+            "id": 1796053192844,
+            "name": "Multiple Subjects"
+          },
+          {
+            "id": 1796053192845,
+            "name": "Music Video"
+          },
+          {
+            "id": 1796053192846,
+            "name": "Static Subject"
+          },
+          {
+            "id": 1796053192847,
+            "name": "Webcam"
+          }
+        ]
+      },
+      {
+        "idstring": "A124",
+        "name": "Bendoscope",
+        "description": "Bend over and relax",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "6980402605",
+        "name": "Bloom",
+        "description": "Makes the bright parts of an image glow and spread light around. Great for neon effects, glowing bits or hazy looks. GPU Intensive!",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A139",
+        "name": "Blow",
+        "description": "Smear parts of image",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188720,
+            "name": "Solid"
+          },
+          {
+            "id": 1796053188721,
+            "name": "Bright Lines"
+          }
+        ]
+      },
+      {
+        "idstring": "A140",
+        "name": "Blur",
+        "description": "Blurs the image",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A102",
+        "name": "Bright.Contrast",
+        "description": "Adjust Brightness and Contrast",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "c_be77e0d5-1404-4399-b8ae-7cdd64cba5ab",
+        "name": "CRT",
+        "description": "Mimics old Cathode Ray Tube screens.\n\nWorks by squeezing the input texture into an \"emulated\" CRT resolution space, using 1 pixel to light up 1 R,G,B triad. Light emission is faked by a simple blur in that emulated low-res space.\n\nGreetings to Matze <3",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053192848,
+            "name": "Big Beautiful Beams"
+          },
+          {
+            "id": 1796053192849,
+            "name": "Big Grid Energy"
+          },
+          {
+            "id": 1796053192850,
+            "name": "Bit of a Grid"
+          },
+          {
+            "id": 1796053192851,
+            "name": "Jagged Lines"
+          },
+          {
+            "id": 1796053192852,
+            "name": "Mind the Gap"
+          },
+          {
+            "id": 1796053192853,
+            "name": "Red-Green Lensch Flare"
+          },
+          {
+            "id": 1796053192854,
+            "name": "Scanlines Horizontal"
+          },
+          {
+            "id": 1796053192855,
+            "name": "Scanlines Vertical"
+          },
+          {
+            "id": 1796053192856,
+            "name": "Trinitron"
+          }
+        ]
+      },
+      {
+        "idstring": "RhCk",
+        "name": "ChromaKey",
+        "description": "Keys out a certain color",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A125",
+        "name": "Circles",
+        "description": "Creates circles of colors based on the content.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A143",
+        "name": "Color Pass",
+        "description": "Filters out a range of colors, makes them greyscale",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A103",
+        "name": "Colorize",
+        "description": "Applies a color filter to the content which is either a single color or based on a palette.",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188722,
+            "name": "Blue"
+          },
+          {
+            "id": 1796053188723,
+            "name": "Pink"
+          },
+          {
+            "id": 1796053188724,
+            "name": "Rainbow Palette"
+          }
+        ]
+      },
+      {
+        "idstring": "A166",
+        "name": "Crop",
+        "description": "Crops the content using pixel values. The cropped output can be inverted to create a frame look.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A117",
+        "name": "Cube Tiles",
+        "description": "Creates cube and uses the tiled content to fill its sides.",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188725,
+            "name": "Rotation"
+          },
+          {
+            "id": 1796053188726,
+            "name": "Inside Cube"
+          },
+          {
+            "id": 1796053188727,
+            "name": "Complex"
+          },
+          {
+            "id": 1796053188728,
+            "name": "Slow Rotate"
+          },
+          {
+            "id": 1796053188729,
+            "name": "Nauseating"
+          },
+          {
+            "id": 1796053188730,
+            "name": "Closeup"
+          },
+          {
+            "id": 1796053188731,
+            "name": "Tiles"
+          }
+        ]
+      },
+      {
+        "idstring": "A152",
+        "name": "Delay RGB",
+        "description": "Delay per color channel",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "c_e18708c3-034f-4f95-99ea-7745f8db95b2",
+        "name": "Depth Blur",
+        "description": "Tip! Place before Transform: AI works best at native resolution.\nSoft, depth-of-field blur. Pick what stays in focus and watch everything closer or farther melt into smooth, bokeh. Bright spots round into glowing discs. Works on any clip â€” depth captured from input",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "c_744c3576-98a7-4363-b471-81a99a2943b2",
+        "name": "Depth Displace",
+        "description": "Tip! Place before Transform: AI works best at native resolution.\nDepth-driven displacement warp: noise bends the image where a sweepable depth slice bites. Falloff curves the onset, Min/Max set the strength, Detail and Speed shape the motion.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "c_77f10c10-9e89-41be-91ea-305f7f7439d2",
+        "name": "Depth Estimation",
+        "description": "Tip! Place before Transform: AI works best at native resolution.\nGenerates a depth map from a 2D image. Includes temporal filtering and smoothing to reduce flickering between frames.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "c_2e907486-7c91-4462-ab83-53c581eb1063",
+        "name": "Depth Field",
+        "description": "Tip! Place before Transform: AI works best at native resolution.\nTwo-stage depth effect: Ghost recedes the picture into the background, Xray highlights a glowing slab at a chosen depth. Pair them for a depth-driven xray look, or bypass either stage.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "c_b913e435-0f70-4c38-aa72-9cfde5f0ebc0",
+        "name": "Depth Pixelation",
+        "description": "Tip! Place before Transform: AI works best at native resolution.\nDepth pixelation\n\nDepth-driven pixelation effect. Block size varies with depth so distant areas read chunky while near areas stay sharp. ",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "c_e11a7fa8-6368-47ec-bd2c-04792d1d4171",
+        "name": "Depth Shift",
+        "description": "Tip! Place before Transform: AI works best at native resolution.\nCreates a parallax effect by slicing the image into depth layers and shifting each layer independently.\nCloser layers shift more than distant layers, simulating 3D parallax from a 2D image.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "725725449995",
+        "name": "Dilate",
+        "description": "Dilates the colors, creating a painterly look.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A131",
+        "name": "Displace",
+        "description": "Displaces pixels based on luminance",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A129",
+        "name": "Distortion",
+        "description": "Distorts the image",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188732,
+            "name": "Dr Bibber"
+          }
+        ]
+      },
+      {
+        "idstring": "725733762308",
+        "name": "Dither",
+        "description": "Simulates shades and gradients using tiny patterns of pixels. It’s often used to give images a lo-fi, pixelated, or vintage look by reducing color detail.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A176",
+        "name": "Dot Screen",
+        "description": "Combines the content with a dot pattern, creating a halftone look.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "372541077550622327",
+        "name": "Drop Shadow",
+        "description": "Adds a soft-edged shadow behind the content. It helps to create a sense of depth by seperating the content from the background.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "MEDG",
+        "name": "Edge Detection",
+        "description": "Finds the outlines of the content by highlighting areas where colors or brightness change sharply. The result looks like a sketch or blueprint.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A134",
+        "name": "Exposure",
+        "description": "Controls how bright or dark your content looks, like adjusting the light settings on a camera.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A123",
+        "name": "Fish Eye",
+        "description": "Warps the content in a curved, bubble-like way—like looking through a peephole.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A104",
+        "name": "Flip",
+        "description": "Flips image horizontaly, vertically or both",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188733,
+            "name": "Surface Refraction"
+          },
+          {
+            "id": 1796053188734,
+            "name": "Soft Mirror H"
+          },
+          {
+            "id": 1796053188735,
+            "name": "Ace of Spades"
+          },
+          {
+            "id": 1796053188736,
+            "name": "Soft Mirror V"
+          }
+        ]
+      },
+      {
+        "idstring": "sy08",
+        "name": "Fragment",
+        "description": "Radial fragmentation",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188737,
+            "name": "Horizon"
+          },
+          {
+            "id": 1796053188738,
+            "name": "Shake"
+          },
+          {
+            "id": 1796053188739,
+            "name": "Mist"
+          }
+        ]
+      },
+      {
+        "idstring": "A132",
+        "name": "Freeze",
+        "description": "Freezes part of image",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188740,
+            "name": "Frozen Solid"
+          },
+          {
+            "id": 1796053188741,
+            "name": "Stop & Fade"
+          }
+        ]
+      },
+      {
+        "idstring": "sy06",
+        "name": "Goo",
+        "description": "Oozing Goo Effect",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188742,
+            "name": "Pieces"
+          },
+          {
+            "id": 1796053188743,
+            "name": "Shimmer"
+          },
+          {
+            "id": 1796053188744,
+            "name": "Jagged"
+          }
+        ]
+      },
+      {
+        "idstring": "A413",
+        "name": "Grid",
+        "description": "This effect is very griddly",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "c_5f16e905-6ba4-4789-a0a4-f1bfcfb60ba3",
+        "name": "Grid Cloner",
+        "description": "Clones the content into an adjustable grid with distortion and randomization parameters.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "77461104669389",
+        "name": "Hatched",
+        "description": "Applies a hatched pattern to the content.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A107",
+        "name": "Heat",
+        "description": "Fakes thermal imaging",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A128",
+        "name": "Hue Rotate",
+        "description": "Rotates colours based on Hue",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "P205",
+        "name": "Infinite Zoom",
+        "description": "Creates the illusion that the camera is endlessly zooming into the content.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A105",
+        "name": "Invert RGB",
+        "description": "Invert per color channel",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188745,
+            "name": "Sweded"
+          }
+        ]
+      },
+      {
+        "idstring": "sy13",
+        "name": "Iterate",
+        "description": "Complex iterative compositing tool. A cloner effect on steroids.",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188746,
+            "name": "Rotator"
+          },
+          {
+            "id": 1796053188747,
+            "name": "Shards"
+          },
+          {
+            "id": 1796053188748,
+            "name": "Swirly"
+          },
+          {
+            "id": 1796053188749,
+            "name": "hBlur"
+          }
+        ]
+      },
+      {
+        "idstring": "sy02",
+        "name": "Kaleidoscope",
+        "description": "Kaleidoscope mirrors and rotates parts of your content to create symmetrical, geometric patterns. It turns any visual into a trippy, repeating mosaic.",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188750,
+            "name": "Moving"
+          },
+          {
+            "id": 1796053188751,
+            "name": "Insanity"
+          }
+        ]
+      },
+      {
+        "idstring": "A137",
+        "name": "Keystone",
+        "description": "Keystone stretches and skews your content so it fits properly on a surface that isn’t straight, like a wall at an angle. It’s generally used for fixing perspective distortion created by a projector.",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188752,
+            "name": "Pyramid"
+          }
+        ]
+      },
+      {
+        "idstring": "A156",
+        "name": "Keystone Crop",
+        "description": "Keystone Crop works similar to Keystone, but it removes the stretched edges instead of trying to fit the image into a warped shape.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A155",
+        "name": "Keystone Mask",
+        "description": "Keystone Mask works similar to Keystone, but it creates a mask out of the stretched edges instead of trying to fit the image into a warped shape. This allows you to 'poke holes' into your content.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "8166473902393820",
+        "name": "Kuwahara",
+        "description": "Kuwahara smooths out your content while keeping sharp edges. It gives visuals a stylized, brush-stroke feel. Fun fact: the algorithm was originally invented for medical imaging of the heart back in the 70s!",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "c_374f5d67-85db-4fa7-afd8-d86621b6926e",
+        "name": "LUT",
+        "description": "Applies a LUT (Lookup Table) to the content.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A141",
+        "name": "Levels",
+        "description": "Levels affects the dark and bright parts of your content. The Base sets the darkest point, the Midpoint shifts the balance between shadows and highlights, and the Ratio controls how stretched or compressed the range between dark and light areas becomes.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "9611534302831352414",
+        "name": "Linear Cloner",
+        "description": "Creates duplicates of your content in a linear line, which can be distorted and twisted.",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188753,
+            "name": "Comet Spin"
+          },
+          {
+            "id": 1796053188754,
+            "name": "Xenomorph"
+          },
+          {
+            "id": 1796053188755,
+            "name": "Octopussy"
+          },
+          {
+            "id": 1796053188756,
+            "name": "Worm Twist"
+          },
+          {
+            "id": 1796053188757,
+            "name": "Trail Twist"
+          },
+          {
+            "id": 1796053188758,
+            "name": "Wokkel"
+          },
+          {
+            "id": 1796053188759,
+            "name": "Yin&Yang"
+          },
+          {
+            "id": 1796053188760,
+            "name": "Basic"
+          },
+          {
+            "id": 1796053188761,
+            "name": "Dual Head"
+          }
+        ]
+      },
+      {
+        "idstring": "A142",
+        "name": "LoRez",
+        "description": "Creates low res version of image",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "80334396",
+        "name": "Mask",
+        "description": "Masks your content using an image.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "844752394952286288",
+        "name": "Meta Shape",
+        "description": "Maps the input onto a grid of geometric shapes, with each cell's size and form driven by the brightness of the source.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A108",
+        "name": "Mirror",
+        "description": "Mirrors the content over the X and Y axis separately.",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188762,
+            "name": "Black Hole"
+          },
+          {
+            "id": 1796053188763,
+            "name": "Horizontal"
+          },
+          {
+            "id": 1796053188764,
+            "name": "Basic"
+          }
+        ]
+      },
+      {
+        "idstring": "A180",
+        "name": "Mirror Quad",
+        "description": "Mirrors the X and Y axis simultaneously and symmetrically.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A185",
+        "name": "Noisy",
+        "description": "Applies noise to the content.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A191",
+        "name": "Particle System",
+        "description": "Creates a particle system using the content as base image.",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188765,
+            "name": "Starfield"
+          },
+          {
+            "id": 1796053188766,
+            "name": "BlurryButterfly"
+          },
+          {
+            "id": 1796053188767,
+            "name": "Windows95"
+          },
+          {
+            "id": 1796053188768,
+            "name": "Fountain"
+          },
+          {
+            "id": 1796053188769,
+            "name": "Random"
+          },
+          {
+            "id": 1796053188770,
+            "name": "Rain"
+          }
+        ]
+      },
+      {
+        "idstring": "877671240945447219",
+        "name": "Pixel Blur",
+        "description": "Blurs the image",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A130",
+        "name": "Pixel High Pass",
+        "description": "High pass colors",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A148",
+        "name": "Point Grid",
+        "description": "Creates grid of points in 3D",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A190",
+        "name": "PolarKaleido",
+        "description": "Polar Kaleidoscope",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A181",
+        "name": "Polkadot",
+        "description": "Polka like you mean it",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A109",
+        "name": "Posterize",
+        "description": "Reduces amount of colours used",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "J004",
+        "name": "Radar",
+        "description": "Creates a radar effect by masking the content in a pie shape.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "15777305184926876320",
+        "name": "Radial Cloner",
+        "description": "Instantiates the content in a radial fashion. Allows for rotation and scale modulation.",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188772,
+            "name": "Fibonacci Twist"
+          },
+          {
+            "id": 1796053188773,
+            "name": "Half Gate"
+          },
+          {
+            "id": 1796053188774,
+            "name": "Divide"
+          },
+          {
+            "id": 1796053188775,
+            "name": "Revealer"
+          },
+          {
+            "id": 1796053188776,
+            "name": "Springy"
+          },
+          {
+            "id": 1796053188777,
+            "name": "Beat Bounce"
+          },
+          {
+            "id": 1796053188778,
+            "name": "Fibonacci Spiral"
+          }
+        ]
+      },
+      {
+        "idstring": "sy03",
+        "name": "RadialBlur",
+        "description": "Radial Blur creates the look of motion radiating outward from a central point, like zooming through a tunnel or spinning in place.",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188771,
+            "name": "Spiral"
+          }
+        ]
+      },
+      {
+        "idstring": "872041778225",
+        "name": "Raster",
+        "description": "Applies a scalable raster to the content.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "sy99",
+        "name": "Recolor",
+        "description": "Palette remap",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "872460957307",
+        "name": "Reveal",
+        "description": "Reveals the content over time using a grid pattern.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "sy05",
+        "name": "Ripples",
+        "description": "Rippling video effect",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188779,
+            "name": "Spikes"
+          },
+          {
+            "id": 1796053188780,
+            "name": "Gentle"
+          }
+        ]
+      },
+      {
+        "idstring": "A110",
+        "name": "Saturation",
+        "description": "Saturation controls how intense or vivid the colors in your content are—like turning the volume up or down on color. Lowering it makes things look more gray or muted, while raising it makes the colors pop with extra energy and brightness.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "c_91031d74-c9cb-4506-9fad-6fcbb8752975",
+        "name": "SearchLight",
+        "description": "Creates a moving spotlight that highlights only part of the content, like a flashlight sweeping through darkness.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "c_2e17262c-0835-4537-b17a-57a6a69e3e59",
+        "name": "Shape Mask",
+        "description": "Mask your content with the most common geometric shapes.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "883261715311",
+        "name": "Shaper",
+        "description": "Generates many different shapes by adding, subtracting and merging two different geometric shapes.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "89209435418021",
+        "name": "Sharpen",
+        "description": "Sharpen enhances the edges and fine details in an image, making it look crisper and more defined. It works by increasing contrast around edges, which helps textures stand out and gives visuals a cleaner, punchier appearance.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "MBSH",
+        "name": "Shift Glitch",
+        "description": "Creates a glitch effect by randomly shifting horizontal and/or veritcal parts of the content around",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188781,
+            "name": "Lines"
+          },
+          {
+            "id": 1796053188782,
+            "name": "Vertical"
+          },
+          {
+            "id": 1796053188783,
+            "name": "Hoirzontal"
+          },
+          {
+            "id": 1796053188784,
+            "name": "Kapot"
+          }
+        ]
+      },
+      {
+        "idstring": "A153",
+        "name": "Shift RGB",
+        "description": "Shift, rotate or scale the individual color channels",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188785,
+            "name": "Up & Down"
+          },
+          {
+            "id": 1796053188786,
+            "name": "3D Glasses"
+          },
+          {
+            "id": 1796053188787,
+            "name": "Just Good"
+          },
+          {
+            "id": 1796053188788,
+            "name": "Acid Trip"
+          },
+          {
+            "id": 1796053188789,
+            "name": "RGB Rotated"
+          }
+        ]
+      },
+      {
+        "idstring": "c_efd94a55-93f8-4d54-a137-ae9e90d8b9d5",
+        "name": "Slice Delay",
+        "description": "Slice'n Delay",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "c_cf31e50d-71f2-4869-8a9d-42d7768de78e",
+        "name": "Slice Frame",
+        "description": "",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053192857,
+            "name": "4 Times Around"
+          },
+          {
+            "id": 1796053192858,
+            "name": "Full Frame Repetition"
+          },
+          {
+            "id": 1796053192859,
+            "name": "Slow No-Bender"
+          },
+          {
+            "id": 1796053192860,
+            "name": "Up and Around"
+          }
+        ]
+      },
+      {
+        "idstring": "2926698234881442469",
+        "name": "Slice Transform",
+        "description": "Slice Transform",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A136",
+        "name": "Slide",
+        "description": "Moves and wraps the content over the X and Y axis.",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188790,
+            "name": "Up"
+          },
+          {
+            "id": 1796053188791,
+            "name": "Down"
+          },
+          {
+            "id": 1796053188792,
+            "name": "Left"
+          },
+          {
+            "id": 1796053188793,
+            "name": "4D"
+          },
+          {
+            "id": 1796053188794,
+            "name": "Right"
+          }
+        ]
+      },
+      {
+        "idstring": "A159",
+        "name": "Snow",
+        "description": "Snow simulation.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A189",
+        "name": "Snowy",
+        "description": "Let it snow, let it snow, let it snow.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A175",
+        "name": "Solid Color",
+        "description": "Solid Color",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A188",
+        "name": "Sparkles",
+        "description": "Creates sparkles on top of your content. Get your glitter going baby!",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "884101299715",
+        "name": "Sphere",
+        "description": "Transforms your content into an extruded sphere.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "MSTF",
+        "name": "Static",
+        "description": "Layers static noise on top of your content. Use the opacity slider and blend modes for interesting mixes.",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188795,
+            "name": "Subtle"
+          },
+          {
+            "id": 1796053188796,
+            "name": "Difference"
+          },
+          {
+            "id": 1796053188797,
+            "name": "White Only"
+          }
+        ]
+      },
+      {
+        "idstring": "A147",
+        "name": "Stingy Sphere",
+        "description": "Sphere with spikes based on luminance",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "MSTP",
+        "name": "Stop Motion",
+        "description": "Stop Motion effect",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "sy69",
+        "name": "Stripper",
+        "description": "Removes or recolors strips of your content. Allows for multiple ways to modulate and animate the strips",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188798,
+            "name": "Both Ways"
+          },
+          {
+            "id": 1796053188799,
+            "name": "Sliding Strips"
+          },
+          {
+            "id": 1796053188800,
+            "name": "Crossing Strips"
+          },
+          {
+            "id": 1796053188801,
+            "name": "Soft Strips"
+          },
+          {
+            "id": 1796053188802,
+            "name": "Invert Strips"
+          },
+          {
+            "id": 1796053188803,
+            "name": "Rotating Strips"
+          }
+        ]
+      },
+      {
+        "idstring": "MSTX",
+        "name": "Strobe",
+        "description": "Strobes a solid color over the content with adjustable frequency",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "c_5b6f83f8-6d96-4aef-a332-ec4d016e80b7",
+        "name": "Strokes",
+        "description": "Van Gogh in a box. Left ear sold separately.",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053192866,
+            "name": "Adamantium Claws"
+          },
+          {
+            "id": 1796053192867,
+            "name": "Arrow Cloud"
+          },
+          {
+            "id": 1796053192868,
+            "name": "Bubble Bath"
+          },
+          {
+            "id": 1796053192869,
+            "name": "Floating Oil"
+          },
+          {
+            "id": 1796053192870,
+            "name": "Product Placement"
+          },
+          {
+            "id": 1796053192871,
+            "name": "Starry Night"
+          }
+        ]
+      },
+      {
+        "idstring": "A126",
+        "name": "Suckr",
+        "description": "Sucks the content into the center.",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188804,
+            "name": "Lazer"
+          }
+        ]
+      },
+      {
+        "idstring": "P202",
+        "name": "Terrain",
+        "description": "Uses your content for terrain generation, similar to the Line Scape source.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "742517306102898930",
+        "name": "Text Animator",
+        "description": "Overlays animated text on top of your content as an effect. Perfect for making text look more dynamic. It stays on top of whatever visual is playing underneath.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "920556808353999712",
+        "name": "Text Block",
+        "description": "Overlays text on top of your content as an effect. Useful for adding a label or message. It stays on top of whatever visual is playing underneath.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A106",
+        "name": "Threshold",
+        "description": "Color threshold",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A113",
+        "name": "Tile",
+        "description": "Tile and skew image",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188805,
+            "name": "Lines"
+          },
+          {
+            "id": 1796053188806,
+            "name": "MetaImage"
+          },
+          {
+            "id": 1796053188807,
+            "name": "Lamellen"
+          },
+          {
+            "id": 1796053188808,
+            "name": "Blow"
+          }
+        ]
+      },
+      {
+        "idstring": "c_422e7ca0-017a-4430-a61e-316e5ad2c8df",
+        "name": "Tilt Shift",
+        "description": "Keeps part of the content focused while blurring others, kind of like using a miniaturized lens. It creates the illusion that real-life scenes are actually tiny models or toy sets.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A179",
+        "name": "Tint",
+        "description": "Creates tint filter",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A111",
+        "name": "Trails",
+        "description": "Creates ghosting trails from the movement within your content. A feedback effect which works best with content that has an alpha channel.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "17122039101699797593",
+        "name": "Transform",
+        "description": "Move, scale and rotate your content.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A182",
+        "name": "Triangulate",
+        "description": "Triangular pixellation with some Sierpinksi fractaliciousness",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "sy04",
+        "name": "Tunnel",
+        "description": "There is light at the end",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188809,
+            "name": "Wobbly"
+          },
+          {
+            "id": 1796053188810,
+            "name": "Streams"
+          },
+          {
+            "id": 1796053188811,
+            "name": "Spiral"
+          },
+          {
+            "id": 1796053188812,
+            "name": "Turning"
+          },
+          {
+            "id": 1796053188813,
+            "name": "Basic"
+          }
+        ]
+      },
+      {
+        "idstring": "A122",
+        "name": "Twisted",
+        "description": "Pixel twister",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "A183",
+        "name": "Twitch",
+        "description": "A random combination of erratic movement, strobing, color shifting and blurring.",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188814,
+            "name": "Subtle"
+          },
+          {
+            "id": 1796053188815,
+            "name": "Bzzzt"
+          },
+          {
+            "id": 1796053188816,
+            "name": "Chaos"
+          }
+        ]
+      },
+      {
+        "idstring": "8934535357",
+        "name": "UV Map",
+        "description": "UV Map lets you use an uv map image to warp and remap how your content appears on screen. The UV map tells the content how to twist, stretch, or reposition each pixel.",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "9332865597739610",
+        "name": "Vibrance",
+        "description": "Selective saturation preserving midtones",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "sy88",
+        "name": "VideoWall",
+        "description": "Video Wall slices your content into a grid of smaller screens, like it's being displayed across multiple monitors.",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188817,
+            "name": "RandomTiles"
+          },
+          {
+            "id": 1796053188818,
+            "name": "BouncingSquares"
+          },
+          {
+            "id": 1796053188819,
+            "name": "Panning"
+          },
+          {
+            "id": 1796053188820,
+            "name": "Subscreens"
+          },
+          {
+            "id": 1796053188821,
+            "name": "Tiles"
+          }
+        ]
+      },
+      {
+        "idstring": "sy77",
+        "name": "Vignette",
+        "description": "Vignette crops and softens the edges of your image to draw focus toward the center. It can adds a subtle cinematic feel and can help guide the viewer’s eye or hide the edges of a projection.",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188822,
+            "name": "Round"
+          },
+          {
+            "id": 1796053188823,
+            "name": "Soft"
+          }
+        ]
+      },
+      {
+        "idstring": "c_d6ae9f13-8177-4423-a808-18173a3db933",
+        "name": "WarpSpeed",
+        "description": "Helm, Warp One, Engage!",
+        "category": "Video Effects",
+        "presets": []
+      },
+      {
+        "idstring": "MWWP",
+        "name": "Wave Warp",
+        "description": "Warps the image according to a waveform",
+        "category": "Video Effects",
+        "presets": [
+          {
+            "id": 1796053188824,
+            "name": "Strokes"
+          },
+          {
+            "id": 1796053188825,
+            "name": "Rotating Panels"
+          },
+          {
+            "id": 1796053188826,
+            "name": "MMM"
+          },
+          {
+            "id": 1796053188827,
+            "name": "Twitch"
+          },
+          {
+            "id": 1796053188828,
+            "name": "Big Wave"
+          },
+          {
+            "id": 1796053188829,
+            "name": "Curly"
+          },
+          {
+            "id": 1796053188830,
+            "name": "Sync Disturbance"
+          }
+        ]
+      },
+      {
+        "idstring": "b98330ca-56b2-41a6-9450-cdf21b75d34a",
+        "name": "vlc",
+        "description": "An video effect needs to have at least a texture in and a texture out. The patch Category needs to be set to \"Effect\".",
+        "category": "Wire Effects",
+        "presets": []
+      }
+    ]
+  }
+}

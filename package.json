@@ -1,0 +1,13 @@
+{
+  "name": "knausmedia-resolume-flachau",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Resolume Arena and Companion show controls for Flachau 2026",
+  "engines": { "node": ">=26" },
+  "scripts": {
+    "start": "node controller/bridge.mjs",
+    "test": "node tests/strobes.test.mjs",
+    "check": "node scripts/validate.mjs"
+  }
+}

@@ -1,0 +1,6 @@
+*.mjs text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.xml text eol=lf
+*.companionconfig text eol=lf
+*.avc binary

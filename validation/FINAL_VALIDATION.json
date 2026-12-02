@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "date": "2026-12-02",
+  "mainPresets": 6,
+  "imagPresets": 6,
+  "scope": "Content / Imag groups",
+  "momentary": true,
+  "bpmSynchronized": true,
+  "fontSize": 30,
+  "textElementsChecked": 36,
+  "dimensions": [
+    8,
+    4
+  ],
+  "fxPage": 112,
+  "shortcutsOnPages": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111
+  ],
+  "notfallPageUnchanged": true,
+  "pages1to99Unchanged": true,
+  "cameraPositionsPreserved": true,
+  "allStrobesOff": true,
+  "runtimePid": 48194,
+  "imagLiveTest": "Notfall-Sperre mit laufender Meldung geprüft; positive IMAG-Hold-Logik offline geprüft"
+}

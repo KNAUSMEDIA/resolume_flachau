@@ -1,0 +1,870 @@
+{
+  "schema_version": 1,
+  "inventory_type": "resolume_sources",
+  "audit": {
+    "observed_at": "2026-11-30T16:46:41+01:00",
+    "timezone": "Europe/Vienna",
+    "product": {
+      "name": "Arena",
+      "major": 7,
+      "minor": 29,
+      "micro": 0,
+      "revision": 33052
+    },
+    "composition": {
+      "name": "Flachau_2026",
+      "width": 3840.0,
+      "height": 2160.0,
+      "framerate_setting": 50.0,
+      "bpm": 120.0,
+      "transport": "Stop",
+      "layer_count": 3,
+      "group_count": 0,
+      "column_count_active_deck": 9,
+      "decks": [
+        {
+          "id": 1796053320252,
+          "name": "empty",
+          "active": true,
+          "closed": false
+        },
+        {
+          "id": 1796053320258,
+          "name": "empty",
+          "active": false,
+          "closed": false
+        },
+        {
+          "id": 1796053320264,
+          "name": "empty",
+          "active": false,
+          "closed": false
+        }
+      ]
+    },
+    "api_base_url": "http://127.0.0.1:8080/api/v1",
+    "api_listener": "127.0.0.1:8080",
+    "http_status": 200,
+    "local_openapi_schema": "/Applications/Resolume Arena/rest/docs/swagger.yaml",
+    "local_openapi_schema_sha256": "101477c0b54f61451732e7a4f7174b2f1314a81fbbd3f847c66621bff211b64a",
+    "composition_modified_by_audit": false,
+    "limitations": [
+      "Inventar der aktuellen Installation, keine Funktions- oder Lastfreigabe.",
+      "Parameterbereiche von Instanzen wurden nicht durch Laden/Anlegen getestet.",
+      "Preset-Metadaten sind keine Bestätigung eines verfügbaren Apply-/Save-Befehls.",
+      "Capture-Enumeration belegt kein laufendes Signal und keine unterstützten Capture-Modi."
+    ]
+  },
+  "provenance": {
+    "primary": "GET /sources",
+    "cross_check": "MCP catalog action=sources verbose=false and verbose=true",
+    "raw_response_preserved": true
+  },
+  "counts": {
+    "video_total": 29,
+    "audio_total": 0,
+    "by_api_category": {
+      "Video Sources": 27,
+      "Capture Devices": 2
+    },
+    "by_planning_classification": {
+      "generative_visual": 19,
+      "utility": 1,
+      "composition_feedback": 1,
+      "capture_device": 2,
+      "slice_dependent": 2,
+      "test_pattern": 1,
+      "generated_text": 2,
+      "internal_routing": 1
+    }
+  },
+  "classification_note": "API-Kategorien werden unverändert erhalten. planning_classification und tags sind redaktionelle Einordnungen für diesen Plan, keine zusätzlichen vom Server gelieferten Capability-Flags. 27 Nicht-Capture-Sources sind nicht gleichbedeutend mit 27 autonomen generativen Visuals.",
+  "capture_devices": [
+    {
+      "idstring": "CaptureAVFoundation_6C707041-05AC-0011-0009-000000000001_input",
+      "name": "MacBook Pro-Kamera",
+      "description": "Capture Device Description",
+      "category": "Capture Devices",
+      "presets": []
+    },
+    {
+      "idstring": "CaptureAVFoundation_7626645E-4425-469E-9D8B-97E0FA59AC75_input",
+      "name": "OBS Virtual Camera",
+      "description": "Capture Device Description",
+      "category": "Capture Devices",
+      "presets": []
+    }
+  ],
+  "atem_live_input": {
+    "enumerated": false,
+    "loaded": false,
+    "note": "Kein ATEM-/Blackmagic-Capture-Eingang in der gelesenen Liste. Kein Schluss auf das Vorhandensein bzw. Fehlen des externen ATEM-Geräts. Capture-Hardware, Treiber und Format noch zu prüfen."
+  },
+  "planning_index": [
+    {
+      "name": "Abstract Field",
+      "idstring": "c_35de2952-eebe-4238-ac4a-2e9864da6621",
+      "api_category": "Video Sources",
+      "planning_classification": "generative_visual",
+      "tags": []
+    },
+    {
+      "name": "Blank",
+      "idstring": "6980259688",
+      "api_category": "Video Sources",
+      "planning_classification": "utility",
+      "tags": []
+    },
+    {
+      "name": "Checkered",
+      "idstring": "736772465707583394",
+      "api_category": "Video Sources",
+      "planning_classification": "generative_visual",
+      "tags": [
+        "also_useful_for_test_pattern"
+      ]
+    },
+    {
+      "name": "Feedback",
+      "idstring": "FEEDBACK_SRC",
+      "api_category": "Video Sources",
+      "planning_classification": "composition_feedback",
+      "tags": []
+    },
+    {
+      "name": "Gradient",
+      "idstring": "A401",
+      "api_category": "Video Sources",
+      "planning_classification": "generative_visual",
+      "tags": []
+    },
+    {
+      "name": "Line Scape",
+      "idstring": "P204",
+      "api_category": "Video Sources",
+      "planning_classification": "generative_visual",
+      "tags": []
+    },
+    {
+      "name": "Lines",
+      "idstring": "P201",
+      "api_category": "Video Sources",
+      "planning_classification": "generative_visual",
+      "tags": []
+    },
+    {
+      "name": "MacBook Pro-Kamera",
+      "idstring": "CaptureAVFoundation_6C707041-05AC-0011-0009-000000000001_input",
+      "api_category": "Capture Devices",
+      "planning_classification": "capture_device",
+      "tags": []
+    },
+    {
+      "name": "Metaballs",
+      "idstring": "844752396506092017",
+      "api_category": "Video Sources",
+      "planning_classification": "generative_visual",
+      "tags": []
+    },
+    {
+      "name": "OBS Virtual Camera",
+      "idstring": "CaptureAVFoundation_7626645E-4425-469E-9D8B-97E0FA59AC75_input",
+      "api_category": "Capture Devices",
+      "planning_classification": "capture_device",
+      "tags": []
+    },
+    {
+      "name": "Rings",
+      "idstring": "8642267115",
+      "api_category": "Video Sources",
+      "planning_classification": "generative_visual",
+      "tags": []
+    },
+    {
+      "name": "Shaper",
+      "idstring": "7946640550597690042",
+      "api_category": "Video Sources",
+      "planning_classification": "generative_visual",
+      "tags": []
+    },
+    {
+      "name": "Sine Wave",
+      "idstring": "9011349750094602",
+      "api_category": "Video Sources",
+      "planning_classification": "generative_visual",
+      "tags": []
+    },
+    {
+      "name": "Slice Outline",
+      "idstring": "c_836fccea-9223-4b4e-9af5-dd76380c85ea",
+      "api_category": "Video Sources",
+      "planning_classification": "slice_dependent",
+      "tags": []
+    },
+    {
+      "name": "Slice Snake",
+      "idstring": "c_34c5516c-7a35-461a-bcd5-8b05edabc91c",
+      "api_category": "Video Sources",
+      "planning_classification": "slice_dependent",
+      "tags": []
+    },
+    {
+      "name": "Solid Color",
+      "idstring": "A403",
+      "api_category": "Video Sources",
+      "planning_classification": "generative_visual",
+      "tags": []
+    },
+    {
+      "name": "Spectral Bloom",
+      "idstring": "c_e37bbe17-a1a8-4796-afd3-b533fa6444fd",
+      "api_category": "Video Sources",
+      "planning_classification": "generative_visual",
+      "tags": [
+        "audio_reactive_candidate_requires_input_test"
+      ]
+    },
+    {
+      "name": "Spectral Drops",
+      "idstring": "c_d4fde4d5-7cfc-43a5-9969-c3bce96dc2d5",
+      "api_category": "Video Sources",
+      "planning_classification": "generative_visual",
+      "tags": [
+        "audio_reactive_candidate_requires_input_test"
+      ]
+    },
+    {
+      "name": "Spectral Eclipse",
+      "idstring": "c_fc5e9263-52b3-4e2f-aa26-f6356d2945f2",
+      "api_category": "Video Sources",
+      "planning_classification": "generative_visual",
+      "tags": [
+        "audio_reactive_candidate_requires_input_test"
+      ]
+    },
+    {
+      "name": "Spectral Shape",
+      "idstring": "c_57112e07-cd1b-4e85-ad3e-e04007758136",
+      "api_category": "Video Sources",
+      "planning_classification": "generative_visual",
+      "tags": [
+        "audio_reactive_candidate_requires_input_test"
+      ]
+    },
+    {
+      "name": "Spectrum Visualizer",
+      "idstring": "c_ada78047-cb28-4c0e-8de4-1b29803e8b94",
+      "api_category": "Video Sources",
+      "planning_classification": "generative_visual",
+      "tags": [
+        "audio_reactive_candidate_requires_input_test"
+      ]
+    },
+    {
+      "name": "Spiral",
+      "idstring": "884102460919",
+      "api_category": "Video Sources",
+      "planning_classification": "generative_visual",
+      "tags": []
+    },
+    {
+      "name": "Static",
+      "idstring": "MSTS",
+      "api_category": "Video Sources",
+      "planning_classification": "generative_visual",
+      "tags": []
+    },
+    {
+      "name": "Stroboscope",
+      "idstring": "MSTR",
+      "api_category": "Video Sources",
+      "planning_classification": "generative_visual",
+      "tags": [
+        "explicit_operator_control"
+      ]
+    },
+    {
+      "name": "Test Card",
+      "idstring": "9114371295504994",
+      "api_category": "Video Sources",
+      "planning_classification": "test_pattern",
+      "tags": []
+    },
+    {
+      "name": "Text Animator",
+      "idstring": "11421072728336491440",
+      "api_category": "Video Sources",
+      "planning_classification": "generated_text",
+      "tags": []
+    },
+    {
+      "name": "Text Block",
+      "idstring": "3600113141201236715",
+      "api_category": "Video Sources",
+      "planning_classification": "generated_text",
+      "tags": []
+    },
+    {
+      "name": "Tunnelines",
+      "idstring": "c_7312a083-7086-48df-9619-081fb81b456a",
+      "api_category": "Video Sources",
+      "planning_classification": "generative_visual",
+      "tags": []
+    },
+    {
+      "name": "Video Router",
+      "idstring": "COMPOSITION_ROUTER_SRC",
+      "api_category": "Video Sources",
+      "planning_classification": "internal_routing",
+      "tags": []
+    }
+  ],
+  "planned_initial_sources": [
+    "Solid Color",
+    "Gradient",
+    "Lines",
+    "Rings",
+    "Shaper",
+    "Metaballs",
+    "Abstract Field",
+    "Test Card"
+  ],
+  "conditional_sources": [
+    "Spectral Shape",
+    "Spectral Bloom",
+    "Spectral Drops",
+    "Spectral Eclipse",
+    "Spectrum Visualizer",
+    "Video Router",
+    "Slice Outline",
+    "Slice Snake"
+  ],
+  "excluded_from_initial_bus_isolated_build": [
+    {
+      "name": "Feedback",
+      "reason": "Referenziert die Gesamtcomposition; Vermischung von Content/Imag vermeiden."
+    }
+  ],
+  "raw_api_response": {
+    "audio": [],
+    "video": [
+      {
+        "idstring": "c_35de2952-eebe-4238-ac4a-2e9864da6621",
+        "name": "Abstract Field",
+        "description": "Abstract Noise Texture based on Wire's Fractal Noise node.",
+        "category": "Video Sources",
+        "presets": [
+          {
+            "id": 1796053192835,
+            "name": "In & Out Fader"
+          },
+          {
+            "id": 1796053192836,
+            "name": "Smoke Storm"
+          },
+          {
+            "id": 1796053192837,
+            "name": "Thin Lines"
+          },
+          {
+            "id": 1796053192838,
+            "name": "Big Sweepers"
+          },
+          {
+            "id": 1796053192839,
+            "name": "Wavey"
+          },
+          {
+            "id": 1796053192840,
+            "name": "Dot Dot Dot"
+          }
+        ]
+      },
+      {
+        "idstring": "6980259688",
+        "name": "Blank",
+        "description": "An empty(blank) clip. Useful to insert empty moments in an Autopilot sequence.",
+        "category": "Video Sources",
+        "presets": []
+      },
+      {
+        "idstring": "736772465707583394",
+        "name": "Checkered",
+        "description": "A checkerboard pattern with adjustable rows, columns and colors.",
+        "category": "Video Sources",
+        "presets": [
+          {
+            "id": 1796053188831,
+            "name": "Doe Maar"
+          }
+        ]
+      },
+      {
+        "idstring": "FEEDBACK_SRC",
+        "name": "Feedback",
+        "description": "Creates a feedback loop of the composition output. It continuously reuses the previous frame as part of the next one, similar to pointing a camera at its own screen. Make sure to tone down the opacity and work with content with a alpha channel to make the most of this source.",
+        "category": "Video Sources",
+        "presets": []
+      },
+      {
+        "idstring": "A401",
+        "name": "Gradient",
+        "description": "Generates a horizontal, vertical, radial or angular gradient with either 2 colors or a palette.",
+        "category": "Video Sources",
+        "presets": [
+          {
+            "id": 1796053188832,
+            "name": "Banding Test - Green"
+          },
+          {
+            "id": 1796053188833,
+            "name": "Banding Test - Gray"
+          },
+          {
+            "id": 1796053188834,
+            "name": "Vignette"
+          },
+          {
+            "id": 1796053188835,
+            "name": "Smooth Edges"
+          },
+          {
+            "id": 1796053188836,
+            "name": "Delta Sun"
+          },
+          {
+            "id": 1796053188837,
+            "name": "Dutch Sky"
+          }
+        ]
+      },
+      {
+        "idstring": "P204",
+        "name": "Line Scape",
+        "description": "A wavey line scape with adjustable wobble and jagginess.",
+        "category": "Video Sources",
+        "presets": [
+          {
+            "id": 1796053188840,
+            "name": "Sand Dunes"
+          },
+          {
+            "id": 1796053188841,
+            "name": "Waving Ribbons"
+          },
+          {
+            "id": 1796053188842,
+            "name": "Lasers"
+          },
+          {
+            "id": 1796053188843,
+            "name": "Water Fall"
+          },
+          {
+            "id": 1796053188844,
+            "name": "Harp Strings"
+          },
+          {
+            "id": 1796053188845,
+            "name": "Line Wobble"
+          },
+          {
+            "id": 1796053188846,
+            "name": "Dancing In The Dark"
+          }
+        ]
+      },
+      {
+        "idstring": "P201",
+        "name": "Lines",
+        "description": "A lines pattern with adjustable width, color, rotation and sharpness.",
+        "category": "Video Sources",
+        "presets": [
+          {
+            "id": 1796053188838,
+            "name": "45 Degree Pan"
+          },
+          {
+            "id": 1796053188839,
+            "name": "Neon Up"
+          }
+        ]
+      },
+      {
+        "idstring": "CaptureAVFoundation_6C707041-05AC-0011-0009-000000000001_input",
+        "name": "MacBook Pro-Kamera",
+        "description": "Capture Device Description",
+        "category": "Capture Devices",
+        "presets": []
+      },
+      {
+        "idstring": "844752396506092017",
+        "name": "Metaballs",
+        "description": "Metaballs are soft, blobby shapes that blend into each other when they get close, like drops of water merging.",
+        "category": "Video Sources",
+        "presets": [
+          {
+            "id": 1796053188847,
+            "name": "Micro encounters"
+          },
+          {
+            "id": 1796053188848,
+            "name": "Gummy"
+          },
+          {
+            "id": 1796053188849,
+            "name": "Red cells"
+          },
+          {
+            "id": 1796053188850,
+            "name": "Virus"
+          }
+        ]
+      },
+      {
+        "idstring": "CaptureAVFoundation_7626645E-4425-469E-9D8B-97E0FA59AC75_input",
+        "name": "OBS Virtual Camera",
+        "description": "Capture Device Description",
+        "category": "Capture Devices",
+        "presets": []
+      },
+      {
+        "idstring": "8642267115",
+        "name": "Rings",
+        "description": "A multi-layered ring shape with multiple styles.",
+        "category": "Video Sources",
+        "presets": [
+          {
+            "id": 1796053188851,
+            "name": "3 Some"
+          },
+          {
+            "id": 1796053188852,
+            "name": "Saw"
+          },
+          {
+            "id": 1796053188853,
+            "name": "Animate"
+          },
+          {
+            "id": 1796053188854,
+            "name": "Radar"
+          },
+          {
+            "id": 1796053188855,
+            "name": "Sparkles"
+          },
+          {
+            "id": 1796053188856,
+            "name": "Flappy Bird"
+          },
+          {
+            "id": 1796053188857,
+            "name": "Light House"
+          },
+          {
+            "id": 1796053188858,
+            "name": "FireFlies"
+          },
+          {
+            "id": 1796053188859,
+            "name": "Near Misses"
+          }
+        ]
+      },
+      {
+        "idstring": "7946640550597690042",
+        "name": "Shaper",
+        "description": "Shaper",
+        "category": "Video Sources",
+        "presets": [
+          {
+            "id": 1796053188860,
+            "name": "Identity Crisis"
+          }
+        ]
+      },
+      {
+        "idstring": "9011349750094602",
+        "name": "Sine Wave",
+        "description": "Generates a modulatable sine wave shape with control over many parameters such as frequency and modulation depth.",
+        "category": "Video Sources",
+        "presets": [
+          {
+            "id": 1796053188861,
+            "name": "River"
+          },
+          {
+            "id": 1796053188862,
+            "name": "Waterflow"
+          },
+          {
+            "id": 1796053188863,
+            "name": "Hair dance"
+          },
+          {
+            "id": 1796053188864,
+            "name": "Curvacious"
+          },
+          {
+            "id": 1796053188865,
+            "name": "Kisses"
+          },
+          {
+            "id": 1796053188866,
+            "name": "Habichuelas"
+          },
+          {
+            "id": 1796053188867,
+            "name": "Lava lamp"
+          },
+          {
+            "id": 1796053188868,
+            "name": "Phantom signal"
+          },
+          {
+            "id": 1796053188869,
+            "name": "Spain"
+          },
+          {
+            "id": 1796053188870,
+            "name": "Rorschach"
+          },
+          {
+            "id": 1796053188871,
+            "name": "In the clouds"
+          },
+          {
+            "id": 1796053188872,
+            "name": "Dancing windows"
+          }
+        ]
+      },
+      {
+        "idstring": "c_836fccea-9223-4b4e-9af5-dd76380c85ea",
+        "name": "Slice Outline",
+        "description": "The most basic slice outliner. Go ahead and add your own fancy features!",
+        "category": "Video Sources",
+        "presets": []
+      },
+      {
+        "idstring": "c_34c5516c-7a35-461a-bcd5-8b05edabc91c",
+        "name": "Slice Snake",
+        "description": "",
+        "category": "Video Sources",
+        "presets": []
+      },
+      {
+        "idstring": "A403",
+        "name": "Solid Color",
+        "description": "Generates a clip with a single color.",
+        "category": "Video Sources",
+        "presets": []
+      },
+      {
+        "idstring": "c_e37bbe17-a1a8-4796-afd3-b533fa6444fd",
+        "name": "Spectral Bloom",
+        "description": "A bloom of the spectrum. Each frequency band throws a coloured ray as far out as it is loud, an audio steered current carries the ink away from the centre, and the frame folds into five slowly turning sectors. Amount and Trail set how much ink is laid down and how long it lingers, Hue and Spread place the palette on the colour wheel, Flow and Swirl set how fast and how wildly the current moves, Swing sets how far the music is allowed to steer it, and the Kaleido group sets how much of the fold is kept, how many sectors and rings it is cut into, and how fast it turns.",
+        "category": "Video Sources",
+        "presets": []
+      },
+      {
+        "idstring": "c_d4fde4d5-7cfc-43a5-9969-c3bce96dc2d5",
+        "name": "Spectral Drops",
+        "description": "Still dark water struck by the music. A real wave equation runs under the picture: every onset drops a ring, the rings expand, reflect off the walls and interfere. Bass hits drop a wide ring near the middle, mids and highs scatter smaller ones further out, and the surface is drawn from its own curvature, so a thin bright line rides exactly on each wavefront. Each band and the strike threshold judge themselves against their own recent peak, so quiet material rings the tank as surely as loud. Speed and Stillness set how fast the water carries and how long it rings. Colors Low, Mid and High are the colors the bass, middle and treble ripples take, and Range sets how far apart they pull: at zero every ripple is Mid and the pool is tinted from that one swatch, as it was before.",
+        "category": "Video Sources",
+        "presets": []
+      },
+      {
+        "idstring": "c_fc5e9263-52b3-4e2f-aa26-f6356d2945f2",
+        "name": "Spectral Eclipse",
+        "description": "An audio reactive eclipse. Each frequency band throws a ray out from behind a dark disc, as far as that band is loud, while a bright limb burns on the edge of the disc and the whole corona turns slowly and trails behind itself. Reach sets how far the rays carry, Eclipse the size of the disc, Sharpness how hard its edge is and Limb how thick the burning ring is, Detail how finely each ray is feathered. Hue and Spread place the palette on the colour wheel.",
+        "category": "Video Sources",
+        "presets": []
+      },
+      {
+        "idstring": "c_57112e07-cd1b-4e85-ad3e-e04007758136",
+        "name": "Spectral Shape",
+        "description": "Generative source that creates audio reactive circles and offers various options to animate or react to FFT audio signals.",
+        "category": "Video Sources",
+        "presets": [
+          {
+            "id": 1796053192861,
+            "name": "Color Cog Wheels"
+          },
+          {
+            "id": 1796053192862,
+            "name": "Floating Circles"
+          },
+          {
+            "id": 1796053192863,
+            "name": "Hex Tunnel"
+          },
+          {
+            "id": 1796053192864,
+            "name": "Subtle Imperfection"
+          },
+          {
+            "id": 1796053192865,
+            "name": "Triangular"
+          }
+        ]
+      },
+      {
+        "idstring": "c_ada78047-cb28-4c0e-8de4-1b29803e8b94",
+        "name": "Spectrum Visualizer",
+        "description": "",
+        "category": "Video Sources",
+        "presets": []
+      },
+      {
+        "idstring": "884102460919",
+        "name": "Spiral",
+        "description": "Time to hypnotize your audience!",
+        "category": "Video Sources",
+        "presets": [
+          {
+            "id": 1796053188873,
+            "name": "Radial emissions"
+          },
+          {
+            "id": 1796053188874,
+            "name": "Revolutions"
+          },
+          {
+            "id": 1796053188875,
+            "name": "Propeller"
+          },
+          {
+            "id": 1796053188876,
+            "name": "Sea dizyness"
+          },
+          {
+            "id": 1796053188877,
+            "name": "Outerscope"
+          },
+          {
+            "id": 1796053188878,
+            "name": "Solar eclipse"
+          },
+          {
+            "id": 1796053188879,
+            "name": "Minimal"
+          }
+        ]
+      },
+      {
+        "idstring": "MSTS",
+        "name": "Static",
+        "description": "A Static Noise Generator.",
+        "category": "Video Sources",
+        "presets": []
+      },
+      {
+        "idstring": "MSTR",
+        "name": "Stroboscope",
+        "description": "A strobe generator with adjustable frequency.",
+        "category": "Video Sources",
+        "presets": [
+          {
+            "id": 1796053188880,
+            "name": "Heartbeat"
+          },
+          {
+            "id": 1796053188881,
+            "name": "Fast"
+          }
+        ]
+      },
+      {
+        "idstring": "9114371295504994",
+        "name": "Test Card",
+        "description": "Test Card",
+        "category": "Video Sources",
+        "presets": []
+      },
+      {
+        "idstring": "11421072728336491440",
+        "name": "Text Animator",
+        "description": "Creates an animated text clip. Allows for the animation of characters, lines, words or the entire text block.",
+        "category": "Video Sources",
+        "presets": [
+          {
+            "id": 1796053188882,
+            "name": "Countdown from 10 with fade"
+          },
+          {
+            "id": 1796053188883,
+            "name": "Type On & Off"
+          },
+          {
+            "id": 1796053188884,
+            "name": "Dangle"
+          },
+          {
+            "id": 1796053188885,
+            "name": "Flickr"
+          },
+          {
+            "id": 1796053188886,
+            "name": "Countdown from 10"
+          },
+          {
+            "id": 1796053188887,
+            "name": "Wave"
+          },
+          {
+            "id": 1796053188888,
+            "name": "One Shot"
+          }
+        ]
+      },
+      {
+        "idstring": "3600113141201236715",
+        "name": "Text Block",
+        "description": "Draws your text to the screen. Great for labels, names or mid-show poetry.",
+        "category": "Video Sources",
+        "presets": []
+      },
+      {
+        "idstring": "c_7312a083-7086-48df-9619-081fb81b456a",
+        "name": "Tunnelines",
+        "description": "Generates a fluid circular tunnel.",
+        "category": "Video Sources",
+        "presets": [
+          {
+            "id": 1796053192872,
+            "name": "Left & Right"
+          },
+          {
+            "id": 1796053192873,
+            "name": "Spinnin"
+          },
+          {
+            "id": 1796053192874,
+            "name": "Doughnut"
+          },
+          {
+            "id": 1796053192875,
+            "name": "Spiraling Heart"
+          },
+          {
+            "id": 1796053192876,
+            "name": "Nauseating"
+          },
+          {
+            "id": 1796053192877,
+            "name": "Wormhole"
+          }
+        ]
+      },
+      {
+        "idstring": "COMPOSITION_ROUTER_SRC",
+        "name": "Video Router",
+        "description": "Reroutes the output from any other layer or group to the Video Router, allowing you to patch video signals between layers. Useful for creating modular setups without duplicating content. Defaults to rerouting the layer below.",
+        "category": "Video Sources",
+        "presets": []
+      }
+    ]
+  }
+}

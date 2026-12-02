@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "presets": 12,
+  "pressReleaseGateVerified": true,
+  "mainImagIndependent": true,
+  "staleReleaseProtected": true,
+  "emergencyGuard": true
+}

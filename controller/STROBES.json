@@ -1,0 +1,153 @@
+{
+  "composition": "Flachau_2026",
+  "scope": "main_and_imag",
+  "group": 1796053321007,
+  "page": 112,
+  "mode": "momentary",
+  "presets": [
+    {
+      "key": "black1",
+      "name": "KM Black Beat",
+      "label": "BLK\nBEAT",
+      "effect": 1796151540996,
+      "opacity": 1796151540998,
+      "bypassed": 1796151540995,
+      "beats": 1,
+      "soft": false,
+      "dest": "main",
+      "group": 1796053321007
+    },
+    {
+      "key": "black2",
+      "name": "KM Black Double",
+      "label": "BLK\n2X",
+      "effect": 1796151542833,
+      "opacity": 1796151542835,
+      "bypassed": 1796151542832,
+      "beats": 0.5,
+      "soft": false,
+      "dest": "main",
+      "group": 1796053321007
+    },
+    {
+      "key": "white1",
+      "name": "KM White Beat",
+      "label": "WHT\nBEAT",
+      "effect": 1796151543758,
+      "opacity": 1796151543760,
+      "bypassed": 1796151543757,
+      "beats": 1,
+      "soft": false,
+      "dest": "main",
+      "group": 1796053321007
+    },
+    {
+      "key": "white2",
+      "name": "KM White Double",
+      "label": "WHT\n2X",
+      "effect": 1796151544683,
+      "opacity": 1796151544685,
+      "bypassed": 1796151544682,
+      "beats": 0.5,
+      "soft": false,
+      "dest": "main",
+      "group": 1796053321007
+    },
+    {
+      "key": "red2",
+      "name": "KM Red Double",
+      "label": "RED\n2X",
+      "effect": 1796151545608,
+      "opacity": 1796151545610,
+      "bypassed": 1796151545607,
+      "beats": 0.5,
+      "soft": false,
+      "dest": "main",
+      "group": 1796053321007
+    },
+    {
+      "key": "soft",
+      "name": "KM Soft Pulse",
+      "label": "SOFT\nPULSE",
+      "effect": 1796151546533,
+      "opacity": 1796151546535,
+      "bypassed": 1796151546532,
+      "beats": 0.5,
+      "soft": true,
+      "dest": "main",
+      "group": 1796053321007
+    },
+    {
+      "key": "black1",
+      "name": "KM IMAG Black Beat",
+      "label": "BLK\nBEAT",
+      "effect": 1796151552018,
+      "opacity": 1796151552020,
+      "bypassed": 1796151552017,
+      "beats": 1,
+      "soft": false,
+      "dest": "imag",
+      "group": 1796053322670
+    },
+    {
+      "key": "black2",
+      "name": "KM IMAG Black Double",
+      "label": "BLK\n2X",
+      "effect": 1796151552943,
+      "opacity": 1796151552945,
+      "bypassed": 1796151552942,
+      "beats": 0.5,
+      "soft": false,
+      "dest": "imag",
+      "group": 1796053322670
+    },
+    {
+      "key": "white1",
+      "name": "KM IMAG White Beat",
+      "label": "WHT\nBEAT",
+      "effect": 1796151553868,
+      "opacity": 1796151553870,
+      "bypassed": 1796151553867,
+      "beats": 1,
+      "soft": false,
+      "dest": "imag",
+      "group": 1796053322670
+    },
+    {
+      "key": "white2",
+      "name": "KM IMAG White Double",
+      "label": "WHT\n2X",
+      "effect": 1796151554793,
+      "opacity": 1796151554795,
+      "bypassed": 1796151554792,
+      "beats": 0.5,
+      "soft": false,
+      "dest": "imag",
+      "group": 1796053322670
+    },
+    {
+      "key": "red2",
+      "name": "KM IMAG Red Double",
+      "label": "RED\n2X",
+      "effect": 1796151555718,
+      "opacity": 1796151555720,
+      "bypassed": 1796151555717,
+      "beats": 0.5,
+      "soft": false,
+      "dest": "imag",
+      "group": 1796053322670
+    },
+    {
+      "key": "soft",
+      "name": "KM IMAG Soft Pulse",
+      "label": "SOFT\nPULSE",
+      "effect": 1796151556643,
+      "opacity": 1796151556645,
+      "bypassed": 1796151556642,
+      "beats": 0.5,
+      "soft": true,
+      "dest": "imag",
+      "group": 1796053322670
+    }
+  ]
+}

@@ -1,0 +1,1021 @@
+{
+  "created_at": "2026-11-30T17:08:08+01:00",
+  "source_deck": "Saturday Visuals",
+  "description": "Build recipe using installed Arena MCP actions. No native .avc save; source routing selection remains manual. ATEM is not connected; Test Card placeholder is intentional.",
+  "open_operations": [
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 1,
+        "column": 7,
+        "source_name": "Gradient",
+        "name": "Content Standby | Local Generator",
+        "parameters": {
+          "video/source/Method": "2 Colors",
+          "video/source/Color 1": "#101820ff",
+          "video/source/Color 2": "#17352fff",
+          "video/source/Mode": "Smooth",
+          "video/source/Dither": 0.0,
+          "video/source/Type": "Vertical"
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 1,
+        "column": 8,
+        "source_name": "Solid Color",
+        "name": "Content Black",
+        "parameters": {
+          "video/source/Color": "#000000ff"
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 2,
+        "column": 1,
+        "source_name": "Gradient",
+        "name": "Warm Up | Teal",
+        "parameters": {
+          "video/source/Method": "2 Colors",
+          "video/source/Color 1": "#031220ff",
+          "video/source/Color 2": "#10423cff",
+          "video/source/Mode": "Smooth",
+          "video/source/Dither": 0.0,
+          "video/source/Type": "Vertical"
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 2,
+        "column": 2,
+        "source_name": "Gradient",
+        "name": "Organic | Background",
+        "parameters": {
+          "video/source/Method": "2 Colors",
+          "video/source/Color 1": "#130b20ff",
+          "video/source/Color 2": "#301938ff",
+          "video/source/Mode": "Smooth",
+          "video/source/Dither": 0.0,
+          "video/source/Type": "Vertical"
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 2,
+        "column": 3,
+        "source_name": "Gradient",
+        "name": "Groove | Background",
+        "parameters": {
+          "video/source/Method": "2 Colors",
+          "video/source/Color 1": "#050e24ff",
+          "video/source/Color 2": "#15192eff",
+          "video/source/Mode": "Smooth",
+          "video/source/Dither": 0.0,
+          "video/source/Type": "Vertical"
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 2,
+        "column": 4,
+        "source_name": "Gradient",
+        "name": "Build | Background",
+        "parameters": {
+          "video/source/Method": "2 Colors",
+          "video/source/Color 1": "#151022ff",
+          "video/source/Color 2": "#261440ff",
+          "video/source/Mode": "Smooth",
+          "video/source/Dither": 0.0,
+          "video/source/Type": "Vertical"
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 2,
+        "column": 5,
+        "source_name": "Gradient",
+        "name": "Peak | Background",
+        "parameters": {
+          "video/source/Method": "2 Colors",
+          "video/source/Color 1": "#130e2aff",
+          "video/source/Color 2": "#28103aff",
+          "video/source/Mode": "Smooth",
+          "video/source/Dither": 0.0,
+          "video/source/Type": "Vertical"
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 2,
+        "column": 6,
+        "source_name": "Gradient",
+        "name": "Motion | Background",
+        "parameters": {
+          "video/source/Method": "2 Colors",
+          "video/source/Color 1": "#061c20ff",
+          "video/source/Color 2": "#123432ff",
+          "video/source/Mode": "Smooth",
+          "video/source/Dither": 0.0,
+          "video/source/Type": "Vertical"
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 2,
+        "column": 9,
+        "source_name": "Test Card",
+        "name": "Main Pixelmap Test",
+        "parameters": {
+          "video/source/Show Time": true,
+          "video/source/Show Wipe": true
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 3,
+        "column": 1,
+        "source_name": "Lines",
+        "name": "Warm Up | Lines",
+        "parameters": {
+          "video/source/Fuzzyness": 0.15,
+          "video/source/Amount": 14.000000000000002,
+          "video/source/Width": 0.04,
+          "video/source/Rotation": 60.87053580767533,
+          "video/source/Position": 0.5,
+          "video/source/Color": "#28bfaaff"
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 3,
+        "column": 2,
+        "source_name": "Metaballs",
+        "name": "Organic | Amber",
+        "parameters": {
+          "video/source/Grid": 3.0,
+          "video/source/Blend": "Minimal",
+          "video/source/Size": 0.78,
+          "video/source/Distance": 0.5,
+          "video/source/Radius": 0.5095292721822746,
+          "video/source/Fuzzyness": 0.18,
+          "video/source/Speed": 0.35,
+          "video/source/Position X": 0.0,
+          "video/source/Position Y": 0.0,
+          "video/source/Color": "#ed9768ff",
+          "video/source/BG Color": "#00000000"
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 3,
+        "column": 3,
+        "source_name": "Rings",
+        "name": "Groove | Teal Rings",
+        "parameters": {
+          "video/source/Num Rings": 7.0,
+          "video/source/Size": 0.85,
+          "video/source/Spacing": 0.35,
+          "video/source/Line Width": 0.07,
+          "video/source/Style": "Stroke",
+          "video/source/Gap": 70.0,
+          "video/source/Rotation": -2.826942186007301,
+          "video/source/Rotation Step": 60.0,
+          "video/source/Rotation Alternate": true,
+          "video/source/Color 1": "#26ccbaff",
+          "video/source/Color 2": "#d4964aff"
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 3,
+        "column": 4,
+        "source_name": "Shaper",
+        "name": "Build | Amber Shape",
+        "parameters": {
+          "video/source/Scale": 0.7257581218870284,
+          "video/source/Noise Type": "Hatched",
+          "video/source/Noise Amount": 0.06000000000000005,
+          "video/source/Noise Speed": 0.25,
+          "video/source/Color": "#f0ab4aff",
+          "video/source/Outline": 0.08,
+          "video/source/Outline Color": "#ffe2a4ff"
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 3,
+        "column": 5,
+        "source_name": "Rings",
+        "name": "Peak | Violet Rings",
+        "parameters": {
+          "video/source/Num Rings": 13.0,
+          "video/source/Size": 1.006537275024791,
+          "video/source/Spacing": 0.23,
+          "video/source/Line Width": 0.05999999999999999,
+          "video/source/Style": "Stroke",
+          "video/source/Gap": 90.0,
+          "video/source/Rotation": 0.0,
+          "video/source/Rotation Step": 32.0,
+          "video/source/Rotation Alternate": true,
+          "video/source/Color 1": "#b769e0ff",
+          "video/source/Color 2": "#25d1beff"
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 3,
+        "column": 6,
+        "source_name": "Spiral",
+        "name": "Motion | Teal Spiral",
+        "parameters": {
+          "video/source/Direction": "Clockwise",
+          "video/source/Control Mode": "Even",
+          "video/source/Spread Even": 2.2,
+          "video/source/Detail": 1.0,
+          "video/source/Speed": 0.4,
+          "video/source/Zoom": 1.0505249682417896,
+          "video/source/Leafs": 3.0,
+          "video/source/Distortion": 4.0,
+          "video/source/Fuzzyness": 0.2,
+          "video/source/Ramification": 0.0,
+          "video/source/Button": false,
+          "video/source/Button Size": 1.0,
+          "video/source/Button Fuzzyness": 0.1,
+          "video/source/Color": "#50cdb5ff",
+          "video/source/BG Color": "#00000000"
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 5,
+        "column": 9,
+        "source_name": "Text Block",
+        "name": "Main Test Label",
+        "parameters": {
+          "video/source/Text": "MAIN\n2688 x 1536",
+          "video/source/Font": "Arial",
+          "video/source/Style": "Bold",
+          "video/source/Color": "#ffffffff",
+          "video/source/Size": 1.0,
+          "video/source/Alignment": "Center",
+          "video/source/AlignmentVertically": "Center",
+          "video/source/Line Width": 3840.0,
+          "video/source/Position X": 0.0,
+          "video/source/Position Y": 0.0,
+          "video/source/Rotation": 0.0,
+          "video/source/Scale": 0.8,
+          "video/source/Spacing X": 0.0,
+          "video/source/Spacing Y": 0.0,
+          "video/source/Outline Color": "#000000ff",
+          "video/source/Outline Width": 0.03,
+          "video/source/Glow In": 0.0,
+          "video/source/Glow Out": 0.0
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 6,
+        "column": 7,
+        "source_name": "Gradient",
+        "name": "Imag Standby | Safety Base",
+        "parameters": {
+          "video/source/Method": "2 Colors",
+          "video/source/Color 1": "#101820ff",
+          "video/source/Color 2": "#17352fff",
+          "video/source/Mode": "Smooth",
+          "video/source/Dither": 0.0,
+          "video/source/Type": "Vertical"
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 7,
+        "column": 1,
+        "source_name": "Test Card",
+        "name": "Atem Pending | Test Input",
+        "parameters": {
+          "video/source/Show Time": false,
+          "video/source/Show Wipe": false
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 8,
+        "column": 1,
+        "source_name": "Video Router",
+        "name": "Camera Clean",
+        "parameters": {},
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 8,
+        "column": 2,
+        "source_name": "Video Router",
+        "name": "Camera Mono",
+        "parameters": {},
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 8,
+        "column": 3,
+        "source_name": "Video Router",
+        "name": "Camera Echo",
+        "parameters": {},
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 8,
+        "column": 4,
+        "source_name": "Video Router",
+        "name": "Camera Prism",
+        "parameters": {},
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 8,
+        "column": 5,
+        "source_name": "Video Router",
+        "name": "Camera RGB Stutter",
+        "parameters": {},
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 8,
+        "column": 6,
+        "source_name": "Video Router",
+        "name": "Camera Freeze Hold",
+        "parameters": {},
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 9,
+        "column": 1,
+        "source_name": "Text Block",
+        "name": "Input Status | Test Only",
+        "parameters": {
+          "video/source/Text": "TEST INPUT\nATEM OFFLINE",
+          "video/source/Font": "Arial",
+          "video/source/Style": "Bold",
+          "video/source/Color": "#ffbb66ff",
+          "video/source/Size": 1.0,
+          "video/source/Alignment": "Center",
+          "video/source/AlignmentVertically": "Center",
+          "video/source/Line Width": 3840.0,
+          "video/source/Position X": 0.0,
+          "video/source/Position Y": 520.0,
+          "video/source/Rotation": 0.0,
+          "video/source/Scale": 0.8,
+          "video/source/Spacing X": 0.0,
+          "video/source/Spacing Y": 0.0,
+          "video/source/Outline Color": "#000000ff",
+          "video/source/Outline Width": 0.03,
+          "video/source/Glow In": 0.0,
+          "video/source/Glow Out": 0.0
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 9,
+        "column": 2,
+        "source_name": "Text Block",
+        "name": "Input Status | Test Only",
+        "parameters": {
+          "video/source/Text": "TEST INPUT\nATEM OFFLINE",
+          "video/source/Font": "Arial",
+          "video/source/Style": "Bold",
+          "video/source/Color": "#ffbb66ff",
+          "video/source/Size": 1.0,
+          "video/source/Alignment": "Center",
+          "video/source/AlignmentVertically": "Center",
+          "video/source/Line Width": 3840.0,
+          "video/source/Position X": 0.0,
+          "video/source/Position Y": 520.0,
+          "video/source/Rotation": 0.0,
+          "video/source/Scale": 0.8,
+          "video/source/Spacing X": 0.0,
+          "video/source/Spacing Y": 0.0,
+          "video/source/Outline Color": "#000000ff",
+          "video/source/Outline Width": 0.03,
+          "video/source/Glow In": 0.0,
+          "video/source/Glow Out": 0.0
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 9,
+        "column": 3,
+        "source_name": "Text Block",
+        "name": "Input Status | Test Only",
+        "parameters": {
+          "video/source/Text": "TEST INPUT\nATEM OFFLINE",
+          "video/source/Font": "Arial",
+          "video/source/Style": "Bold",
+          "video/source/Color": "#ffbb66ff",
+          "video/source/Size": 1.0,
+          "video/source/Alignment": "Center",
+          "video/source/AlignmentVertically": "Center",
+          "video/source/Line Width": 3840.0,
+          "video/source/Position X": 0.0,
+          "video/source/Position Y": 520.0,
+          "video/source/Rotation": 0.0,
+          "video/source/Scale": 0.8,
+          "video/source/Spacing X": 0.0,
+          "video/source/Spacing Y": 0.0,
+          "video/source/Outline Color": "#000000ff",
+          "video/source/Outline Width": 0.03,
+          "video/source/Glow In": 0.0,
+          "video/source/Glow Out": 0.0
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 9,
+        "column": 4,
+        "source_name": "Text Block",
+        "name": "Input Status | Test Only",
+        "parameters": {
+          "video/source/Text": "TEST INPUT\nATEM OFFLINE",
+          "video/source/Font": "Arial",
+          "video/source/Style": "Bold",
+          "video/source/Color": "#ffbb66ff",
+          "video/source/Size": 1.0,
+          "video/source/Alignment": "Center",
+          "video/source/AlignmentVertically": "Center",
+          "video/source/Line Width": 3840.0,
+          "video/source/Position X": 0.0,
+          "video/source/Position Y": 520.0,
+          "video/source/Rotation": 0.0,
+          "video/source/Scale": 0.8,
+          "video/source/Spacing X": 0.0,
+          "video/source/Spacing Y": 0.0,
+          "video/source/Outline Color": "#000000ff",
+          "video/source/Outline Width": 0.03,
+          "video/source/Glow In": 0.0,
+          "video/source/Glow Out": 0.0
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 9,
+        "column": 5,
+        "source_name": "Text Block",
+        "name": "Input Status | Test Only",
+        "parameters": {
+          "video/source/Text": "TEST INPUT\nATEM OFFLINE",
+          "video/source/Font": "Arial",
+          "video/source/Style": "Bold",
+          "video/source/Color": "#ffbb66ff",
+          "video/source/Size": 1.0,
+          "video/source/Alignment": "Center",
+          "video/source/AlignmentVertically": "Center",
+          "video/source/Line Width": 3840.0,
+          "video/source/Position X": 0.0,
+          "video/source/Position Y": 520.0,
+          "video/source/Rotation": 0.0,
+          "video/source/Scale": 0.8,
+          "video/source/Spacing X": 0.0,
+          "video/source/Spacing Y": 0.0,
+          "video/source/Outline Color": "#000000ff",
+          "video/source/Outline Width": 0.03,
+          "video/source/Glow In": 0.0,
+          "video/source/Glow Out": 0.0
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 9,
+        "column": 6,
+        "source_name": "Text Block",
+        "name": "Input Status | Test Only",
+        "parameters": {
+          "video/source/Text": "TEST INPUT\nATEM OFFLINE",
+          "video/source/Font": "Arial",
+          "video/source/Style": "Bold",
+          "video/source/Color": "#ffbb66ff",
+          "video/source/Size": 1.0,
+          "video/source/Alignment": "Center",
+          "video/source/AlignmentVertically": "Center",
+          "video/source/Line Width": 3840.0,
+          "video/source/Position X": 0.0,
+          "video/source/Position Y": 520.0,
+          "video/source/Rotation": 0.0,
+          "video/source/Scale": 0.8,
+          "video/source/Spacing X": 0.0,
+          "video/source/Spacing Y": 0.0,
+          "video/source/Outline Color": "#000000ff",
+          "video/source/Outline Width": 0.03,
+          "video/source/Glow In": 0.0,
+          "video/source/Glow Out": 0.0
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 9,
+        "column": 7,
+        "source_name": "Gradient",
+        "name": "Imag Standby | Input Cover",
+        "parameters": {
+          "video/source/Method": "2 Colors",
+          "video/source/Color 1": "#101820ff",
+          "video/source/Color 2": "#17352fff",
+          "video/source/Mode": "Smooth",
+          "video/source/Dither": 0.0,
+          "video/source/Type": "Vertical"
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 9,
+        "column": 8,
+        "source_name": "Solid Color",
+        "name": "Imag Black | Input Cover",
+        "parameters": {
+          "video/source/Color": "#000000ff"
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "clip",
+      "arguments": {
+        "action": "open",
+        "layer": 9,
+        "column": 9,
+        "source_name": "Text Block",
+        "name": "Imag Test Label | Input Pending",
+        "parameters": {
+          "video/source/Text": "TEST INPUT\nATEM OFFLINE",
+          "video/source/Font": "Arial",
+          "video/source/Style": "Bold",
+          "video/source/Color": "#ffbb66ff",
+          "video/source/Size": 1.0,
+          "video/source/Alignment": "Center",
+          "video/source/AlignmentVertically": "Center",
+          "video/source/Line Width": 3840.0,
+          "video/source/Position X": 0.0,
+          "video/source/Position Y": 520.0,
+          "video/source/Rotation": 0.0,
+          "video/source/Scale": 0.8,
+          "video/source/Spacing X": 0.0,
+          "video/source/Spacing Y": 0.0,
+          "video/source/Outline Color": "#000000ff",
+          "video/source/Outline Width": 0.03,
+          "video/source/Glow In": 0.0,
+          "video/source/Glow Out": 0.0
+        },
+        "verbose": false
+      }
+    }
+  ],
+  "effect_operations": [
+    {
+      "tool": "effect",
+      "arguments": {
+        "action": "add",
+        "layer": 3,
+        "column": 3,
+        "effect_name": "Bloom",
+        "parameters": {
+          "Opacity": 1.0,
+          "Amount": 0.25,
+          "Threshold": 0.45,
+          "Knee": 0.1,
+          "Iterations": 2.0,
+          "Size": 0.15,
+          "Gaussian": 0.5
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "effect",
+      "arguments": {
+        "action": "add",
+        "layer": 3,
+        "column": 5,
+        "effect_name": "Bloom",
+        "parameters": {
+          "Opacity": 1.0,
+          "Amount": 0.35,
+          "Threshold": 0.4,
+          "Knee": 0.1,
+          "Iterations": 2.0,
+          "Size": 0.18,
+          "Gaussian": 0.5
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "effect",
+      "arguments": {
+        "action": "add",
+        "layer": 8,
+        "column": 2,
+        "effect_name": "Saturation",
+        "parameters": {
+          "Opacity": 1.0,
+          "Saturation": 0.0
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "effect",
+      "arguments": {
+        "action": "add",
+        "layer": 8,
+        "column": 3,
+        "effect_name": "Trails",
+        "parameters": {
+          "Opacity": 1.0,
+          "Feedback": 0.78,
+          "Mode": "Luma"
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "effect",
+      "arguments": {
+        "action": "add",
+        "layer": 8,
+        "column": 3,
+        "effect_name": "Colorize",
+        "parameters": {
+          "Opacity": 1.0,
+          "Color": "#71d8c5ff",
+          "Mode": "Color",
+          "Weighted": true,
+          "GreysKeep": false,
+          "GreysTolerance": 0.3,
+          "Invert": false,
+          "Contrast": 0.2
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "effect",
+      "arguments": {
+        "action": "add",
+        "layer": 8,
+        "column": 4,
+        "effect_name": "Mirror",
+        "parameters": {
+          "Opacity": 1.0,
+          "X": 0.5,
+          "Y": 0.0,
+          "In / Out": 1.0,
+          "Flip X": false,
+          "Flip Y": false,
+          "Black BG": true
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "effect",
+      "arguments": {
+        "action": "add",
+        "layer": 8,
+        "column": 4,
+        "effect_name": "Kaleidoscope",
+        "parameters": {
+          "Opacity": 1.0,
+          "Angles": 0.24,
+          "Rotation": 0.05,
+          "Zoom": 0.55,
+          "Input Rotation": 0.0,
+          "Black BG": true
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "effect",
+      "arguments": {
+        "action": "add",
+        "layer": 8,
+        "column": 5,
+        "effect_name": "Shift RGB",
+        "parameters": {
+          "Opacity": 1.0,
+          "Distance": 0.12,
+          "Mode": "Shift X",
+          "R": 0.08000000000000007,
+          "G": 0.0,
+          "B": -0.07999999999999996,
+          "Black BG": true
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "effect",
+      "arguments": {
+        "action": "add",
+        "layer": 8,
+        "column": 5,
+        "effect_name": "Stop Motion",
+        "parameters": {
+          "Opacity": 1.0,
+          "Frequency": 0.55,
+          "Frame Count": 0.15,
+          "Black BG": true
+        },
+        "verbose": false
+      }
+    },
+    {
+      "tool": "effect",
+      "arguments": {
+        "action": "add",
+        "layer": 8,
+        "column": 6,
+        "effect_name": "Freeze",
+        "parameters": {
+          "Opacity": 1.0,
+          "X": 0.0,
+          "Y": 0.0,
+          "Frozen solid": true,
+          "Black BG": true
+        },
+        "verbose": false
+      }
+    }
+  ],
+  "slots": [
+    [
+      1,
+      7
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      5,
+      9
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      8,
+      3
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      8,
+      5
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      9,
+      1
+    ],
+    [
+      9,
+      2
+    ],
+    [
+      9,
+      3
+    ],
+    [
+      9,
+      4
+    ],
+    [
+      9,
+      5
+    ],
+    [
+      9,
+      6
+    ],
+    [
+      9,
+      7
+    ],
+    [
+      9,
+      8
+    ],
+    [
+      9,
+      9
+    ]
+  ],
+  "group_pixelmaps": {
+    "Content": {
+      "x": 576,
+      "y": 312,
+      "width": 2688,
+      "height": 1536
+    },
+    "Imag": {
+      "x": 1408,
+      "y": 312,
+      "width": 1024,
+      "height": 1536
+    }
+  }
+}

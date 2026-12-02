@@ -1,0 +1,173 @@
+{
+  "name": {
+    "value": "Flachau_2026"
+  },
+  "layergroups": [
+    {
+      "id": 1796053321007,
+      "video": {
+        "effects": [
+          {
+            "id": 1796151540996,
+            "display_name": "KM Black Beat",
+            "params": {
+              "Opacity": {
+                "id": 1796151540998
+              }
+            },
+            "bypassed": {
+              "id": 1796151540995
+            }
+          },
+          {
+            "id": 1796151542833,
+            "display_name": "KM Black Double",
+            "params": {
+              "Opacity": {
+                "id": 1796151542835
+              }
+            },
+            "bypassed": {
+              "id": 1796151542832
+            }
+          },
+          {
+            "id": 1796151543758,
+            "display_name": "KM White Beat",
+            "params": {
+              "Opacity": {
+                "id": 1796151543760
+              }
+            },
+            "bypassed": {
+              "id": 1796151543757
+            }
+          },
+          {
+            "id": 1796151544683,
+            "display_name": "KM White Double",
+            "params": {
+              "Opacity": {
+                "id": 1796151544685
+              }
+            },
+            "bypassed": {
+              "id": 1796151544682
+            }
+          },
+          {
+            "id": 1796151545608,
+            "display_name": "KM Red Double",
+            "params": {
+              "Opacity": {
+                "id": 1796151545610
+              }
+            },
+            "bypassed": {
+              "id": 1796151545607
+            }
+          },
+          {
+            "id": 1796151546533,
+            "display_name": "KM Soft Pulse",
+            "params": {
+              "Opacity": {
+                "id": 1796151546535
+              }
+            },
+            "bypassed": {
+              "id": 1796151546532
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": 1796053322670,
+      "video": {
+        "effects": [
+          {
+            "id": 1796151552018,
+            "display_name": "KM IMAG Black Beat",
+            "params": {
+              "Opacity": {
+                "id": 1796151552020
+              }
+            },
+            "bypassed": {
+              "id": 1796151552017
+            }
+          },
+          {
+            "id": 1796151552943,
+            "display_name": "KM IMAG Black Double",
+            "params": {
+              "Opacity": {
+                "id": 1796151552945
+              }
+            },
+            "bypassed": {
+              "id": 1796151552942
+            }
+          },
+          {
+            "id": 1796151553868,
+            "display_name": "KM IMAG White Beat",
+            "params": {
+              "Opacity": {
+                "id": 1796151553870
+              }
+            },
+            "bypassed": {
+              "id": 1796151553867
+            }
+          },
+          {
+            "id": 1796151554793,
+            "display_name": "KM IMAG White Double",
+            "params": {
+              "Opacity": {
+                "id": 1796151554795
+              }
+            },
+            "bypassed": {
+              "id": 1796151554792
+            }
+          },
+          {
+            "id": 1796151555718,
+            "display_name": "KM IMAG Red Double",
+            "params": {
+              "Opacity": {
+                "id": 1796151555720
+              }
+            },
+            "bypassed": {
+              "id": 1796151555717
+            }
+          },
+          {
+            "id": 1796151556643,
+            "display_name": "KM IMAG Soft Pulse",
+            "params": {
+              "Opacity": {
+                "id": 1796151556645
+              }
+            },
+            "bypassed": {
+              "id": 1796151556642
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "layers": [
+    {
+      "id": 1796053324931,
+      "active_clip": {
+        "id": 1796149863116
+      }
+    }
+  ]
+}

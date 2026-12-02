@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-02",
+  "composition": {
+    "file": "resolume/Flachau_2026.avc",
+    "bytes": 30071396,
+    "savedAtUTC": "2026-12-02T16:51:28.966049+00:00",
+    "sha256": "d95f81cc286c6d98f5ec67d92a874b9fb018da2a0d547beaa7de700d9348f56f",
+    "allTwelveStrobeNamesPresent": true
+  },
+  "scope": "Flachau show pages 100-112 and the two local Arena connections only",
+  "excluded": [
+    "media files",
+    "PTZ connections",
+    "previous Companion pages 1-99",
+    "physical surface serials",
+    "local logs and debug snapshots",
+    "third-party source maps"
+  ],
+  "testedArena": "7.29.0 rev33052",
+  "testedCompanion": "5.1.3+10036-stable-93ea3fa61c"
+}
