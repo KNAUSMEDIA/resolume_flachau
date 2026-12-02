@@ -1,0 +1,36 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import {execFileSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
+
+const root = new URL('../', import.meta.url);
+const read = async path => JSON.parse(await fs.readFile(new URL(path, root), 'utf8'));
+const manifest = await read('windows/controller/SHOW_MANIFEST.json');
+const strobes = await read('windows/controller/STROBES.json');
+const schedule = await read('windows/controller/PREPOST_PLAN.json');
+const profile = await read('windows/companion/Flachau_SHOW_ONLY_Windows.companionconfig');
+const composition = await fs.readFile(new URL('windows/resolume/Flachau_2026_DXV_Windows.avc', root));
+
+assert.equal(manifest.composition, 'Flachau_2026_DXV_Windows');
+assert.equal(strobes.composition, manifest.composition);
+assert.deepEqual(schedule.plans.map(plan => plan.name), ['FR Vorprogramm', 'FR Nachprogramm', 'SA Vorprogramm', 'SA Nachprogramm']);
+assert.equal(Object.keys(profile.pages).length, 113);
+assert.equal(profile.pages[113].name, 'Vor-/Nachprogramm');
+assert(profile.surfaces['emulator:km-show-xl'].groupConfig.allowed_page_ids.includes(profile.pages[113].id));
+assert(profile.custom_variables.kmxl_prepost_active);
+assert(JSON.stringify(profile.pages[112].controls['2']['3']).includes('VOR/'));
+for (const key of ['fr-before', 'fr-after', 'sa-before', 'sa-after', 'stop']) {
+  assert(JSON.stringify(profile.pages[113]).includes(`/km/xl/prepost/${key}`));
+}
+for (const plan of schedule.plans) {
+  assert(composition.includes(Buffer.from(String(plan.deckId))));
+  assert(plan.entries.length > 0);
+  for (const entry of plan.entries) for (const variant of entry.variants) {
+    assert(variant.seconds > 0);
+    for (const id of [variant.centerId, variant.sideId].filter(Boolean)) assert(composition.includes(Buffer.from(String(id))));
+  }
+}
+for (const name of ['bridge', 'arena_control', 'companion_rpc', 'labels', 'prepost_scheduler', 'strobes']) {
+  execFileSync(process.execPath, ['--check', fileURLToPath(new URL(`windows/controller/${name}.mjs`, root))]);
+}
+console.log(JSON.stringify({passed: true, pages: 113, prepostDecks: schedule.plans.length, controllerSyntaxValid: true}));

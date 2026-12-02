@@ -8,6 +8,7 @@
   "scripts": {
     "start": "node controller/bridge.mjs",
     "test": "node tests/strobes.test.mjs",
-    "check": "node scripts/validate.mjs"
+    "check": "node scripts/validate.mjs",
+    "check:windows": "node scripts/validate-windows.mjs"
   }
 }

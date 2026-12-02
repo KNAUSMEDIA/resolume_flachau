@@ -2,6 +2,10 @@
 
 Showumgebung für **Resolume Arena**, **Bitfocus Companion** und **Stream Deck XL**. Enthalten sind die gespeicherte Arena-Composition, das Flachau-Output-Preset, die Show-Steuerung und die Companion-Seiten. Stand: **2. Dezember 2026**.
 
+## Windows-Show mit Vor- und Nachprogramm
+
+Die aktuelle Windows-Fassung liegt unter [windows/](windows/README.md). Sie enthält die DXV-Komposition, den dazu passenden Controller und die Companion-Seite **113** für Freitag/Samstag vor und nach dem Event. Auf der FX-Seite **112** öffnet **VOR/NACH** diese Steuerseite. Die ursprüngliche Mac-Fassung in den übrigen Ordnern bleibt erhalten.
+
 ## Aktueller Umfang
 
 - 3840 × 2160 bei 50 fps; getrennte Gruppen **Content** und **Imag**.

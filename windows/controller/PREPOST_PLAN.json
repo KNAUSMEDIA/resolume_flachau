@@ -1,0 +1,1173 @@
+{
+  "version": 1,
+  "plans": [
+    {
+      "name": "FR Vorprogramm",
+      "deckId": 1796230812344,
+      "entries": [
+        {
+          "position": 1,
+          "variants": [
+            {
+              "column": 1,
+              "seconds": 127,
+              "centerId": 1796230812606,
+              "sideId": 1796230813374,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\01_Flachau_UnserFlachau_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\01_Flachau_UnserFlachau_2x3.mov"
+            },
+            {
+              "column": 34,
+              "seconds": 46,
+              "centerId": 1796230816233,
+              "sideId": 1796230816221,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\01_Flachau_SOMMER_hero_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\01_Flachau_SOMMER_hero_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "variants": [
+            {
+              "column": 2,
+              "seconds": 15,
+              "centerId": 1796230812607,
+              "sideId": 1796230813375,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\02_LogoSchneeflocke_V1_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\02_LogoSchneeflocke_V1_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "variants": [
+            {
+              "column": 3,
+              "seconds": 25,
+              "centerId": 1796230812608,
+              "sideId": 1796230813376,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\03_Sponsoren_BYD_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\03_Sponsoren_BYD_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "variants": [
+            {
+              "column": 4,
+              "seconds": 15,
+              "centerId": 1796230812609,
+              "sideId": 1796230813377,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\04_FRLineup_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\04_FR_timetable_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "variants": [
+            {
+              "column": 5,
+              "seconds": 15,
+              "centerId": 1796230812610,
+              "sideId": 1796230813378,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\05_Flachau_WINTER_Sowasvonwinter_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\05_Flachau_WINTER_Sowasvonwinter_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 6,
+          "variants": [
+            {
+              "column": 6,
+              "seconds": 15,
+              "centerId": 1796230812611,
+              "sideId": 1796230813379,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\06_Pfand_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\06_Pfand_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 7,
+          "variants": [
+            {
+              "column": 7,
+              "seconds": 34,
+              "centerId": 1796230812612,
+              "sideId": 1796230813380,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\07_Sponsoren_theheatcompany_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\07_Sponsoren_theheatcompany_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 8,
+          "variants": [
+            {
+              "column": 8,
+              "seconds": 15,
+              "centerId": 1796230812613,
+              "sideId": 1796230813381,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\08_AG_SFLogo_V2_statisch_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\08_AG_SFLogo_V2_statisch_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 9,
+          "variants": [
+            {
+              "column": 9,
+              "seconds": 11,
+              "centerId": 1796230812614,
+              "sideId": 1796230813382,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\09_Flachau_SOMMER_Urgestein_CUT_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\09_Flachau_SOMMER_Urgestein_CUT_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 10,
+          "variants": [
+            {
+              "column": 10,
+              "seconds": 15,
+              "centerId": 1796230815681,
+              "sideId": 1796230815669,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\10_FRLineup_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\10_FR_timetable.mov"
+            }
+          ]
+        },
+        {
+          "position": 11,
+          "variants": [
+            {
+              "column": 11,
+              "seconds": 25,
+              "centerId": 1796230815704,
+              "sideId": 1796230815692,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\11_Flachau_WELTCUP_LightsOn_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\11_Flachau_WELTCUP_LightsON_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 12,
+          "variants": [
+            {
+              "column": 12,
+              "seconds": 15,
+              "centerId": 1796230815727,
+              "sideId": 1796230815715,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\12_AG_Merch_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\30_AG_Merch_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 13,
+          "variants": [
+            {
+              "column": 13,
+              "seconds": 29,
+              "centerId": 1796230815750,
+              "sideId": 1796230815738,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\13_Sponsoren_Steiner_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\13_S_Steiner_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 14,
+          "variants": [
+            {
+              "column": 14,
+              "seconds": 15,
+              "centerId": 1796230815773,
+              "sideId": 1796230815761,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\14_AG_FlachauLogo_statisch_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\14_AG_FlachauLogo_statisch_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 15,
+          "variants": [
+            {
+              "column": 15,
+              "seconds": 11,
+              "centerId": 1796230815796,
+              "sideId": 1796230815784,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\15_Flachau_SOMMER_Sepp_CUT_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\15_Flachau_SOMMER_Sepp_CUT_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 16,
+          "variants": [
+            {
+              "column": 16,
+              "seconds": 15,
+              "centerId": 1796230815819,
+              "sideId": 1796230815807,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\16FRLineup_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\16_FRtimetable.mov"
+            }
+          ]
+        },
+        {
+          "position": 17,
+          "variants": [
+            {
+              "column": 17,
+              "seconds": 15,
+              "centerId": 1796230815842,
+              "sideId": 1796230815830,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\17_Flachau_WINTER_family_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\17_Flachau_WINTER_family_15s_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 18,
+          "variants": [
+            {
+              "column": 18,
+              "seconds": 15,
+              "centerId": 1796230815865,
+              "sideId": 1796230815853,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\18_quotes_lifeisbetterinthesnow_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\18_quotes_Lifeisbetterinthesnow.mov"
+            }
+          ]
+        },
+        {
+          "position": 19,
+          "variants": [
+            {
+              "column": 19,
+              "seconds": 15,
+              "centerId": 1796230815888,
+              "sideId": 1796230815876,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\19_Sponsoren_Atoomic_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\19_S_Atomic_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 20,
+          "variants": [
+            {
+              "column": 20,
+              "seconds": 15,
+              "centerId": 1796230815911,
+              "sideId": 1796230815899,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\20_AG_Logo_Schneeflocke_V2_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\20_AG_Logo_Schneeflocke_V2_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 21,
+          "variants": [
+            {
+              "column": 21,
+              "seconds": 11,
+              "centerId": 1796230815934,
+              "sideId": 1796230815922,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\21_Flachau_SOMMER_Jugend_CUT_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\21_Flachau_SOMMER_Jugend_CUT_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 22,
+          "variants": [
+            {
+              "column": 22,
+              "seconds": 15,
+              "centerId": 1796230815957,
+              "sideId": 1796230815945,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\22_FRLineup_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\22_FR_timetable.mov"
+            }
+          ]
+        },
+        {
+          "position": 23,
+          "variants": [
+            {
+              "column": 23,
+              "seconds": 30,
+              "centerId": 1796230815980,
+              "sideId": 1796230815968,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\23_Flachau_WELTLCUP_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\23_Flachau_WELTCUP_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 24,
+          "variants": [
+            {
+              "column": 24,
+              "seconds": 15,
+              "centerId": 1796230816003,
+              "sideId": 1796230815991,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\24_AG_02_Pfand_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\24_AG_Pfand_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 25,
+          "variants": [
+            {
+              "column": 25,
+              "seconds": 31,
+              "centerId": null,
+              "sideId": 1796230816014,
+              "centerPath": null,
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\25_Flachau_FlachauxAbsolutPark_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 26,
+          "variants": [
+            {
+              "column": 26,
+              "seconds": 15,
+              "centerId": 1796230816049,
+              "sideId": 1796230816037,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\31_AG_SFLogo_V2_statisch_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\08_AG_SFLogo_V2_statisch_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 27,
+          "variants": [
+            {
+              "column": 27,
+              "seconds": 11,
+              "centerId": 1796230816072,
+              "sideId": 1796230816060,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\27_Flachau_SOMMER_Kind_CUT_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\27_Flachau_SOMMER_Kind_CUT_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 28,
+          "variants": [
+            {
+              "column": 28,
+              "seconds": 15,
+              "centerId": 1796230816095,
+              "sideId": 1796230816083,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\28_FRLineup_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\28_FR_timetab.mov"
+            }
+          ]
+        },
+        {
+          "position": 29,
+          "variants": [
+            {
+              "column": 29,
+              "seconds": 20,
+              "centerId": 1796230816118,
+              "sideId": 1796230816106,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\29_Flachau_SnowSpace_Hermannvision_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\29_Flachau_SnowSpace_Hermannvision_2x3_1.mov"
+            }
+          ]
+        },
+        {
+          "position": 30,
+          "variants": [
+            {
+              "column": 30,
+              "seconds": 15,
+              "centerId": 1796230816141,
+              "sideId": 1796230816129,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\30_AG_Merch_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\30_AG_Merch_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 31,
+          "variants": [
+            {
+              "column": 31,
+              "seconds": 16,
+              "centerId": 1796230816164,
+              "sideId": 1796230816152,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\31_AG_SFLogo_V2_statisch_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\31_Flachau_SF_Flight2_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 32,
+          "variants": [
+            {
+              "column": 32,
+              "seconds": 15,
+              "centerId": 1796230816187,
+              "sideId": 1796230816175,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\32_quotes_winterlooksgood_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\32_quotes_winterlooksgood.mov"
+            },
+            {
+              "column": 35,
+              "seconds": 15,
+              "centerId": 1796230816256,
+              "sideId": 1796230816244,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\32_quotes_stayfrosty_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\32_quotes_stayfrosty_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 33,
+          "variants": [
+            {
+              "column": 33,
+              "seconds": 11,
+              "centerId": 1796230816210,
+              "sideId": 1796230816198,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\33_Flachau_SOMMER_Hermann_CUT_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\33_Flachau_SOMMER_Hermann_CUT_2x3.mov"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FR Nachprogramm",
+      "deckId": 1796230893439,
+      "entries": [
+        {
+          "position": 1,
+          "variants": [
+            {
+              "column": 1,
+              "seconds": 15,
+              "centerId": null,
+              "sideId": 1796230893733,
+              "centerPath": null,
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_01_LogoSchneeflocke_V1_2x3.mov"
+            },
+            {
+              "column": 8,
+              "seconds": 15,
+              "centerId": null,
+              "sideId": 1796230893740,
+              "centerPath": null,
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_01_LogoSchneeflocke_V2_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "variants": [
+            {
+              "column": 2,
+              "seconds": 15,
+              "centerId": null,
+              "sideId": 1796230893734,
+              "centerPath": null,
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_02_Pfand_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "variants": [
+            {
+              "column": 3,
+              "seconds": 25,
+              "centerId": null,
+              "sideId": 1796230893735,
+              "centerPath": null,
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_03_Sponsoren_BYD_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "variants": [
+            {
+              "column": 4,
+              "seconds": 15,
+              "centerId": null,
+              "sideId": 1796230893736,
+              "centerPath": null,
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_04_SFLogo_V1_statisch_2x3.mov"
+            },
+            {
+              "column": 9,
+              "seconds": 15,
+              "centerId": null,
+              "sideId": 1796230893741,
+              "centerPath": null,
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_04_SFLogo_V2_statisch_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "variants": [
+            {
+              "column": 5,
+              "seconds": 15,
+              "centerId": null,
+              "sideId": 1796230893737,
+              "centerPath": null,
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_05_AFTERPARTIES_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 6,
+          "variants": [
+            {
+              "column": 6,
+              "seconds": 34,
+              "centerId": null,
+              "sideId": 1796230893738,
+              "centerPath": null,
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_06_Sponsoren_theheatcompany_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 7,
+          "variants": [
+            {
+              "column": 7,
+              "seconds": 15,
+              "centerId": null,
+              "sideId": 1796230893739,
+              "centerPath": null,
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_07_AFTERPARTIES_Dipsanddrops_2x4.mov"
+            },
+            {
+              "column": 10,
+              "seconds": 15,
+              "centerId": null,
+              "sideId": 1796230894381,
+              "centerPath": null,
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_07_AFTERPARTIES_Glueckskind.mov"
+            },
+            {
+              "column": 11,
+              "seconds": 15,
+              "centerId": null,
+              "sideId": 1796230894404,
+              "centerPath": null,
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_07_Afterparties_Gutshof_FR.mov"
+            },
+            {
+              "column": 12,
+              "seconds": 15,
+              "centerId": null,
+              "sideId": 1796230894427,
+              "centerPath": null,
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_07_AFTERPARTIES_Hofstadl.mov"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SA Vorprogramm",
+      "deckId": 1796230907478,
+      "entries": [
+        {
+          "position": 1,
+          "variants": [
+            {
+              "column": 1,
+              "seconds": 127,
+              "centerId": 1796230907554,
+              "sideId": 1796230907764,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\01_Flachau_UnserFlachau_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\01_Flachau_UnserFlachau_2x3.mov"
+            },
+            {
+              "column": 34,
+              "seconds": 46,
+              "centerId": 1796230909040,
+              "sideId": 1796230909028,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\01_Flachau_SOMMER_hero_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\01_Flachau_SOMMER_hero_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "variants": [
+            {
+              "column": 2,
+              "seconds": 15,
+              "centerId": 1796230907555,
+              "sideId": 1796230907765,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\02_LogoSchneeflocke_V1_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\02_LogoSchneeflocke_V1_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "variants": [
+            {
+              "column": 3,
+              "seconds": 25,
+              "centerId": 1796230907556,
+              "sideId": 1796230907766,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\03_Sponsoren_BYD_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\03_Sponsoren_BYD_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "variants": [
+            {
+              "column": 4,
+              "seconds": 18,
+              "centerId": 1796230907557,
+              "sideId": 1796230907767,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\04_SALineup_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\04_SAtimetable.mov"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "variants": [
+            {
+              "column": 5,
+              "seconds": 15,
+              "centerId": 1796230907558,
+              "sideId": 1796230907768,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\05_Flachau_WINTER_Sowasvonwinter_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\05_Flachau_WINTER_Sowasvonwinter_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 6,
+          "variants": [
+            {
+              "column": 6,
+              "seconds": 15,
+              "centerId": 1796230907559,
+              "sideId": 1796230907769,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\06_Pfand_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\06_Pfand_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 7,
+          "variants": [
+            {
+              "column": 7,
+              "seconds": 34,
+              "centerId": 1796230907560,
+              "sideId": 1796230907770,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\07_Sponsoren_theheatcompany_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\07_Sponsoren_theheatcompany_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 8,
+          "variants": [
+            {
+              "column": 8,
+              "seconds": 15,
+              "centerId": 1796230907561,
+              "sideId": 1796230907771,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\08_AG_SFLogo_V2_statisch_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\08_AG_SFLogo_V2_statisch_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 9,
+          "variants": [
+            {
+              "column": 9,
+              "seconds": 11,
+              "centerId": 1796230907562,
+              "sideId": 1796230907772,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\09_Flachau_SOMMER_Urgestein_CUT_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\09_Flachau_SOMMER_Urgestein_CUT_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 10,
+          "variants": [
+            {
+              "column": 10,
+              "seconds": 18,
+              "centerId": 1796230908488,
+              "sideId": 1796230908476,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\10_SALineup_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\10_SAtimetable.mov"
+            }
+          ]
+        },
+        {
+          "position": 11,
+          "variants": [
+            {
+              "column": 11,
+              "seconds": 25,
+              "centerId": 1796230908511,
+              "sideId": 1796230908499,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\11_Flachau_WELTCUP_LightsOn_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\11_Flachau_WELTCUP_LightsON_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 12,
+          "variants": [
+            {
+              "column": 12,
+              "seconds": 15,
+              "centerId": 1796230908534,
+              "sideId": 1796230908522,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\12_AG_Merch_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\30_AG_Merch_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 13,
+          "variants": [
+            {
+              "column": 13,
+              "seconds": 29,
+              "centerId": 1796230908557,
+              "sideId": 1796230908545,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\13_Sponsoren_Steiner_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\13_S_Steiner_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 14,
+          "variants": [
+            {
+              "column": 14,
+              "seconds": 15,
+              "centerId": 1796230908580,
+              "sideId": 1796230908568,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\14_AG_FlachauLogo_statisch_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\14_AG_FlachauLogo_statisch_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 15,
+          "variants": [
+            {
+              "column": 15,
+              "seconds": 11,
+              "centerId": 1796230908603,
+              "sideId": 1796230908591,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\15_Flachau_SOMMER_Sepp_CUT_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\15_Flachau_SOMMER_Sepp_CUT_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 16,
+          "variants": [
+            {
+              "column": 16,
+              "seconds": 18,
+              "centerId": 1796230908626,
+              "sideId": 1796230908614,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\16_SALineup.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\16_SAtimetable.mov"
+            }
+          ]
+        },
+        {
+          "position": 17,
+          "variants": [
+            {
+              "column": 17,
+              "seconds": 15,
+              "centerId": 1796230908649,
+              "sideId": 1796230908637,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\17_Flachau_WINTER_family_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\17_Flachau_WINTER_family_15s_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 18,
+          "variants": [
+            {
+              "column": 18,
+              "seconds": 15,
+              "centerId": 1796230908672,
+              "sideId": 1796230908660,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\18_quotes_lifeisbetterinthesnow_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\18_quotes_Lifeisbetterinthesnow.mov"
+            }
+          ]
+        },
+        {
+          "position": 19,
+          "variants": [
+            {
+              "column": 19,
+              "seconds": 15,
+              "centerId": 1796230908695,
+              "sideId": 1796230908683,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\19_Sponsoren_Atoomic_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\19_S_Atomic_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 20,
+          "variants": [
+            {
+              "column": 20,
+              "seconds": 15,
+              "centerId": 1796230908718,
+              "sideId": 1796230908706,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\20_AG_Logo_Schneeflocke_V2_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\20_AG_Logo_Schneeflocke_V2_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 21,
+          "variants": [
+            {
+              "column": 21,
+              "seconds": 11,
+              "centerId": 1796230908741,
+              "sideId": 1796230908729,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\21_Flachau_SOMMER_Jugend_CUT_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\21_Flachau_SOMMER_Jugend_CUT_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 22,
+          "variants": [
+            {
+              "column": 22,
+              "seconds": 18,
+              "centerId": 1796230908764,
+              "sideId": 1796230908752,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\22_SALineup.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\22_SAtimetable.mov"
+            }
+          ]
+        },
+        {
+          "position": 23,
+          "variants": [
+            {
+              "column": 23,
+              "seconds": 30,
+              "centerId": 1796230908787,
+              "sideId": 1796230908775,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\23_Flachau_WELTLCUP_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\23_Flachau_WELTCUP_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 24,
+          "variants": [
+            {
+              "column": 24,
+              "seconds": 15,
+              "centerId": 1796230908810,
+              "sideId": 1796230908798,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\24_AG_02_Pfand_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\24_AG_Pfand_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 25,
+          "variants": [
+            {
+              "column": 25,
+              "seconds": 31,
+              "centerId": null,
+              "sideId": 1796230908821,
+              "centerPath": null,
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\25_Flachau_FlachauxAbsolutPark_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 26,
+          "variants": [
+            {
+              "column": 26,
+              "seconds": 15,
+              "centerId": 1796230908856,
+              "sideId": 1796230908844,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\31_AG_SFLogo_V2_statisch_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\08_AG_SFLogo_V2_statisch_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 27,
+          "variants": [
+            {
+              "column": 27,
+              "seconds": 11,
+              "centerId": 1796230908879,
+              "sideId": 1796230908867,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\27_Flachau_SOMMER_Kind_CUT_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\27_Flachau_SOMMER_Kind_CUT_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 28,
+          "variants": [
+            {
+              "column": 28,
+              "seconds": 18,
+              "centerId": 1796230908902,
+              "sideId": 1796230908890,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\28_SALineup.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\28_SAtimetable.mov"
+            }
+          ]
+        },
+        {
+          "position": 29,
+          "variants": [
+            {
+              "column": 29,
+              "seconds": 20,
+              "centerId": 1796230908925,
+              "sideId": 1796230908913,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\29_Flachau_SnowSpace_Hermannvision_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\29_Flachau_SnowSpace_Hermannvision_2x3_1.mov"
+            }
+          ]
+        },
+        {
+          "position": 30,
+          "variants": [
+            {
+              "column": 30,
+              "seconds": 15,
+              "centerId": 1796230908948,
+              "sideId": 1796230908936,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\30_AG_Merch_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\30_AG_Merch_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 31,
+          "variants": [
+            {
+              "column": 31,
+              "seconds": 16,
+              "centerId": 1796230908971,
+              "sideId": 1796230908959,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\31_AG_SFLogo_V2_statisch_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\31_Flachau_SF_Flight2_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 32,
+          "variants": [
+            {
+              "column": 32,
+              "seconds": 15,
+              "centerId": 1796230908994,
+              "sideId": 1796230908982,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\32_quotes_winterlooksgood_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\32_quotes_winterlooksgood.mov"
+            },
+            {
+              "column": 35,
+              "seconds": 15,
+              "centerId": 1796230909063,
+              "sideId": 1796230909051,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\32_quotes_stayfrosty_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\32_quotes_stayfrosty_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 33,
+          "variants": [
+            {
+              "column": 33,
+              "seconds": 11,
+              "centerId": 1796230909017,
+              "sideId": 1796230909005,
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\33_Flachau_SOMMER_Hermann_CUT_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\33_Flachau_SOMMER_Hermann_CUT_2x3.mov"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SA Nachprogramm",
+      "deckId": 1796230974282,
+      "entries": [
+        {
+          "position": 1,
+          "variants": [
+            {
+              "column": 1,
+              "seconds": 15,
+              "centerId": null,
+              "sideId": 1796230974576,
+              "centerPath": null,
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_01_LogoSchneeflocke_V1_2x3.mov"
+            },
+            {
+              "column": 8,
+              "seconds": 15,
+              "centerId": null,
+              "sideId": 1796230974583,
+              "centerPath": null,
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_01_LogoSchneeflocke_V2_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "variants": [
+            {
+              "column": 2,
+              "seconds": 15,
+              "centerId": null,
+              "sideId": 1796230974577,
+              "centerPath": null,
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_02_Pfand_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "variants": [
+            {
+              "column": 3,
+              "seconds": 25,
+              "centerId": null,
+              "sideId": 1796230974578,
+              "centerPath": null,
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_03_Sponsoren_BYD_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "variants": [
+            {
+              "column": 4,
+              "seconds": 15,
+              "centerId": null,
+              "sideId": 1796230974579,
+              "centerPath": null,
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\nurSA!_SA_Shuttle_side.mov"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "variants": [
+            {
+              "column": 5,
+              "seconds": 15,
+              "centerId": null,
+              "sideId": 1796230974580,
+              "centerPath": null,
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_05_AFTERPARTIES_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 6,
+          "variants": [
+            {
+              "column": 6,
+              "seconds": 34,
+              "centerId": null,
+              "sideId": 1796230974581,
+              "centerPath": null,
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_06_Sponsoren_theheatcompany_2x3.mov"
+            }
+          ]
+        },
+        {
+          "position": 7,
+          "variants": [
+            {
+              "column": 7,
+              "seconds": 15,
+              "centerId": null,
+              "sideId": 1796230974582,
+              "centerPath": null,
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_07_AFTERPARTIES_Dipsanddrops_2x4.mov"
+            },
+            {
+              "column": 9,
+              "seconds": 15,
+              "centerId": null,
+              "sideId": 1796230974584,
+              "centerPath": null,
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_07_AFTERPARTIES_Glueckskind.mov"
+            },
+            {
+              "column": 10,
+              "seconds": 15,
+              "centerId": null,
+              "sideId": 1796230975224,
+              "centerPath": null,
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_07_Afterparties_Gutshof_SA.mov"
+            },
+            {
+              "column": 11,
+              "seconds": 15,
+              "centerId": null,
+              "sideId": 1796230975247,
+              "centerPath": null,
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_07_AFTERPARTIES_Hofstadl.mov"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

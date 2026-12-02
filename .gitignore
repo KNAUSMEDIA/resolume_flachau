@@ -17,3 +17,6 @@ tmp/
 *.avi
 *.wav
 *.mp3
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
