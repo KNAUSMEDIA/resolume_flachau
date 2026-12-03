@@ -13,7 +13,7 @@
               "seconds": 127,
               "centerId": 1796230812606,
               "sideId": 1796230813374,
-              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\01_Flachau_UnserFlachau_16x9.mov",
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\aktualisiert\\01_Flachau_UnserFlachau_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\01_Flachau_UnserFlachau_2x3.mov"
             },
             {
@@ -24,7 +24,9 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\01_Flachau_SOMMER_hero_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\01_Flachau_SOMMER_hero_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 1
         },
         {
           "position": 2,
@@ -34,10 +36,12 @@
               "seconds": 15,
               "centerId": 1796230812607,
               "sideId": 1796230813375,
-              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\02_LogoSchneeflocke_V1_16x9.mov",
-              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\02_LogoSchneeflocke_V1_2x3.mov"
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\aktualisiert\\02_LogoSchneeflocke_V1_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\aktualisiert\\02_LogoSchneeflocke_V1_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 2
         },
         {
           "position": 3,
@@ -50,7 +54,9 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\03_Sponsoren_BYD_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\03_Sponsoren_BYD_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 3
         },
         {
           "position": 4,
@@ -61,12 +67,29 @@
               "centerId": 1796230812609,
               "sideId": 1796230813377,
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\04_FRLineup_16x9.mov",
-              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\04_FR_timetable_2x3.mov"
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\aktualisiert\\04_FR_timetable_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 4
         },
         {
-          "position": 5,
+          "kind": "after-mix",
+          "afterOriginalPosition": 4,
+          "variants": [
+            {
+              "column": 36,
+              "seconds": 15,
+              "centerId": 1796230888613,
+              "sideId": 1796230888601,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_07_AFTERPARTIES_Dipsanddrops_2x4.mov"
+            }
+          ],
+          "position": 5
+        },
+        {
+          "position": 6,
           "variants": [
             {
               "column": 5,
@@ -76,10 +99,27 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\05_Flachau_WINTER_Sowasvonwinter_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\05_Flachau_WINTER_Sowasvonwinter_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 5
         },
         {
-          "position": 6,
+          "kind": "after-mix",
+          "afterOriginalPosition": 5,
+          "variants": [
+            {
+              "column": 37,
+              "seconds": 15,
+              "centerId": 1796319421406,
+              "sideId": 1796319421394,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_05_AFTERPARTIES_2x3.mov"
+            }
+          ],
+          "position": 7
+        },
+        {
+          "position": 8,
           "variants": [
             {
               "column": 6,
@@ -89,10 +129,12 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\06_Pfand_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\06_Pfand_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 6
         },
         {
-          "position": 7,
+          "position": 9,
           "variants": [
             {
               "column": 7,
@@ -102,10 +144,12 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\07_Sponsoren_theheatcompany_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\07_Sponsoren_theheatcompany_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 7
         },
         {
-          "position": 8,
+          "position": 10,
           "variants": [
             {
               "column": 8,
@@ -115,10 +159,12 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\08_AG_SFLogo_V2_statisch_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\08_AG_SFLogo_V2_statisch_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 8
         },
         {
-          "position": 9,
+          "position": 11,
           "variants": [
             {
               "column": 9,
@@ -128,10 +174,12 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\09_Flachau_SOMMER_Urgestein_CUT_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\09_Flachau_SOMMER_Urgestein_CUT_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 9
         },
         {
-          "position": 10,
+          "position": 12,
           "variants": [
             {
               "column": 10,
@@ -139,12 +187,14 @@
               "centerId": 1796230815681,
               "sideId": 1796230815669,
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\10_FRLineup_16x9.mov",
-              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\10_FR_timetable.mov"
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\aktualisiert\\10_FR_timetable.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 10
         },
         {
-          "position": 11,
+          "position": 13,
           "variants": [
             {
               "column": 11,
@@ -154,10 +204,27 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\11_Flachau_WELTCUP_LightsOn_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\11_Flachau_WELTCUP_LightsON_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 11
         },
         {
-          "position": 12,
+          "kind": "after-mix",
+          "afterOriginalPosition": 11,
+          "variants": [
+            {
+              "column": 38,
+              "seconds": 15,
+              "centerId": 1796319421429,
+              "sideId": 1796319421417,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_04_SFLogo_V1_statisch_2x3.mov"
+            }
+          ],
+          "position": 14
+        },
+        {
+          "position": 15,
           "variants": [
             {
               "column": 12,
@@ -167,23 +234,42 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\12_AG_Merch_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\30_AG_Merch_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 12
         },
         {
-          "position": 13,
+          "kind": "after-mix",
+          "afterOriginalPosition": 12,
+          "variants": [
+            {
+              "column": 39,
+              "seconds": 15,
+              "centerId": 1796319421452,
+              "sideId": 1796319421440,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_02_Pfand_2x3.mov"
+            }
+          ],
+          "position": 16
+        },
+        {
+          "position": 17,
           "variants": [
             {
               "column": 13,
               "seconds": 29,
               "centerId": 1796230815750,
               "sideId": 1796230815738,
-              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\13_Sponsoren_Steiner_16x9.mov",
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\aktualisiert\\13_Sponsoren_Steiner_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\13_S_Steiner_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 13
         },
         {
-          "position": 14,
+          "position": 18,
           "variants": [
             {
               "column": 14,
@@ -193,10 +279,12 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\14_AG_FlachauLogo_statisch_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\14_AG_FlachauLogo_statisch_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 14
         },
         {
-          "position": 15,
+          "position": 19,
           "variants": [
             {
               "column": 15,
@@ -206,10 +294,27 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\15_Flachau_SOMMER_Sepp_CUT_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\15_Flachau_SOMMER_Sepp_CUT_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 15
         },
         {
-          "position": 16,
+          "kind": "after-mix",
+          "afterOriginalPosition": 15,
+          "variants": [
+            {
+              "column": 40,
+              "seconds": 15,
+              "centerId": 1796319421475,
+              "sideId": 1796319421463,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_01_LogoSchneeflocke_V1_2x3.mov"
+            }
+          ],
+          "position": 20
+        },
+        {
+          "position": 21,
           "variants": [
             {
               "column": 16,
@@ -217,12 +322,14 @@
               "centerId": 1796230815819,
               "sideId": 1796230815807,
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\16FRLineup_16x9.mov",
-              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\16_FRtimetable.mov"
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\aktualisiert\\16_FRtimetable.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 16
         },
         {
-          "position": 17,
+          "position": 22,
           "variants": [
             {
               "column": 17,
@@ -232,10 +339,12 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\17_Flachau_WINTER_family_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\17_Flachau_WINTER_family_15s_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 17
         },
         {
-          "position": 18,
+          "position": 23,
           "variants": [
             {
               "column": 18,
@@ -245,10 +354,27 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\18_quotes_lifeisbetterinthesnow_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\18_quotes_Lifeisbetterinthesnow.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 18
         },
         {
-          "position": 19,
+          "kind": "after-mix",
+          "afterOriginalPosition": 18,
+          "variants": [
+            {
+              "column": 41,
+              "seconds": 15,
+              "centerId": 1796319421498,
+              "sideId": 1796319421486,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_07_Afterparties_Gutshof_FR.mov"
+            }
+          ],
+          "position": 24
+        },
+        {
+          "position": 25,
           "variants": [
             {
               "column": 19,
@@ -258,10 +384,27 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\19_Sponsoren_Atoomic_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\19_S_Atomic_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 19
         },
         {
-          "position": 20,
+          "kind": "after-mix",
+          "afterOriginalPosition": 19,
+          "variants": [
+            {
+              "column": 42,
+              "seconds": 15,
+              "centerId": 1796319421521,
+              "sideId": 1796319421509,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_07_AFTERPARTIES_Hofstadl.mov"
+            }
+          ],
+          "position": 26
+        },
+        {
+          "position": 27,
           "variants": [
             {
               "column": 20,
@@ -271,10 +414,27 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\20_AG_Logo_Schneeflocke_V2_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\20_AG_Logo_Schneeflocke_V2_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 20
         },
         {
-          "position": 21,
+          "kind": "after-mix",
+          "afterOriginalPosition": 20,
+          "variants": [
+            {
+              "column": 43,
+              "seconds": 15,
+              "centerId": 1796319421544,
+              "sideId": 1796319421532,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_07_AFTERPARTIES_Glueckskind.mov"
+            }
+          ],
+          "position": 28
+        },
+        {
+          "position": 29,
           "variants": [
             {
               "column": 21,
@@ -284,10 +444,12 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\21_Flachau_SOMMER_Jugend_CUT_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\21_Flachau_SOMMER_Jugend_CUT_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 21
         },
         {
-          "position": 22,
+          "position": 30,
           "variants": [
             {
               "column": 22,
@@ -295,12 +457,14 @@
               "centerId": 1796230815957,
               "sideId": 1796230815945,
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\22_FRLineup_16x9.mov",
-              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\22_FR_timetable.mov"
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\aktualisiert\\22_FR_timetable.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 22
         },
         {
-          "position": 23,
+          "position": 31,
           "variants": [
             {
               "column": 23,
@@ -310,10 +474,12 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\23_Flachau_WELTLCUP_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\23_Flachau_WELTCUP_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 23
         },
         {
-          "position": 24,
+          "position": 32,
           "variants": [
             {
               "column": 24,
@@ -323,23 +489,27 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\24_AG_02_Pfand_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\24_AG_Pfand_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 24
         },
         {
-          "position": 25,
+          "position": 33,
           "variants": [
             {
               "column": 25,
               "seconds": 31,
-              "centerId": null,
+              "centerId": 1796230816026,
               "sideId": 1796230816014,
-              "centerPath": null,
-              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\25_Flachau_FlachauxAbsolutPark_2x3.mov"
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\aktualisiert\\25_Flachauxabsolutp.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\aktualisiert\\25_Flachau_FlachauxAbsolutPark_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 25
         },
         {
-          "position": 26,
+          "position": 34,
           "variants": [
             {
               "column": 26,
@@ -349,10 +519,12 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\31_AG_SFLogo_V2_statisch_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\08_AG_SFLogo_V2_statisch_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 26
         },
         {
-          "position": 27,
+          "position": 35,
           "variants": [
             {
               "column": 27,
@@ -362,10 +534,27 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\27_Flachau_SOMMER_Kind_CUT_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\27_Flachau_SOMMER_Kind_CUT_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 27
         },
         {
-          "position": 28,
+          "kind": "after-mix",
+          "afterOriginalPosition": 27,
+          "variants": [
+            {
+              "column": 44,
+              "seconds": 15,
+              "centerId": 1796319421567,
+              "sideId": 1796319421555,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_01_LogoSchneeflocke_V2_2x3.mov"
+            }
+          ],
+          "position": 36
+        },
+        {
+          "position": 37,
           "variants": [
             {
               "column": 28,
@@ -373,12 +562,29 @@
               "centerId": 1796230816095,
               "sideId": 1796230816083,
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\28_FRLineup_16x9.mov",
-              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\28_FR_timetab.mov"
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\aktualisiert\\28_FR_timetab.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 28
         },
         {
-          "position": 29,
+          "kind": "after-mix",
+          "afterOriginalPosition": 28,
+          "variants": [
+            {
+              "column": 45,
+              "seconds": 25,
+              "centerId": 1796319421590,
+              "sideId": 1796319421578,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_03_Sponsoren_BYD_2x3.mov"
+            }
+          ],
+          "position": 38
+        },
+        {
+          "position": 39,
           "variants": [
             {
               "column": 29,
@@ -388,10 +594,27 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\29_Flachau_SnowSpace_Hermannvision_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\29_Flachau_SnowSpace_Hermannvision_2x3_1.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 29
         },
         {
-          "position": 30,
+          "kind": "after-mix",
+          "afterOriginalPosition": 29,
+          "variants": [
+            {
+              "column": 46,
+              "seconds": 34,
+              "centerId": 1796319421613,
+              "sideId": 1796319421601,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_06_Sponsoren_theheatcompany_2x3.mov"
+            }
+          ],
+          "position": 40
+        },
+        {
+          "position": 41,
           "variants": [
             {
               "column": 30,
@@ -401,10 +624,12 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\30_AG_Merch_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\30_AG_Merch_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 30
         },
         {
-          "position": 31,
+          "position": 42,
           "variants": [
             {
               "column": 31,
@@ -414,10 +639,12 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\31_AG_SFLogo_V2_statisch_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\31_Flachau_SF_Flight2_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 31
         },
         {
-          "position": 32,
+          "position": 43,
           "variants": [
             {
               "column": 32,
@@ -435,10 +662,27 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\32_quotes_stayfrosty_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\32_quotes_stayfrosty_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 32
         },
         {
-          "position": 33,
+          "kind": "after-mix",
+          "afterOriginalPosition": 32,
+          "variants": [
+            {
+              "column": 47,
+              "seconds": 15,
+              "centerId": 1796319421636,
+              "sideId": 1796319421624,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_04_SFLogo_V2_statisch_2x3.mov"
+            }
+          ],
+          "position": 44
+        },
+        {
+          "position": 45,
           "variants": [
             {
               "column": 33,
@@ -448,7 +692,9 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\33_Flachau_SOMMER_Hermann_CUT_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\33_Flachau_SOMMER_Hermann_CUT_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 33
         }
       ]
     },
@@ -462,17 +708,17 @@
             {
               "column": 1,
               "seconds": 15,
-              "centerId": null,
+              "centerId": 1796230893517,
               "sideId": 1796230893733,
-              "centerPath": null,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
               "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_01_LogoSchneeflocke_V1_2x3.mov"
             },
             {
               "column": 8,
               "seconds": 15,
-              "centerId": null,
+              "centerId": 1796230893524,
               "sideId": 1796230893740,
-              "centerPath": null,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
               "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_01_LogoSchneeflocke_V2_2x3.mov"
             }
           ]
@@ -483,9 +729,9 @@
             {
               "column": 2,
               "seconds": 15,
-              "centerId": null,
+              "centerId": 1796230893518,
               "sideId": 1796230893734,
-              "centerPath": null,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
               "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_02_Pfand_2x3.mov"
             }
           ]
@@ -496,9 +742,9 @@
             {
               "column": 3,
               "seconds": 25,
-              "centerId": null,
+              "centerId": 1796230893519,
               "sideId": 1796230893735,
-              "centerPath": null,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
               "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_03_Sponsoren_BYD_2x3.mov"
             }
           ]
@@ -509,17 +755,17 @@
             {
               "column": 4,
               "seconds": 15,
-              "centerId": null,
+              "centerId": 1796230893520,
               "sideId": 1796230893736,
-              "centerPath": null,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
               "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_04_SFLogo_V1_statisch_2x3.mov"
             },
             {
               "column": 9,
               "seconds": 15,
-              "centerId": null,
+              "centerId": 1796230893525,
               "sideId": 1796230893741,
-              "centerPath": null,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
               "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_04_SFLogo_V2_statisch_2x3.mov"
             }
           ]
@@ -530,9 +776,9 @@
             {
               "column": 5,
               "seconds": 15,
-              "centerId": null,
+              "centerId": 1796230893521,
               "sideId": 1796230893737,
-              "centerPath": null,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
               "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_05_AFTERPARTIES_2x3.mov"
             }
           ]
@@ -543,9 +789,9 @@
             {
               "column": 6,
               "seconds": 34,
-              "centerId": null,
+              "centerId": 1796230893522,
               "sideId": 1796230893738,
-              "centerPath": null,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
               "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_06_Sponsoren_theheatcompany_2x3.mov"
             }
           ]
@@ -556,33 +802,33 @@
             {
               "column": 7,
               "seconds": 15,
-              "centerId": null,
+              "centerId": 1796230893523,
               "sideId": 1796230893739,
-              "centerPath": null,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
               "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_07_AFTERPARTIES_Dipsanddrops_2x4.mov"
             },
             {
               "column": 10,
               "seconds": 15,
-              "centerId": null,
+              "centerId": 1796230894393,
               "sideId": 1796230894381,
-              "centerPath": null,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
               "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_07_AFTERPARTIES_Glueckskind.mov"
             },
             {
               "column": 11,
               "seconds": 15,
-              "centerId": null,
+              "centerId": 1796230894416,
               "sideId": 1796230894404,
-              "centerPath": null,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
               "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_07_Afterparties_Gutshof_FR.mov"
             },
             {
               "column": 12,
               "seconds": 15,
-              "centerId": null,
+              "centerId": 1796230894439,
               "sideId": 1796230894427,
-              "centerPath": null,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
               "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_07_AFTERPARTIES_Hofstadl.mov"
             }
           ]
@@ -601,7 +847,7 @@
               "seconds": 127,
               "centerId": 1796230907554,
               "sideId": 1796230907764,
-              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\01_Flachau_UnserFlachau_16x9.mov",
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\aktualisiert\\01_Flachau_UnserFlachau_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\01_Flachau_UnserFlachau_2x3.mov"
             },
             {
@@ -612,7 +858,9 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\01_Flachau_SOMMER_hero_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\01_Flachau_SOMMER_hero_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 1
         },
         {
           "position": 2,
@@ -622,13 +870,30 @@
               "seconds": 15,
               "centerId": 1796230907555,
               "sideId": 1796230907765,
-              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\02_LogoSchneeflocke_V1_16x9.mov",
-              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\02_LogoSchneeflocke_V1_2x3.mov"
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\aktualisiert\\02_LogoSchneeflocke_V1_16x9.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\aktualisiert\\02_LogoSchneeflocke_V1_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 2
         },
         {
-          "position": 3,
+          "kind": "after-mix",
+          "afterOriginalPosition": 2,
+          "variants": [
+            {
+              "column": 36,
+              "seconds": 15,
+              "centerId": 1796230969680,
+              "sideId": 1796230969668,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_01_LogoSchneeflocke_V2_2x3.mov"
+            }
+          ],
+          "position": 3
+        },
+        {
+          "position": 4,
           "variants": [
             {
               "column": 3,
@@ -638,10 +903,12 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\03_Sponsoren_BYD_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\03_Sponsoren_BYD_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 3
         },
         {
-          "position": 4,
+          "position": 5,
           "variants": [
             {
               "column": 4,
@@ -649,12 +916,29 @@
               "centerId": 1796230907557,
               "sideId": 1796230907767,
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\04_SALineup_16x9.mov",
-              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\04_SAtimetable.mov"
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\aktualisiert\\04_SAtimetable.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 4
         },
         {
-          "position": 5,
+          "kind": "after-mix",
+          "afterOriginalPosition": 4,
+          "variants": [
+            {
+              "column": 37,
+              "seconds": 34,
+              "centerId": 1796319488199,
+              "sideId": 1796319488187,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_06_Sponsoren_theheatcompany_2x3.mov"
+            }
+          ],
+          "position": 6
+        },
+        {
+          "position": 7,
           "variants": [
             {
               "column": 5,
@@ -664,10 +948,12 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\05_Flachau_WINTER_Sowasvonwinter_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\05_Flachau_WINTER_Sowasvonwinter_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 5
         },
         {
-          "position": 6,
+          "position": 8,
           "variants": [
             {
               "column": 6,
@@ -677,10 +963,12 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\06_Pfand_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\06_Pfand_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 6
         },
         {
-          "position": 7,
+          "position": 9,
           "variants": [
             {
               "column": 7,
@@ -690,10 +978,12 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\07_Sponsoren_theheatcompany_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\07_Sponsoren_theheatcompany_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 7
         },
         {
-          "position": 8,
+          "position": 10,
           "variants": [
             {
               "column": 8,
@@ -703,10 +993,27 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\08_AG_SFLogo_V2_statisch_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\08_AG_SFLogo_V2_statisch_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 8
         },
         {
-          "position": 9,
+          "kind": "after-mix",
+          "afterOriginalPosition": 8,
+          "variants": [
+            {
+              "column": 38,
+              "seconds": 15,
+              "centerId": 1796319488222,
+              "sideId": 1796319488210,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_07_AFTERPARTIES_Dipsanddrops_2x4.mov"
+            }
+          ],
+          "position": 11
+        },
+        {
+          "position": 12,
           "variants": [
             {
               "column": 9,
@@ -716,10 +1023,27 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\09_Flachau_SOMMER_Urgestein_CUT_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\09_Flachau_SOMMER_Urgestein_CUT_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 9
         },
         {
-          "position": 10,
+          "kind": "after-mix",
+          "afterOriginalPosition": 9,
+          "variants": [
+            {
+              "column": 39,
+              "seconds": 15,
+              "centerId": 1796319488245,
+              "sideId": 1796319488233,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_02_Pfand_2x3.mov"
+            }
+          ],
+          "position": 13
+        },
+        {
+          "position": 14,
           "variants": [
             {
               "column": 10,
@@ -727,12 +1051,14 @@
               "centerId": 1796230908488,
               "sideId": 1796230908476,
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\10_SALineup_16x9.mov",
-              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\10_SAtimetable.mov"
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\aktualisiert\\10_SAtimetable.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 10
         },
         {
-          "position": 11,
+          "position": 15,
           "variants": [
             {
               "column": 11,
@@ -742,10 +1068,27 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\11_Flachau_WELTCUP_LightsOn_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\11_Flachau_WELTCUP_LightsON_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 11
         },
         {
-          "position": 12,
+          "kind": "after-mix",
+          "afterOriginalPosition": 11,
+          "variants": [
+            {
+              "column": 40,
+              "seconds": 15,
+              "centerId": 1796319488268,
+              "sideId": 1796319488256,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_04_SFLogo_V1_statisch_2x3.mov"
+            }
+          ],
+          "position": 16
+        },
+        {
+          "position": 17,
           "variants": [
             {
               "column": 12,
@@ -755,23 +1098,42 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\12_AG_Merch_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\30_AG_Merch_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 12
         },
         {
-          "position": 13,
+          "position": 18,
           "variants": [
             {
               "column": 13,
               "seconds": 29,
               "centerId": 1796230908557,
               "sideId": 1796230908545,
-              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\13_Sponsoren_Steiner_16x9.mov",
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\aktualisiert\\13_Sponsoren_Steiner_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\13_S_Steiner_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 13
         },
         {
-          "position": 14,
+          "kind": "after-mix",
+          "afterOriginalPosition": 13,
+          "variants": [
+            {
+              "column": 41,
+              "seconds": 15,
+              "centerId": 1796319488291,
+              "sideId": 1796319488279,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_07_AFTERPARTIES_Hofstadl.mov"
+            }
+          ],
+          "position": 19
+        },
+        {
+          "position": 20,
           "variants": [
             {
               "column": 14,
@@ -781,10 +1143,12 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\14_AG_FlachauLogo_statisch_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\14_AG_FlachauLogo_statisch_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 14
         },
         {
-          "position": 15,
+          "position": 21,
           "variants": [
             {
               "column": 15,
@@ -794,10 +1158,12 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\15_Flachau_SOMMER_Sepp_CUT_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\15_Flachau_SOMMER_Sepp_CUT_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 15
         },
         {
-          "position": 16,
+          "position": 22,
           "variants": [
             {
               "column": 16,
@@ -805,12 +1171,14 @@
               "centerId": 1796230908626,
               "sideId": 1796230908614,
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\16_SALineup.mov",
-              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\16_SAtimetable.mov"
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\aktualisiert\\16_SAtimetable.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 16
         },
         {
-          "position": 17,
+          "position": 23,
           "variants": [
             {
               "column": 17,
@@ -820,10 +1188,12 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\17_Flachau_WINTER_family_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\17_Flachau_WINTER_family_15s_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 17
         },
         {
-          "position": 18,
+          "position": 24,
           "variants": [
             {
               "column": 18,
@@ -833,10 +1203,12 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\18_quotes_lifeisbetterinthesnow_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\18_quotes_Lifeisbetterinthesnow.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 18
         },
         {
-          "position": 19,
+          "position": 25,
           "variants": [
             {
               "column": 19,
@@ -846,10 +1218,27 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\19_Sponsoren_Atoomic_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\19_S_Atomic_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 19
         },
         {
-          "position": 20,
+          "kind": "after-mix",
+          "afterOriginalPosition": 19,
+          "variants": [
+            {
+              "column": 42,
+              "seconds": 15,
+              "centerId": 1796319488314,
+              "sideId": 1796319488302,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_07_AFTERPARTIES_Glueckskind.mov"
+            }
+          ],
+          "position": 26
+        },
+        {
+          "position": 27,
           "variants": [
             {
               "column": 20,
@@ -859,10 +1248,27 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\20_AG_Logo_Schneeflocke_V2_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\20_AG_Logo_Schneeflocke_V2_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 20
         },
         {
-          "position": 21,
+          "kind": "after-mix",
+          "afterOriginalPosition": 20,
+          "variants": [
+            {
+              "column": 43,
+              "seconds": 15,
+              "centerId": 1796319488337,
+              "sideId": 1796319488325,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_05_AFTERPARTIES_2x3.mov"
+            }
+          ],
+          "position": 28
+        },
+        {
+          "position": 29,
           "variants": [
             {
               "column": 21,
@@ -872,10 +1278,12 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\21_Flachau_SOMMER_Jugend_CUT_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\21_Flachau_SOMMER_Jugend_CUT_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 21
         },
         {
-          "position": 22,
+          "position": 30,
           "variants": [
             {
               "column": 22,
@@ -883,12 +1291,29 @@
               "centerId": 1796230908764,
               "sideId": 1796230908752,
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\22_SALineup.mov",
-              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\22_SAtimetable.mov"
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\aktualisiert\\22_SAtimetable.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 22
         },
         {
-          "position": 23,
+          "kind": "after-mix",
+          "afterOriginalPosition": 22,
+          "variants": [
+            {
+              "column": 44,
+              "seconds": 15,
+              "centerId": 1796319488360,
+              "sideId": 1796319488348,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_07_Afterparties_Gutshof_SA.mov"
+            }
+          ],
+          "position": 31
+        },
+        {
+          "position": 32,
           "variants": [
             {
               "column": 23,
@@ -898,10 +1323,12 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\23_Flachau_WELTLCUP_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\23_Flachau_WELTCUP_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 23
         },
         {
-          "position": 24,
+          "position": 33,
           "variants": [
             {
               "column": 24,
@@ -911,23 +1338,42 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\24_AG_02_Pfand_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\24_AG_Pfand_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 24
         },
         {
-          "position": 25,
+          "position": 34,
           "variants": [
             {
               "column": 25,
               "seconds": 31,
-              "centerId": null,
+              "centerId": 1796230908833,
               "sideId": 1796230908821,
-              "centerPath": null,
-              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\25_Flachau_FlachauxAbsolutPark_2x3.mov"
+              "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\aktualisiert\\25_Flachauxabsolutp.mov",
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\aktualisiert\\25_Flachau_FlachauxAbsolutPark_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 25
         },
         {
-          "position": 26,
+          "kind": "after-mix",
+          "afterOriginalPosition": 25,
+          "variants": [
+            {
+              "column": 45,
+              "seconds": 25,
+              "centerId": 1796319488383,
+              "sideId": 1796319488371,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_03_Sponsoren_BYD_2x3.mov"
+            }
+          ],
+          "position": 35
+        },
+        {
+          "position": 36,
           "variants": [
             {
               "column": 26,
@@ -937,10 +1383,27 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\31_AG_SFLogo_V2_statisch_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\08_AG_SFLogo_V2_statisch_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 26
         },
         {
-          "position": 27,
+          "kind": "after-mix",
+          "afterOriginalPosition": 26,
+          "variants": [
+            {
+              "column": 46,
+              "seconds": 15,
+              "centerId": 1796319488406,
+              "sideId": 1796319488394,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\nurSA!_SA_Shuttle_side.mov"
+            }
+          ],
+          "position": 37
+        },
+        {
+          "position": 38,
           "variants": [
             {
               "column": 27,
@@ -950,10 +1413,27 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\27_Flachau_SOMMER_Kind_CUT_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\27_Flachau_SOMMER_Kind_CUT_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 27
         },
         {
-          "position": 28,
+          "kind": "after-mix",
+          "afterOriginalPosition": 27,
+          "variants": [
+            {
+              "column": 47,
+              "seconds": 15,
+              "centerId": 1796319488429,
+              "sideId": 1796319488417,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_01_LogoSchneeflocke_V1_2x3.mov"
+            }
+          ],
+          "position": 39
+        },
+        {
+          "position": 40,
           "variants": [
             {
               "column": 28,
@@ -961,12 +1441,14 @@
               "centerId": 1796230908902,
               "sideId": 1796230908890,
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\28_SALineup.mov",
-              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\28_SAtimetable.mov"
+              "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\aktualisiert\\28_SAtimetable.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 28
         },
         {
-          "position": 29,
+          "position": 41,
           "variants": [
             {
               "column": 29,
@@ -976,10 +1458,12 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\29_Flachau_SnowSpace_Hermannvision_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\29_Flachau_SnowSpace_Hermannvision_2x3_1.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 29
         },
         {
-          "position": 30,
+          "position": 42,
           "variants": [
             {
               "column": 30,
@@ -989,10 +1473,12 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\30_AG_Merch_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\30_AG_Merch_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 30
         },
         {
-          "position": 31,
+          "position": 43,
           "variants": [
             {
               "column": 31,
@@ -1002,10 +1488,27 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\31_AG_SFLogo_V2_statisch_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\31_Flachau_SF_Flight2_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 31
         },
         {
-          "position": 32,
+          "kind": "after-mix",
+          "afterOriginalPosition": 31,
+          "variants": [
+            {
+              "column": 48,
+              "seconds": 15,
+              "centerId": 1796319488452,
+              "sideId": 1796319488440,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
+              "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_04_SFLogo_V2_statisch_2x3.mov"
+            }
+          ],
+          "position": 44
+        },
+        {
+          "position": 45,
           "variants": [
             {
               "column": 32,
@@ -1023,10 +1526,12 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\32_quotes_stayfrosty_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\32_quotes_stayfrosty_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 32
         },
         {
-          "position": 33,
+          "position": 46,
           "variants": [
             {
               "column": 33,
@@ -1036,7 +1541,9 @@
               "centerPath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\33_Flachau_SOMMER_Hermann_CUT_16x9.mov",
               "sidePath": "D:\\Flachau_2026_Opening\\Bevor_MOV\\33_Flachau_SOMMER_Hermann_CUT_2x3.mov"
             }
-          ]
+          ],
+          "kind": "excel",
+          "excelPosition": 33
         }
       ]
     },
@@ -1050,17 +1557,17 @@
             {
               "column": 1,
               "seconds": 15,
-              "centerId": null,
+              "centerId": 1796230974360,
               "sideId": 1796230974576,
-              "centerPath": null,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
               "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_01_LogoSchneeflocke_V1_2x3.mov"
             },
             {
               "column": 8,
               "seconds": 15,
-              "centerId": null,
+              "centerId": 1796230974367,
               "sideId": 1796230974583,
-              "centerPath": null,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
               "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_01_LogoSchneeflocke_V2_2x3.mov"
             }
           ]
@@ -1071,9 +1578,9 @@
             {
               "column": 2,
               "seconds": 15,
-              "centerId": null,
+              "centerId": 1796230974361,
               "sideId": 1796230974577,
-              "centerPath": null,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
               "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_02_Pfand_2x3.mov"
             }
           ]
@@ -1084,9 +1591,9 @@
             {
               "column": 3,
               "seconds": 25,
-              "centerId": null,
+              "centerId": 1796230974362,
               "sideId": 1796230974578,
-              "centerPath": null,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
               "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_03_Sponsoren_BYD_2x3.mov"
             }
           ]
@@ -1097,9 +1604,9 @@
             {
               "column": 4,
               "seconds": 15,
-              "centerId": null,
+              "centerId": 1796230974363,
               "sideId": 1796230974579,
-              "centerPath": null,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
               "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\nurSA!_SA_Shuttle_side.mov"
             }
           ]
@@ -1110,9 +1617,9 @@
             {
               "column": 5,
               "seconds": 15,
-              "centerId": null,
+              "centerId": 1796230974364,
               "sideId": 1796230974580,
-              "centerPath": null,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
               "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_05_AFTERPARTIES_2x3.mov"
             }
           ]
@@ -1123,9 +1630,9 @@
             {
               "column": 6,
               "seconds": 34,
-              "centerId": null,
+              "centerId": 1796230974365,
               "sideId": 1796230974581,
-              "centerPath": null,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
               "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_06_Sponsoren_theheatcompany_2x3.mov"
             }
           ]
@@ -1136,33 +1643,33 @@
             {
               "column": 7,
               "seconds": 15,
-              "centerId": null,
+              "centerId": 1796230974366,
               "sideId": 1796230974582,
-              "centerPath": null,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
               "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_07_AFTERPARTIES_Dipsanddrops_2x4.mov"
             },
             {
               "column": 9,
               "seconds": 15,
-              "centerId": null,
+              "centerId": 1796230974368,
               "sideId": 1796230974584,
-              "centerPath": null,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
               "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_07_AFTERPARTIES_Glueckskind.mov"
             },
             {
               "column": 10,
               "seconds": 15,
-              "centerId": null,
+              "centerId": 1796230975236,
               "sideId": 1796230975224,
-              "centerPath": null,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
               "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_07_Afterparties_Gutshof_SA.mov"
             },
             {
               "column": 11,
               "seconds": 15,
-              "centerId": null,
+              "centerId": 1796230975259,
               "sideId": 1796230975247,
-              "centerPath": null,
+              "centerPath": "D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png",
               "sidePath": "D:\\Flachau_2026_Opening\\After_MOV\\after_07_AFTERPARTIES_Hofstadl.mov"
             }
           ]

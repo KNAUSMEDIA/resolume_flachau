@@ -72,14 +72,34 @@ for (const number of [101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 114, 115
 for (const key of ['fr-before', 'fr-after', 'sa-before', 'sa-after', 'next', 'stop']) {
   assert(JSON.stringify(profile.pages[113]).includes(`/km/xl/prepost/${key}`));
 }
+const compositionText = composition.toString('utf8');
+const logo = 'D:\\Flachau_2026_Opening\\Snow_Festival_Logo.png';
+let afterMixCount = 0;
 for (const plan of schedule.plans) {
-  assert(composition.includes(Buffer.from(String(plan.deckId))));
-  assert(plan.entries.length > 0);
+  const deckStart = compositionText.indexOf(`<Deck name="Deck" uniqueId="${plan.deckId}"`);
+  assert(deckStart >= 0, `${plan.name}: Reiter fehlt`);
+  const deckEnd = compositionText.indexOf('</Deck>', deckStart);
+  assert(deckEnd > deckStart);
+  const before = plan.name.includes('Vorprogramm');
+  if (before) {
+    assert.equal(plan.entries.filter(entry => entry.kind === 'excel').length, 33);
+    assert.deepEqual(plan.entries.filter(entry => entry.kind === 'excel').map(entry => entry.excelPosition), Array.from({length: 33}, (_, i) => i + 1));
+  }
   for (const entry of plan.entries) for (const variant of entry.variants) {
     assert(variant.seconds > 0);
-    for (const id of [variant.centerId, variant.sideId].filter(Boolean)) assert(composition.includes(Buffer.from(String(id))));
+    if (entry.kind === 'after-mix') { afterMixCount++; assert.equal(variant.centerPath, logo); }
+    if (!before) assert.equal(variant.centerPath, logo);
+    for (const part of ['center', 'side']) {
+      const id = variant[`${part}Id`], file = variant[`${part}Path`];
+      assert(id && file, `${plan.name} ${entry.position}: ${part} fehlt`);
+      const clipStart = compositionText.indexOf(`<Clip name="Clip" uniqueId="${id}"`, deckStart);
+      assert(clipStart > deckStart && clipStart < deckEnd, `${plan.name} ${entry.position}: Clip ${id} nicht im Reiter`);
+      const clipEnd = compositionText.indexOf('</Clip>', clipStart);
+      assert(compositionText.slice(clipStart, clipEnd).includes(file.replaceAll('&', '&amp;')), `${plan.name} ${entry.position}: ${part}-Pfad stimmt nicht`);
+    }
   }
 }
+assert.equal(afterMixCount, 25);
 for (const name of ['bridge', 'arena_control', 'companion_rpc', 'labels', 'prepost_scheduler', 'strobes']) {
   execFileSync(process.execPath, ['--check', fileURLToPath(new URL(`windows/controller/${name}.mjs`, root))]);
 }
