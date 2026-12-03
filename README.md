@@ -4,7 +4,7 @@ Showumgebung für **Resolume Arena**, **Bitfocus Companion** und **Stream Deck X
 
 ## Windows-Show mit Vor- und Nachprogramm
 
-Die aktuelle Windows-Fassung liegt unter [windows/](windows/README.md). Sie enthält die DXV-Komposition, den dazu passenden Controller und die Companion-Seite **113** für Freitag/Samstag vor und nach dem Event. Auf der FX-Seite **112** öffnet **VOR/NACH** diese Steuerseite. Die ursprüngliche Mac-Fassung in den übrigen Ordnern bleibt erhalten.
+Die aktuelle Windows-Fassung liegt unter [windows/](windows/README.md). Sie enthält die DXV-Komposition, den dazu passenden Controller und die Companion-Seiten **113–115** für Vor-/Nachprogramm, Boney M und LOONA. Auf der FX-Seite **112** öffnet **VOR/NACH** die Steuerseite 113; von „Friday Live“ aus führen zwei Tasten direkt zu den neuen Künstlerseiten. Die ursprüngliche Mac-Fassung in den übrigen Ordnern bleibt erhalten.
 
 ## Aktueller Umfang
 

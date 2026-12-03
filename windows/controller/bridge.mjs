@@ -62,7 +62,19 @@ async function run(address){
     if(a!=='stop'&&!names[a])throw new Error('Unbekannter Vor-/Nachprogramm-Reiter');
     await fx.off('all',true);
     result=await prepost.select(a==='stop'?null:names[a]);
-   }else if(command==='page')result=await arena.ensure(page(a),cancel);
+   }else if(command==='page'){
+    const p=page(a);
+    result=await arena.ensure(p,cancel);
+    const side=page(114).cues.find(cue=>cue.role==='imag_overlay');
+    const imag=result.layers.find(layer=>layer.id===manifest.layers.imag);
+    if(p.number!==114&&imag?.active_clip?.id===side?.id)await api('POST',`/composition/layers/by-id/${manifest.layers.imag}/clear`);
+    if(p.number===114&&side&&imag?.active_clip?.id!==side.id)await arena.play(p,side,cancel);
+    if(p.number===115){
+     const input=result.layers.find(layer=>layer.id===manifest.layers.input);
+     const captures=input?.clips.filter(clip=>clip.video&&!clip.video.fileinfo&&clip.video.description!=='Test Card'&&/decklink|capture|ultrastudio|atem/i.test(clip.name.value+' '+clip.video.description))||[];
+     if(captures.length===1){const cue=p.cues.find(cue=>cue.role==='input');if(cue)await arena.play(p,cue,cancel);}
+    }
+   }
    else if(command==='cue'){
     const p=page(a),cue=p.cues.find(cue=>cue.id===Number(b));if(!cue&&Number(b)!==0)throw new Error('Clip nicht in Belegung');if(cue)result=await arena.play(p,cue,cancel);
    }else if(command==='camera')result=await arena.camera(page(a),issuedMode,Number(b),cancel);

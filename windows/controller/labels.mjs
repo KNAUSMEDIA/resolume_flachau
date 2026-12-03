@@ -1,11 +1,13 @@
 const compact=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase().slice(0,5);
 export function label(cue,index){
- if(cue.role==='input')return `IN${index+1}\nINPUT\nSTART`;
+ if(cue.role==='input')return /SDI\s*([13])/i.test(cue.name)?`IMAG\nLIVE\nSDI${cue.name.match(/SDI\s*([13])/i)[1]}`:`IN${index+1}\nINPUT\nSTART`;
  const name=cue.name.normalize('NFD').replace(/[\u0300-\u036f]/g,'');let parts;
  const emergency=[[/Veranstaltungsabbruch/i,'ABBR.','BETR.'],[/Vermisstes Kind/i,'KIND','SUCH.'],[/Drohung/i,'DROH.','RAEUM'],[/Beschallung/i,'TON','AUS'],[/sicherheitsrelevanter/i,'SYST.','RAEUM'],[/Barrierensystem/i,'BARR.','STOP'],[/Gefahrstoff/i,'STOFF','RAEUM'],[/Gewitter/i,'BLITZ','RAEUM'],[/Brand|Explosion/i,'BRAND','RAEUM'],[/Hoher Druck/i,'DRUCK','STOP'],[/Starker Wind/i,'WIND','TEIL'],[/VIP-Podest/i,'VIP','TEIL'],[/Sturm/i,'STURM','RAEUM'],[/Unerwartetes.*Teil/i,'EREIG','TEIL'],[/Unerwartetes.*Voll/i,'EREIG','RAEUM'],[/Wiederaufnahme/i,'WEIT.','BETR.']];
  if(cue.role==='emergency')parts=emergency.find(([pattern])=>pattern.test(name))?.slice(1);
  const songs=[[/buena.*macarena.*extended/i,'MACAR','EXT.'],[/buena.*macarena.*single/i,'MACAR','SINGL'],[/i got a girl/i,'GOT A','GIRL'],[/give it up/i,'GIVE','IT UP'],[/gimme hope/i,'GIMME','JOANN'],[/sweet like cola/i,'SWEET','COLA'],[/mambo.*extended/i,'MAMBO','EXT.'],[/mambo/i,'MAMBO','NO.5'],[/scatman/i,'SCAT.','HATMN'],[/hit the road/i,'ROAD','JACK'],[/lou.bega.generic/i,'LOU','GENER']];
  if(!parts)parts=songs.find(([pattern])=>pattern.test(name))?.slice(1);
+ const friday=[[/INTRO.*VAMOS.*LONG/i,'INTRO','VAMOS L'],[/INTRO.*VAMOS.*SHORT/i,'INTRO','VAMOS S'],[/BAILANDO/i,'BAILA','LOONA'],[/MAMA MARIA/i,'MAMA','MARIA'],[/SOMEWHERE/i,'SOME','WHERE'],[/LOONA LOGO WHITE/i,'LOGO','WEISS'],[/LOONA LOGO BLACK/i,'LOGO','SCHW.'],[/LOONA LOGO/i,'LOGO','LOONA'],[/Discoball.*Side/i,'DISCO','SIDE'],[/yellow_blue/i,'GELB','BLAU'],[/yellow.*2688/i,'GELB','WALL'],[/purple_blue/i,'LILA','BLAU'],[/purple_yellow/i,'LILA','GELB'],[/Background video Boney/i,'BONEY','BG'],[/BONEY M XPERIENCE/i,'BONEY','LOGO'],[/Logo Boney/i,'BONEY','LOGO']];
+ if(!parts)parts=friday.find(([pattern])=>pattern.test(name))?.slice(1);
  if(!parts&&/^(?:Laser Head|Laser Logo|Smileys|Glass Logo)/i.test(name)){
   const kind=/^Laser Head/i.test(name)?'HEAD':/^Laser Logo/i.test(name)?'LOGO':/^Smileys/i.test(name)?'SMILE':'GLASS';
   const energy=/pump/i.test(name)?'P':/stro[bb]?e/i.test(name)?'S':/impulse/i.test(name)?'I':'C';

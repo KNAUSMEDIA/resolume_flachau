@@ -56,11 +56,13 @@ export class ArenaControl{
   let state=await this.ensure(page,cancel);cancel();
   if(cue.role==='input'){
    const input=state.layers.find(layer=>layer.id===this.manifest.layers.input);assert(input,'Imag Input fehlt');
-   if(input.active_clip){await this.visible(state,input.id,this.manifest.groups.imag);return {role:'input',clip:input.active_clip.id,name:input.active_clip.name.value,targetLayer:input.id};}
+   const requested=input.clips.find(c=>c.id===cue.id);
+   if(input.active_clip&&(!requested?.video||requested.video.description==='Test Card'||input.active_clip.id===cue.id)){await this.visible(state,input.id,this.manifest.groups.imag);return {role:'input',clip:input.active_clip.id,name:input.active_clip.name.value,targetLayer:input.id};}
    const captures=input.clips.filter(c=>c.video&&!c.video.fileinfo&&!['Video Router','Test Card'].includes(c.video.description)&&/atem|capture|ultrastudio|decklink|blackmagic|camera|kamera|live/i.test(c.name.value+' '+c.video.description));
-   assert(captures.length<=1,'Mehrere Capture-Clips: gewünschten Eingang in Arena starten');
-   const existing=state.layers.find(layer=>layer.id===cue.layer_id)?.clips.find(c=>c.id===cue.id),candidate=captures[0]||existing;
+   const existing=state.layers.find(layer=>layer.id===cue.layer_id)?.clips.find(c=>c.id===cue.id);
+   const candidate=existing?.video&&existing.video.description!=='Test Card'?existing:captures.length===1?captures[0]:null;
    assert(candidate?.video,'Live-Eingang bitte in Imag Input starten');
+   assert(candidate.video.description!=='Test Card','ATEM-Liveeingang noch nicht eingerichtet');
    cue={...cue,id:candidate.id,name:candidate.name.value,path:candidate.video.fileinfo?.path||null,layer_id:captures.length?input.id:cue.layer_id};
   }
   const row=state.layers.find(layer=>layer.id===cue.layer_id),clip=row?.clips.find(clip=>clip.id===cue.id);assert(clip,'Clip fehlt');
