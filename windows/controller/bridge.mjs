@@ -11,6 +11,7 @@ const arena=new ArenaControl(manifest),rpc=new CompanionRpc(),values=new Map(),b
 const fx=new Strobes(JSON.parse(await fs.readFile(new URL('STROBES.json',root))),manifest,set);
 let fxOrigin=101,activePage=101;
 let mode='main',selectedSdi=1,busy=false,error='',epoch=0,queue=Promise.resolve(),polling=false,lastPollError='';
+let contentLayerIds=[],lastContent=new Map();
 const log=entry=>console.log(JSON.stringify({time:new Date().toISOString(),...entry}));
 const prepost=new PrePostScheduler(arena,log,()=>{epoch++;},name=>set('kmxl_prepost_active',name));
 rpc.socket.addEventListener('close',()=>{Promise.allSettled([fx.off('all',true),prepost.stop()]).finally(()=>process.exit(1));});
@@ -99,7 +100,16 @@ async function poll(){
  if(polling)return;polling=true;
  try{
   const active=new Set();const byLayer={};
-  await Promise.all(Object.values(manifest.layers).map(async id=>{try{const clip=await api('GET',`/composition/layers/by-id/${id}/clips/active`);if(clip?.id){active.add(clip.id);byLayer[id]=clip.id;}}catch(e){if(!String(e.message).includes('404'))throw e;}}));
+  await Promise.all([...new Set([...Object.values(manifest.layers),...contentLayerIds])].map(async id=>{try{const clip=await api('GET',`/composition/layers/by-id/${id}/clips/active`);if(clip?.id){active.add(clip.id);byLayer[id]=clip.id;}}catch(e){if(!String(e.message).includes('404'))throw e;}}));
+  const contentActive=contentLayerIds.filter(id=>byLayer[id]);
+  if(contentActive.length>1&&!busy&&!prepost.status()){
+   const changed=contentActive.filter(id=>lastContent.get(id)!==byLayer[id]);
+   const keep=changed.length===1?changed[0]:contentActive.at(-1);
+   await arena.clearContentStack(await arena.state(),keep);
+   for(const id of contentActive)if(id!==keep){active.delete(byLayer[id]);delete byLayer[id];}
+   log({contentSwitch:{kept:keep,closed:contentActive.filter(id=>id!==keep)}});
+  }
+  lastContent=new Map(contentLayerIds.map(id=>[id,byLayer[id]||null]));
   await fx.guard(byLayer[manifest.layers.imag]);
   for(const p of manifest.pages){
    const offset=(banks.get(p.number)-1)*p.capacity;
@@ -113,6 +123,9 @@ async function poll(){
  }catch(e){if(lastPollError!==e.message){lastPollError=e.message;log({pollError:e.message});}if(!busy){error='Resolume nicht erreichbar';await status();}}finally{polling=false;}
 }
 async function init(){
+ const composition=await arena.state();
+ contentLayerIds=composition.layergroups.find(group=>group.id===manifest.groups.main)?.layers.map(layer=>layer.id)||[];
+ if(!contentLayerIds.includes(manifest.layers.main)||!contentLayerIds.includes(manifest.layers.camera))throw new Error('Content-Routing unvollständig');
  const entries=(await rpc.call('customVariables.watch','subscription'))[0]?.info||{};
  const definitions={kmxl_fx_origin:'101',kmxl_fx_hint:'HALTEN\n= FX',kmxl_busy:'0',kmxl_error:'0',kmxl_message:'Bereit',kmxl_mode:'ZIEL\nMAIN',kmxl_camera_off_label:'CAM\nAUS',kmxl_prepost_active:''};
  for(const p of fx.config.presets)definitions[`kmxl_fx_${p.dest}_${p.key}`]='0';

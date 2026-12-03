@@ -40,16 +40,20 @@ export class ArenaControl{
   await this.param(layer.bypassed,false);await this.param(layer.master,1);await this.param(layer.video.opacity,1);
   const g=state.layergroups.find(g=>g.id===group);if(g){await this.param(g.bypassed,false);await this.param(g.master,1);await this.param(g.video.opacity,1);}
  }
- isMainMedia(clip){
-  if(!clip?.video?.fileinfo?.path)return false;
-  if(/logo/i.test(clip.video.fileinfo.path))return false;
-  const info=clip.video.fileinfo;return info.width>=info.height;
- }
- async stopMainMedia(state,except=null){
-  const l=this.manifest.layers;
-  for(const layer of state.layers){
-   if(layer.id===except||[l.input,l.imagLook,l.logo,l.imag].includes(layer.id))continue;
-   if(this.isMainMedia(layer.active_clip)||layer.id===l.main&&layer.active_clip)await api('POST',`/composition/layers/by-id/${layer.id}/clear`);
+ async clearContentStack(state,except=null){
+  const group=state.layergroups.find(group=>group.id===this.manifest.groups.main);
+  assert(group,'Content-Gruppe fehlt');
+  for(const entry of group.layers){
+   const layer=state.layers.find(layer=>layer.id===entry.id);
+   if(!layer?.active_clip||layer.id===except)continue;
+   await api('POST',`/composition/layers/by-id/${layer.id}/clear`);
+   for(let i=0;i<80;i++){
+    let active=null;
+    try{active=await api('GET',`/composition/layers/by-id/${layer.id}/clips/active`);}catch(e){if(!String(e.message).includes('404'))throw e;}
+    if(!active?.id)break;
+    assert(i<79,`${layer.name.value} wurde nicht beendet`);
+    await pause(50);
+   }
   }
  }
  async play(page,cue,cancel=()=>{}){
@@ -76,7 +80,6 @@ export class ArenaControl{
   const main=['main','main_overlay','camera_main'].includes(cue.role);
   const group=main?this.manifest.groups.main:this.manifest.groups.imag;
   this.assertGroup(state,cue.target,group);
-  if(cue.role==='main')await this.stopMainMedia(state,cue.target);
   if(cue.role==='camera_imag'||cue.role==='camera_live'||cue.role==='camera_main'){
    const input=state.layers.find(layer=>layer.id===this.manifest.layers.input);
    assert(input?.active_clip,'Zuerst den Live-Clip in Imag Input starten');
@@ -99,6 +102,7 @@ export class ArenaControl{
     await pause(50);
    }
    assert.equal(actual?.id,cue.id,'Clip nicht auf Ziel-Layer gestartet');
+   if(cue.role==='main'||cue.role==='camera_main')await this.clearContentStack(state,cue.target);
    const event={time:new Date().toISOString(),page:page.number,clip:cue.id,name:cue.name,sourceLayer:cue.layer_id,targetLayer:cue.target,role:cue.role};this.events.push(event);return event;
   }finally{
    // If a test or a failed trigger reaches the wrong layer, stop only this command's clip.
@@ -133,7 +137,7 @@ export class ArenaControl{
  async contentOff(page){
   const state=await this.state();
   if(page.emergency){const layer=state.layers.find(layer=>layer.id===this.manifest.layers.imag);if(layer?.active_clip&&page.cues.some(cue=>cue.id===layer.active_clip.id))await api('POST',`/composition/layers/by-id/${layer.id}/clear`);}
-  else await this.stopMainMedia(state);
+  else await this.clearContentStack(state);
  }
  async black(which){const state=await this.state(),g=state.layergroups.find(g=>g.id===this.manifest.groups[which]);assert(g);await this.param(g.video.opacity,g.video.opacity.value>.01?0:1);}
 }
