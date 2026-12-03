@@ -25,6 +25,7 @@ assert(profile.custom_variables.kmxl_prepost_active);
 assert(JSON.stringify(profile.pages[112].controls['2']['3']).includes('VOR/'));
 assert(JSON.stringify(profile.pages[112].controls['1']['0']).includes('/km/xl/page/116'));
 assert(JSON.stringify(profile.pages[113].controls['2']['4']).includes('/km/xl/prepost/next'));
+assert(JSON.stringify(profile.pages[113].controls['1']['4']).includes('/km/xl/prepost/start'));
 for (const [number, name] of [[114, 'Boney M'], [115, 'LOONA']]) {
   const page = manifest.pages.find(item => item.number === number);
   assert.equal(page?.name, name);
@@ -69,7 +70,7 @@ for (const number of [101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 114, 115
     if (cue.path) assert(composition.includes(Buffer.from(cue.path)), `${page.name}: Pfad ${cue.path}`);
   }
 }
-for (const key of ['fr-before', 'fr-after', 'sa-before', 'sa-after', 'next', 'stop']) {
+for (const key of ['fr-before', 'fr-after', 'sa-before', 'sa-after', 'start', 'next', 'stop']) {
   assert(JSON.stringify(profile.pages[113]).includes(`/km/xl/prepost/${key}`));
 }
 const compositionText = composition.toString('utf8');

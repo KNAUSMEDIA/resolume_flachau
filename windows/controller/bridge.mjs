@@ -46,7 +46,7 @@ async function run(address){
   }catch(e){error=e.message;await set('kmxl_fx_hint',error.includes('Notfall')?'IMAG\nSPERR':'FX\nFEHL.');log({fxError:error});}
   await status();return;
  }
- if(command==='page')await fx.off('all',true);
+ if(command==='page'&&!prepost.status())await fx.off('all',true);
  if(command==='bank'){
   const p=page(a),current=banks.get(p.number);banks.set(p.number,(current-1+(b==='next'?1:p.banks-1))%p.banks+1);await publish(p);await poll();return;
  }
@@ -59,31 +59,35 @@ async function run(address){
   busy=true;error='';await status();
   try{
    let result;
-   if(['page','cue','camera'].includes(command))await prepost.stop();
+   if(['cue','camera'].includes(command))await prepost.stop();
    if(command==='prepost'){
     if(a==='next')result=await prepost.next();
+    else if(a==='start'){await fx.off('all',true);result=await prepost.startSelected();}
     else {
      const names={'fr-before':'FR Vorprogramm','fr-after':'FR Nachprogramm','sa-before':'SA Vorprogramm','sa-after':'SA Nachprogramm'};
      if(a!=='stop'&&!names[a])throw new Error('Unbekannter Vor-/Nachprogramm-Reiter');
-     await fx.off('all',true);
+     if(a==='stop')await fx.off('all',true);
      result=await prepost.select(a==='stop'?null:names[a]);
     }
    }else if(command==='page'){
-    const p=page(a);
-    const previous=await arena.state();
-    const switched=!previous.decks.find(deck=>deck.id===p.id)?.selected.value;
-    result=await arena.ensure(p,cancel);
-    activePage=p.number;await publishCameraNames();
-    const inputs=p.cues.filter(cue=>cue.role==='input'&&/ATEM LIVE SDI [13]/i.test(cue.name));
-    if(inputs.length){
-     if(switched){
-      for(const id of [manifest.layers.imag,manifest.layers.imagLook]){
-       if(result.layers.find(layer=>layer.id===id)?.active_clip)await api('POST',`/composition/layers/by-id/${id}/clear`);
+    result=await prepost.browse(async()=>{
+     const p=page(a);
+     const previous=await arena.state();
+     const switched=!previous.decks.find(deck=>deck.id===p.id)?.selected.value;
+     const loaded=await arena.ensure(p,cancel);
+     activePage=p.number;await publishCameraNames();
+     const inputs=p.cues.filter(cue=>cue.role==='input'&&/ATEM LIVE SDI [13]/i.test(cue.name));
+     if(inputs.length&&!prepost.status()){
+      if(switched){
+       for(const id of [manifest.layers.imag,manifest.layers.imagLook]){
+        if(loaded.layers.find(layer=>layer.id===id)?.active_clip)await api('POST',`/composition/layers/by-id/${id}/clear`);
+       }
       }
+      const chosen=inputs.find(cue=>new RegExp(`SDI ${selectedSdi}$`,'i').test(cue.name))||inputs[0];
+      await arena.play(p,chosen,cancel);
      }
-     const chosen=inputs.find(cue=>new RegExp(`SDI ${selectedSdi}$`,'i').test(cue.name))||inputs[0];
-     await arena.play(p,chosen,cancel);
-    }
+     return loaded;
+    });
    }
    else if(command==='cue'){
     const p=page(a),cue=p.cues.find(cue=>cue.id===Number(b));if(!cue&&Number(b)!==0)throw new Error('Clip nicht in Belegung');if(cue)result=await arena.play(p,cue,cancel);
