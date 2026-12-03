@@ -1,5 +1,7 @@
 const compact=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase().slice(0,5);
 export function label(cue,index){
+ const vj=cue.name.match(/^VJ(\d{3})\s+(.+)/i);
+ if(vj){const words=vj[2].split(/\s+/).filter(Boolean);return `VJ${vj[1]}\n${words[0]?.slice(0,6).toUpperCase()||''}${words[1]?`\n${words[1].slice(0,5).toUpperCase()}`:''}`;}
  if(cue.role==='input')return /SDI\s*([13])/i.test(cue.name)?`IMAG\nLIVE\nSDI${cue.name.match(/SDI\s*([13])/i)[1]}`:`IN${index+1}\nINPUT\nSTART`;
  const name=cue.name.normalize('NFD').replace(/[\u0300-\u036f]/g,'');let parts;
  const emergency=[[/Veranstaltungsabbruch/i,'ABBR.','BETR.'],[/Vermisstes Kind/i,'KIND','SUCH.'],[/Drohung/i,'DROH.','RAEUM'],[/Beschallung/i,'TON','AUS'],[/sicherheitsrelevanter/i,'SYST.','RAEUM'],[/Barrierensystem/i,'BARR.','STOP'],[/Gefahrstoff/i,'STOFF','RAEUM'],[/Gewitter/i,'BLITZ','RAEUM'],[/Brand|Explosion/i,'BRAND','RAEUM'],[/Hoher Druck/i,'DRUCK','STOP'],[/Starker Wind/i,'WIND','TEIL'],[/VIP-Podest/i,'VIP','TEIL'],[/Sturm/i,'STURM','RAEUM'],[/Unerwartetes.*Teil/i,'EREIG','TEIL'],[/Unerwartetes.*Voll/i,'EREIG','RAEUM'],[/Wiederaufnahme/i,'WEIT.','BETR.']];

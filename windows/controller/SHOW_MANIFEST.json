@@ -13570,6 +13570,2716 @@
         }
       ],
       "banks": 1
+    },
+    {
+      "number": 116,
+      "id": 1796286266263,
+      "name": "VJ Reserve",
+      "emergency": false,
+      "capacity": 13,
+      "cues": [
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 1,
+          "id": 1796286266272,
+          "name": "VJ001 Disco Fantasy",
+          "video": true,
+          "audio": false,
+          "source": "7020154_Disco_Fantasy_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:10.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020154_Disco_Fantasy_3840x2160.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 3840,
+          "height": 2160,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 2,
+          "id": 1796286266294,
+          "name": "VJ002 Background Vj",
+          "video": true,
+          "audio": false,
+          "source": "7020057_Background_Vj_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:10.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020057_Background_Vj_3840x2160.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 3840,
+          "height": 2160,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 3,
+          "id": 1796286266316,
+          "name": "VJ003 Tunnel Cube",
+          "video": true,
+          "audio": false,
+          "source": "7020078_Tunnel_Cube_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:10.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020078_Tunnel_Cube_3840x2160.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 3840,
+          "height": 2160,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 4,
+          "id": 1796286266342,
+          "name": "VJ004 Tunnel Abstract",
+          "video": true,
+          "audio": false,
+          "source": "7020098_Tunnel_Abstract_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:10.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020098_Tunnel_Abstract_3840x2160.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 3840,
+          "height": 2160,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 5,
+          "id": 1796286266368,
+          "name": "VJ005 Vj Loop",
+          "video": true,
+          "audio": false,
+          "source": "7020107_Vj_Loop_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:10.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020107_Vj_Loop_3840x2160.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 3840,
+          "height": 2160,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 6,
+          "id": 1796286266394,
+          "name": "VJ006 Vj Loop",
+          "video": true,
+          "audio": false,
+          "source": "7020108_Vj_Loop_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:08.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020108_Vj_Loop_3840x2160.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 3840,
+          "height": 2160,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 7,
+          "id": 1796286266416,
+          "name": "VJ007 Abstract Design",
+          "video": true,
+          "audio": false,
+          "source": "7020121_Abstract_Design_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:10.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020121_Abstract_Design_3840x2160.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 3840,
+          "height": 2160,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 8,
+          "id": 1796286266435,
+          "name": "VJ008 Abstract Background",
+          "video": true,
+          "audio": false,
+          "source": "7020131_Abstract_Background_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:08.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020131_Abstract_Background_3840x2160.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 3840,
+          "height": 2160,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 9,
+          "id": 1796286266450,
+          "name": "VJ009 VJ Colorful Disco Ball Light Equalizer B",
+          "video": true,
+          "audio": false,
+          "source": "VJ Colorful Disco Ball Light Equalizer Background.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 29.97 Fps\n00:00:40.040",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\VJ Colorful Disco Ball Light Equalizer Background.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 10,
+          "id": 1796286266465,
+          "name": "VJ010 Color VJ Loop",
+          "video": true,
+          "audio": false,
+          "source": "Color VJ Loop.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:16.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Color VJ Loop.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 11,
+          "id": 1796286266476,
+          "name": "VJ011 Looping VJ Backgroud",
+          "video": true,
+          "audio": false,
+          "source": "Looping VJ Backgroud.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:09.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Looping VJ Backgroud.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 12,
+          "id": 1796286266487,
+          "name": "VJ012 VJ Loop 1",
+          "video": true,
+          "audio": false,
+          "source": "VJ Loop 1.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 29.97 Fps\n00:00:11.078",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\VJ Loop 1.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 13,
+          "id": 1796286269060,
+          "name": "VJ013 VJ Loop 2",
+          "video": true,
+          "audio": false,
+          "source": "VJ Loop 2.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 29.97 Fps\n00:00:20.020",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\VJ Loop 2.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 14,
+          "id": 1796286269083,
+          "name": "VJ014 6",
+          "video": true,
+          "audio": false,
+          "source": "6.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:20.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\6.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 15,
+          "id": 1796286269106,
+          "name": "VJ015 7",
+          "video": true,
+          "audio": false,
+          "source": "7.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:20.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 16,
+          "id": 1796286269129,
+          "name": "VJ016 8",
+          "video": true,
+          "audio": false,
+          "source": "8.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:20.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\8.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 17,
+          "id": 1796286269152,
+          "name": "VJ017 9",
+          "video": true,
+          "audio": false,
+          "source": "9.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:20.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\9.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 18,
+          "id": 1796286269175,
+          "name": "VJ018 12",
+          "video": true,
+          "audio": false,
+          "source": "12.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:20.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\12.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 19,
+          "id": 1796286269198,
+          "name": "VJ019 23",
+          "video": true,
+          "audio": false,
+          "source": "23.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:20.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\23.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 20,
+          "id": 1796286269221,
+          "name": "VJ020 34",
+          "video": true,
+          "audio": false,
+          "source": "34.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:20.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\34.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 21,
+          "id": 1796286269244,
+          "name": "VJ021 45",
+          "video": true,
+          "audio": false,
+          "source": "45.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:20.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\45.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 22,
+          "id": 1796286269267,
+          "name": "VJ022 56",
+          "video": true,
+          "audio": false,
+          "source": "56.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:20.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\56.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 23,
+          "id": 1796286269290,
+          "name": "VJ023 Purple Geometric",
+          "video": true,
+          "audio": false,
+          "source": "1670404_Purple_Geometric_1920x1080.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:15.067",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\1670404_Purple_Geometric_1920x1080.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 24,
+          "id": 1796286269313,
+          "name": "VJ024 Cross Wave",
+          "video": true,
+          "audio": false,
+          "source": "2076075_Cross_Wave_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 60.00 Fps\n00:00:10.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\2076075_Cross_Wave_3840x2160.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 3840,
+          "height": 2160,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 25,
+          "id": 1796286269336,
+          "name": "VJ025 Coll wavebreak Digital",
+          "video": true,
+          "audio": false,
+          "source": "5354582_Coll_wavebreak_Digital_1280x720.mov\nDXV 3.0 Normal Quality, No Alpha, 1280x720, 24.00 Fps\n00:00:15.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\5354582_Coll_wavebreak_Digital_1280x720.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1280,
+          "height": 720,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 26,
+          "id": 1796286269359,
+          "name": "VJ026 Led Wall",
+          "video": true,
+          "audio": false,
+          "source": "6974007_Led_Wall_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:10.400",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\6974007_Led_Wall_3840x2160.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 3840,
+          "height": 2160,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 27,
+          "id": 1796286269382,
+          "name": "VJ027 Light Sun",
+          "video": true,
+          "audio": false,
+          "source": "7020040_Light_Sun_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:08.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020040_Light_Sun_3840x2160.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 3840,
+          "height": 2160,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 28,
+          "id": 1796286269405,
+          "name": "VJ028 Background Abstract (1)",
+          "video": true,
+          "audio": false,
+          "source": "7020049_Background_Abstract_3840x2160 (1).mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:10.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020049_Background_Abstract_3840x2160 (1).mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 3840,
+          "height": 2160,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 29,
+          "id": 1796286269428,
+          "name": "VJ029 Background Abstract",
+          "video": true,
+          "audio": false,
+          "source": "7020049_Background_Abstract_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:10.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020049_Background_Abstract_3840x2160.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 3840,
+          "height": 2160,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 30,
+          "id": 1796286269451,
+          "name": "VJ030 Abstract Background",
+          "video": true,
+          "audio": false,
+          "source": "7020071_Abstract_Background_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:10.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020071_Abstract_Background_3840x2160.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 3840,
+          "height": 2160,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 31,
+          "id": 1796286269474,
+          "name": "VJ031 Light Decoration",
+          "video": true,
+          "audio": false,
+          "source": "7020093_Light_Decoration_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:10.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020093_Light_Decoration_3840x2160.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 3840,
+          "height": 2160,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 32,
+          "id": 1796286269497,
+          "name": "VJ032 Tunnel Abstract",
+          "video": true,
+          "audio": false,
+          "source": "7020133_Tunnel_Abstract_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:08.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020133_Tunnel_Abstract_3840x2160.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 3840,
+          "height": 2160,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 33,
+          "id": 1796286269520,
+          "name": "VJ033 astronaut vj 4k",
+          "video": true,
+          "audio": false,
+          "source": "astronaut-vj-4k-2023-11-27-05-37-17-utc.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 25.00 Fps\n00:00:08.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\astronaut-vj-4k-2023-11-27-05-37-17-utc.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 3840,
+          "height": 2160,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 34,
+          "id": 1796286269543,
+          "name": "VJ034 Clip01",
+          "video": true,
+          "audio": false,
+          "source": "Clip01.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip01.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 35,
+          "id": 1796286269566,
+          "name": "VJ035 Clip02",
+          "video": true,
+          "audio": false,
+          "source": "Clip02.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip02.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 36,
+          "id": 1796286269589,
+          "name": "VJ036 Clip03",
+          "video": true,
+          "audio": false,
+          "source": "Clip03.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip03.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 37,
+          "id": 1796286269612,
+          "name": "VJ037 Clip04",
+          "video": true,
+          "audio": false,
+          "source": "Clip04.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip04.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 38,
+          "id": 1796286269890,
+          "name": "VJ038 Clip05",
+          "video": true,
+          "audio": false,
+          "source": "Clip05.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip05.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 39,
+          "id": 1796286270342,
+          "name": "VJ039 Clip06",
+          "video": true,
+          "audio": false,
+          "source": "Clip06.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip06.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 40,
+          "id": 1796286270794,
+          "name": "VJ040 Clip07",
+          "video": true,
+          "audio": false,
+          "source": "Clip07.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip07.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 41,
+          "id": 1796286271246,
+          "name": "VJ041 Clip08",
+          "video": true,
+          "audio": false,
+          "source": "Clip08.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip08.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 42,
+          "id": 1796286271698,
+          "name": "VJ042 Clip09",
+          "video": true,
+          "audio": false,
+          "source": "Clip09.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip09.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 43,
+          "id": 1796286272150,
+          "name": "VJ043 Clip10",
+          "video": true,
+          "audio": false,
+          "source": "Clip10.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip10.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 44,
+          "id": 1796286272602,
+          "name": "VJ044 Clip11",
+          "video": true,
+          "audio": false,
+          "source": "Clip11.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip11.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 45,
+          "id": 1796286273054,
+          "name": "VJ045 Clip12",
+          "video": true,
+          "audio": false,
+          "source": "Clip12.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip12.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 46,
+          "id": 1796286273506,
+          "name": "VJ046 Clip13",
+          "video": true,
+          "audio": false,
+          "source": "Clip13.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip13.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 47,
+          "id": 1796286273958,
+          "name": "VJ047 Clip14",
+          "video": true,
+          "audio": false,
+          "source": "Clip14.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip14.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 48,
+          "id": 1796286274410,
+          "name": "VJ048 Clip15",
+          "video": true,
+          "audio": false,
+          "source": "Clip15.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip15.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 49,
+          "id": 1796286274862,
+          "name": "VJ049 Clip16",
+          "video": true,
+          "audio": false,
+          "source": "Clip16.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip16.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 50,
+          "id": 1796286275314,
+          "name": "VJ050 Clip17",
+          "video": true,
+          "audio": false,
+          "source": "Clip17.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip17.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 51,
+          "id": 1796286275766,
+          "name": "VJ051 Clip18",
+          "video": true,
+          "audio": false,
+          "source": "Clip18.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip18.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 52,
+          "id": 1796286276218,
+          "name": "VJ052 Clip19",
+          "video": true,
+          "audio": false,
+          "source": "Clip19.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip19.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 53,
+          "id": 1796286276670,
+          "name": "VJ053 Clip20",
+          "video": true,
+          "audio": false,
+          "source": "Clip20.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip20.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 54,
+          "id": 1796286277122,
+          "name": "VJ054 Clip21",
+          "video": true,
+          "audio": false,
+          "source": "Clip21.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip21.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 55,
+          "id": 1796286278168,
+          "name": "VJ055 Clip22",
+          "video": true,
+          "audio": false,
+          "source": "Clip22.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip22.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 56,
+          "id": 1796286278620,
+          "name": "VJ056 Clip23",
+          "video": true,
+          "audio": false,
+          "source": "Clip23.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip23.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 57,
+          "id": 1796286279072,
+          "name": "VJ057 Clip24",
+          "video": true,
+          "audio": false,
+          "source": "Clip24.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip24.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 58,
+          "id": 1796286279524,
+          "name": "VJ058 Clip25",
+          "video": true,
+          "audio": false,
+          "source": "Clip25.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip25.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 59,
+          "id": 1796286279976,
+          "name": "VJ059 color 01",
+          "video": true,
+          "audio": false,
+          "source": "color 01_DXV Normal Quality No Alpha.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:05.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\color 01_DXV Normal Quality No Alpha.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 60,
+          "id": 1796286280428,
+          "name": "VJ060 color 01",
+          "video": true,
+          "audio": false,
+          "source": "color 01.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:05.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\color 01.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 61,
+          "id": 1796286280880,
+          "name": "VJ061 color 02",
+          "video": true,
+          "audio": false,
+          "source": "color 02_DXV Normal Quality No Alpha.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:05.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\color 02_DXV Normal Quality No Alpha.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 62,
+          "id": 1796286281332,
+          "name": "VJ062 color 02",
+          "video": true,
+          "audio": false,
+          "source": "color 02.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:05.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\color 02.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 63,
+          "id": 1796286281784,
+          "name": "VJ063 color 03",
+          "video": true,
+          "audio": false,
+          "source": "color 03_DXV Normal Quality No Alpha.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:05.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\color 03_DXV Normal Quality No Alpha.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 64,
+          "id": 1796286282236,
+          "name": "VJ064 color 03",
+          "video": true,
+          "audio": false,
+          "source": "color 03.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:05.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\color 03.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 65,
+          "id": 1796286282688,
+          "name": "VJ065 FUTURESELFBEATS FADE",
+          "video": true,
+          "audio": true,
+          "source": "FUTURESELFBEATS-FADE.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:14.733",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\FUTURESELFBEATS-FADE.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 66,
+          "id": 1796286283140,
+          "name": "VJ066 FUTURESELFBEATS COMPRESSED AIR [4K]",
+          "video": true,
+          "audio": true,
+          "source": "FUTURESELFBEATS+-+COMPRESSED+AIR+[4K].mov\nDXV 3.0 Normal Quality, No Alpha, 2560x1440, 60.00 Fps\n00:00:16.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\FUTURESELFBEATS+-+COMPRESSED+AIR+[4K].mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 2560,
+          "height": 1440,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 67,
+          "id": 1796286283592,
+          "name": "VJ067 FUTURESELFBEATS DEEP [120BPM]",
+          "video": true,
+          "audio": true,
+          "source": "FUTURESELFBEATS+-+DEEP+[120BPM].mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 60.00 Fps\n00:00:40.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\FUTURESELFBEATS+-+DEEP+[120BPM].mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 68,
+          "id": 1796286284044,
+          "name": "VJ068 FUTURESELFBEATS RUBIXX",
+          "video": true,
+          "audio": true,
+          "source": "FUTURESELFBEATS+-+RUBIXX.mov\nDXV 3.0 Normal Quality, No Alpha, 2560x1440, 30.00 Fps\n00:00:06.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\FUTURESELFBEATS+-+RUBIXX.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 2560,
+          "height": 1440,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 69,
+          "id": 1796286284496,
+          "name": "VJ069 FUTURESELFBEATS SPLIT",
+          "video": true,
+          "audio": false,
+          "source": "FUTURESELFBEATS+-+SPLIT.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 60.00 Fps\n00:00:20.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\FUTURESELFBEATS+-+SPLIT.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 70,
+          "id": 1796286284948,
+          "name": "VJ070 FUTURESELFBEATS TAKER",
+          "video": true,
+          "audio": true,
+          "source": "FUTURESELFBEATS+-+TAKER.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:24.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\FUTURESELFBEATS+-+TAKER.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 3840,
+          "height": 2160,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 71,
+          "id": 1796286285400,
+          "name": "VJ071 FUTURESELFBEATS ZIP [4K]",
+          "video": true,
+          "audio": true,
+          "source": "FUTURESELFBEATS+-+ZIP+[4K].mov\nDXV 3.0 Normal Quality, No Alpha, 2560x1440, 30.00 Fps\n00:00:04.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\FUTURESELFBEATS+-+ZIP+[4K].mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 2560,
+          "height": 1440,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 72,
+          "id": 1796286285852,
+          "name": "VJ072 GettyImages 1297367783",
+          "video": true,
+          "audio": true,
+          "source": "GettyImages-1297367783.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 24.00 Fps\n00:00:12.500",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\GettyImages-1297367783.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 3840,
+          "height": 2160,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 73,
+          "id": 1796286286304,
+          "name": "VJ073 Lights Flashing Stage 1",
+          "video": true,
+          "audio": false,
+          "source": "Lights Flashing Stage 1.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 29.97 Fps\n00:00:10.010",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Lights Flashing Stage 1.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 74,
+          "id": 1796286286756,
+          "name": "VJ074 loop 01 AppleProRes422",
+          "video": true,
+          "audio": false,
+          "source": "loop 01 AppleProRes422.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:07.200",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\loop 01 AppleProRes422.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 75,
+          "id": 1796286287208,
+          "name": "VJ075 Loop 01 Color 01",
+          "video": true,
+          "audio": false,
+          "source": "Loop 01 Color 01.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:06.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Loop 01 Color 01.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 76,
+          "id": 1796286287660,
+          "name": "VJ076 Loop 01 Color 02",
+          "video": true,
+          "audio": false,
+          "source": "Loop 01 Color 02.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:06.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Loop 01 Color 02.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 77,
+          "id": 1796286288112,
+          "name": "VJ077 Loop 01 Color 03",
+          "video": true,
+          "audio": false,
+          "source": "Loop 01 Color 03.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:06.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Loop 01 Color 03.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 78,
+          "id": 1796286288564,
+          "name": "VJ078 loop 01 H264",
+          "video": true,
+          "audio": false,
+          "source": "loop 01 H264.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:07.200",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\loop 01 H264.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 79,
+          "id": 1796286289016,
+          "name": "VJ079 Loop 01",
+          "video": true,
+          "audio": false,
+          "source": "Loop 01.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:14.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Loop 01.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 80,
+          "id": 1796286289468,
+          "name": "VJ080 loop 02 AppleProRes422",
+          "video": true,
+          "audio": false,
+          "source": "loop 02 AppleProRes422.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:07.200",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\loop 02 AppleProRes422.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 81,
+          "id": 1796286289920,
+          "name": "VJ081 Loop 02 Color 01",
+          "video": true,
+          "audio": false,
+          "source": "Loop 02 Color 01.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:06.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Loop 02 Color 01.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 82,
+          "id": 1796286291263,
+          "name": "VJ082 Loop 02 Color 02",
+          "video": true,
+          "audio": false,
+          "source": "Loop 02 Color 02.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:06.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Loop 02 Color 02.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 83,
+          "id": 1796286291715,
+          "name": "VJ083 Loop 02 Color 03",
+          "video": true,
+          "audio": false,
+          "source": "Loop 02 Color 03.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:06.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Loop 02 Color 03.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 84,
+          "id": 1796286292167,
+          "name": "VJ084 loop 02 H264",
+          "video": true,
+          "audio": false,
+          "source": "loop 02 H264.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:07.200",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\loop 02 H264.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 85,
+          "id": 1796286292619,
+          "name": "VJ085 Loop 02",
+          "video": true,
+          "audio": false,
+          "source": "Loop 02.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:14.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Loop 02.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 86,
+          "id": 1796286293071,
+          "name": "VJ086 loop 03 AppleProRes422",
+          "video": true,
+          "audio": false,
+          "source": "loop 03 AppleProRes422.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:07.200",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\loop 03 AppleProRes422.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 87,
+          "id": 1796286293523,
+          "name": "VJ087 loop 03 H264",
+          "video": true,
+          "audio": false,
+          "source": "loop 03 H264.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:07.200",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\loop 03 H264.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 88,
+          "id": 1796286293975,
+          "name": "VJ088 Loop 03",
+          "video": true,
+          "audio": false,
+          "source": "Loop 03.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:14.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Loop 03.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 89,
+          "id": 1796286294427,
+          "name": "VJ089 Loop 04",
+          "video": true,
+          "audio": false,
+          "source": "Loop 04.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:14.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Loop 04.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 90,
+          "id": 1796286294879,
+          "name": "VJ090 Loop 05",
+          "video": true,
+          "audio": false,
+          "source": "Loop 05.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:14.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Loop 05.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 91,
+          "id": 1796286295331,
+          "name": "VJ091 Loop 06",
+          "video": true,
+          "audio": false,
+          "source": "Loop 06.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:14.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Loop 06.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 92,
+          "id": 1796286295783,
+          "name": "VJ092 neon light vj loop",
+          "video": true,
+          "audio": false,
+          "source": "neon-light-vj-loop-2023-11-27-05-31-03-utc.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:08.320",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\neon-light-vj-loop-2023-11-27-05-31-03-utc.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 93,
+          "id": 1796286296235,
+          "name": "VJ093 neon vj loops shimmering tunnel 02",
+          "video": true,
+          "audio": false,
+          "source": "neon-vj-loops-shimmering-tunnel-02-2023-11-27-05-10-43-utc.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:12.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\neon-vj-loops-shimmering-tunnel-02-2023-11-27-05-10-43-utc.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 94,
+          "id": 1796286296687,
+          "name": "VJ094 sequentially flashing neon light in the ",
+          "video": true,
+          "audio": false,
+          "source": "sequentially-flashing-neon-light-in-the-rotating-p-2023-11-27-05-32-45-utc.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:10.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\sequentially-flashing-neon-light-in-the-rotating-p-2023-11-27-05-32-45-utc.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 95,
+          "id": 1796286297139,
+          "name": "VJ095 VJ Loop 3",
+          "video": true,
+          "audio": false,
+          "source": "VJ Loop 3.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 29.97 Fps\n00:00:22.122",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\VJ Loop 3.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 96,
+          "id": 1796286297591,
+          "name": "VJ096 VJ Loop 4",
+          "video": true,
+          "audio": false,
+          "source": "VJ Loop 4.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 29.97 Fps\n00:00:20.020",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\VJ Loop 4.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 97,
+          "id": 1796286298043,
+          "name": "VJ097 VJ Sci Fy loop 01",
+          "video": true,
+          "audio": false,
+          "source": "VJ Sci-Fy loop 01.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:08.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\VJ Sci-Fy loop 01.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 98,
+          "id": 1796286298495,
+          "name": "VJ098 VJ Sci Fy loop 02",
+          "video": true,
+          "audio": false,
+          "source": "VJ Sci-Fy loop 02.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:08.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\VJ Sci-Fy loop 02.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 99,
+          "id": 1796286298947,
+          "name": "VJ099 vj loop",
+          "video": true,
+          "audio": false,
+          "source": "vj-loop-2023-11-27-05-11-39-utc.mov\nDXV 3.0 Normal Quality, No Alpha, 2560x1440, 60.00 Fps\n00:00:10.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\vj-loop-2023-11-27-05-11-39-utc.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 2560,
+          "height": 1440,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 100,
+          "id": 1796286299399,
+          "name": "VJ100 vj loop is an abstract mystical tunnel m",
+          "video": true,
+          "audio": false,
+          "source": "vj-loop-is-an-abstract-mystical-tunnel-made-of-cub-2023-11-27-05-32-03-utc.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:10.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\vj-loop-is-an-abstract-mystical-tunnel-made-of-cub-2023-11-27-05-32-03-utc.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 3840,
+          "height": 2160,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 101,
+          "id": 1796286299851,
+          "name": "VJ101 vj loop pulsating heart",
+          "video": true,
+          "audio": false,
+          "source": "vj-loop-pulsating-heart-2023-11-27-05-13-39-utc.mov\nDXV 3.0 Normal Quality, No Alpha, 4096x2160, 30.00 Fps\n00:00:10.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\vj-loop-pulsating-heart-2023-11-27-05-13-39-utc.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 4096,
+          "height": 2160,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053321066,
+          "layer": 3,
+          "layer_name": "Content Overlay",
+          "column": 102,
+          "id": 1796286300303,
+          "name": "VJ102 vj loops 03",
+          "video": true,
+          "audio": false,
+          "source": "vj-loops-03-2023-11-27-04-59-25-utc.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:06.667",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\vj-loops-03-2023-11-27-04-59-25-utc.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "main",
+          "target": 1796053321066
+        },
+        {
+          "layer_id": 1796053323650,
+          "layer": 7,
+          "layer_name": "Imag Input",
+          "column": 1,
+          "id": 1796286266276,
+          "name": "ATEM LIVE SDI 1",
+          "video": true,
+          "audio": false,
+          "source": "DeckLink 8K Pro (1) - SDI 1",
+          "path": null,
+          "effects": [
+            "Transform"
+          ],
+          "width": 0,
+          "height": 0,
+          "role": "input",
+          "target": 1796053323650
+        },
+        {
+          "layer_id": 1796053323650,
+          "layer": 7,
+          "layer_name": "Imag Input",
+          "column": 2,
+          "id": 1796286266298,
+          "name": "ATEM LIVE SDI 3",
+          "video": true,
+          "audio": false,
+          "source": "DeckLink 8K Pro (2) - SDI 3",
+          "path": null,
+          "effects": [
+            "Transform"
+          ],
+          "width": 0,
+          "height": 0,
+          "role": "input",
+          "target": 1796053323650
+        }
+      ],
+      "mainCamera": {},
+      "imagCamera": {},
+      "anchors": [
+        {
+          "id": 1796286266272,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020154_Disco_Fantasy_3840x2160.mov",
+          "source": "7020154_Disco_Fantasy_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:10.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286266294,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020057_Background_Vj_3840x2160.mov",
+          "source": "7020057_Background_Vj_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:10.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286266316,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020078_Tunnel_Cube_3840x2160.mov",
+          "source": "7020078_Tunnel_Cube_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:10.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286266342,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020098_Tunnel_Abstract_3840x2160.mov",
+          "source": "7020098_Tunnel_Abstract_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:10.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286266368,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020107_Vj_Loop_3840x2160.mov",
+          "source": "7020107_Vj_Loop_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:10.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286266394,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020108_Vj_Loop_3840x2160.mov",
+          "source": "7020108_Vj_Loop_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:08.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286266416,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020121_Abstract_Design_3840x2160.mov",
+          "source": "7020121_Abstract_Design_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:10.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286266435,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020131_Abstract_Background_3840x2160.mov",
+          "source": "7020131_Abstract_Background_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:08.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286266450,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\VJ Colorful Disco Ball Light Equalizer Background.mov",
+          "source": "VJ Colorful Disco Ball Light Equalizer Background.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 29.97 Fps\n00:00:40.040",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286266465,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Color VJ Loop.mov",
+          "source": "Color VJ Loop.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:16.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286266476,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Looping VJ Backgroud.mov",
+          "source": "Looping VJ Backgroud.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:09.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286266487,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\VJ Loop 1.mov",
+          "source": "VJ Loop 1.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 29.97 Fps\n00:00:11.078",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286269060,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\VJ Loop 2.mov",
+          "source": "VJ Loop 2.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 29.97 Fps\n00:00:20.020",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286269083,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\6.mov",
+          "source": "6.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:20.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286269106,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7.mov",
+          "source": "7.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:20.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286269129,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\8.mov",
+          "source": "8.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:20.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286269152,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\9.mov",
+          "source": "9.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:20.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286269175,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\12.mov",
+          "source": "12.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:20.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286269198,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\23.mov",
+          "source": "23.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:20.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286269221,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\34.mov",
+          "source": "34.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:20.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286269244,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\45.mov",
+          "source": "45.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:20.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286269267,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\56.mov",
+          "source": "56.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:20.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286269290,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\1670404_Purple_Geometric_1920x1080.mov",
+          "source": "1670404_Purple_Geometric_1920x1080.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:15.067",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286269313,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\2076075_Cross_Wave_3840x2160.mov",
+          "source": "2076075_Cross_Wave_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 60.00 Fps\n00:00:10.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286269336,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\5354582_Coll_wavebreak_Digital_1280x720.mov",
+          "source": "5354582_Coll_wavebreak_Digital_1280x720.mov\nDXV 3.0 Normal Quality, No Alpha, 1280x720, 24.00 Fps\n00:00:15.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286269359,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\6974007_Led_Wall_3840x2160.mov",
+          "source": "6974007_Led_Wall_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:10.400",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286269382,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020040_Light_Sun_3840x2160.mov",
+          "source": "7020040_Light_Sun_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:08.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286269405,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020049_Background_Abstract_3840x2160 (1).mov",
+          "source": "7020049_Background_Abstract_3840x2160 (1).mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:10.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286269428,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020049_Background_Abstract_3840x2160.mov",
+          "source": "7020049_Background_Abstract_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:10.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286269451,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020071_Abstract_Background_3840x2160.mov",
+          "source": "7020071_Abstract_Background_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:10.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286269474,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020093_Light_Decoration_3840x2160.mov",
+          "source": "7020093_Light_Decoration_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:10.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286269497,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020133_Tunnel_Abstract_3840x2160.mov",
+          "source": "7020133_Tunnel_Abstract_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:08.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286269520,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\astronaut-vj-4k-2023-11-27-05-37-17-utc.mov",
+          "source": "astronaut-vj-4k-2023-11-27-05-37-17-utc.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 25.00 Fps\n00:00:08.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286269543,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip01.mov",
+          "source": "Clip01.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286269566,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip02.mov",
+          "source": "Clip02.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286269589,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip03.mov",
+          "source": "Clip03.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286269612,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip04.mov",
+          "source": "Clip04.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286269890,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip05.mov",
+          "source": "Clip05.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286270342,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip06.mov",
+          "source": "Clip06.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286270794,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip07.mov",
+          "source": "Clip07.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286271246,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip08.mov",
+          "source": "Clip08.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286271698,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip09.mov",
+          "source": "Clip09.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286272150,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip10.mov",
+          "source": "Clip10.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286272602,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip11.mov",
+          "source": "Clip11.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286273054,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip12.mov",
+          "source": "Clip12.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286273506,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip13.mov",
+          "source": "Clip13.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286273958,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip14.mov",
+          "source": "Clip14.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286274410,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip15.mov",
+          "source": "Clip15.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286274862,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip16.mov",
+          "source": "Clip16.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286275314,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip17.mov",
+          "source": "Clip17.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286275766,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip18.mov",
+          "source": "Clip18.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286276218,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip19.mov",
+          "source": "Clip19.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286276670,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip20.mov",
+          "source": "Clip20.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286277122,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip21.mov",
+          "source": "Clip21.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286278168,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip22.mov",
+          "source": "Clip22.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286278620,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip23.mov",
+          "source": "Clip23.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286279072,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip24.mov",
+          "source": "Clip24.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286279524,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Clip25.mov",
+          "source": "Clip25.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286279976,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\color 01_DXV Normal Quality No Alpha.mov",
+          "source": "color 01_DXV Normal Quality No Alpha.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:05.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286280428,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\color 01.mov",
+          "source": "color 01.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:05.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286280880,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\color 02_DXV Normal Quality No Alpha.mov",
+          "source": "color 02_DXV Normal Quality No Alpha.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:05.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286281332,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\color 02.mov",
+          "source": "color 02.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:05.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286281784,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\color 03_DXV Normal Quality No Alpha.mov",
+          "source": "color 03_DXV Normal Quality No Alpha.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:05.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286282236,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\color 03.mov",
+          "source": "color 03.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:05.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286282688,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\FUTURESELFBEATS-FADE.mov",
+          "source": "FUTURESELFBEATS-FADE.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:14.733",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286283140,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\FUTURESELFBEATS+-+COMPRESSED+AIR+[4K].mov",
+          "source": "FUTURESELFBEATS+-+COMPRESSED+AIR+[4K].mov\nDXV 3.0 Normal Quality, No Alpha, 2560x1440, 60.00 Fps\n00:00:16.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286283592,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\FUTURESELFBEATS+-+DEEP+[120BPM].mov",
+          "source": "FUTURESELFBEATS+-+DEEP+[120BPM].mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 60.00 Fps\n00:00:40.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286284044,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\FUTURESELFBEATS+-+RUBIXX.mov",
+          "source": "FUTURESELFBEATS+-+RUBIXX.mov\nDXV 3.0 Normal Quality, No Alpha, 2560x1440, 30.00 Fps\n00:00:06.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286284496,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\FUTURESELFBEATS+-+SPLIT.mov",
+          "source": "FUTURESELFBEATS+-+SPLIT.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 60.00 Fps\n00:00:20.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286284948,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\FUTURESELFBEATS+-+TAKER.mov",
+          "source": "FUTURESELFBEATS+-+TAKER.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:24.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286285400,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\FUTURESELFBEATS+-+ZIP+[4K].mov",
+          "source": "FUTURESELFBEATS+-+ZIP+[4K].mov\nDXV 3.0 Normal Quality, No Alpha, 2560x1440, 30.00 Fps\n00:00:04.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286285852,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\GettyImages-1297367783.mov",
+          "source": "GettyImages-1297367783.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 24.00 Fps\n00:00:12.500",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286286304,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Lights Flashing Stage 1.mov",
+          "source": "Lights Flashing Stage 1.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 29.97 Fps\n00:00:10.010",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286286756,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\loop 01 AppleProRes422.mov",
+          "source": "loop 01 AppleProRes422.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:07.200",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286287208,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Loop 01 Color 01.mov",
+          "source": "Loop 01 Color 01.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:06.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286287660,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Loop 01 Color 02.mov",
+          "source": "Loop 01 Color 02.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:06.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286288112,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Loop 01 Color 03.mov",
+          "source": "Loop 01 Color 03.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:06.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286288564,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\loop 01 H264.mov",
+          "source": "loop 01 H264.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:07.200",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286289016,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Loop 01.mov",
+          "source": "Loop 01.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:14.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286289468,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\loop 02 AppleProRes422.mov",
+          "source": "loop 02 AppleProRes422.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:07.200",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286289920,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Loop 02 Color 01.mov",
+          "source": "Loop 02 Color 01.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:06.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286291263,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Loop 02 Color 02.mov",
+          "source": "Loop 02 Color 02.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:06.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286291715,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Loop 02 Color 03.mov",
+          "source": "Loop 02 Color 03.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:06.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286292167,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\loop 02 H264.mov",
+          "source": "loop 02 H264.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:07.200",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286292619,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Loop 02.mov",
+          "source": "Loop 02.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:14.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286293071,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\loop 03 AppleProRes422.mov",
+          "source": "loop 03 AppleProRes422.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:07.200",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286293523,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\loop 03 H264.mov",
+          "source": "loop 03 H264.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:07.200",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286293975,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Loop 03.mov",
+          "source": "Loop 03.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:14.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286294427,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Loop 04.mov",
+          "source": "Loop 04.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:14.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286294879,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Loop 05.mov",
+          "source": "Loop 05.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:14.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286295331,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\Loop 06.mov",
+          "source": "Loop 06.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:14.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286295783,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\neon-light-vj-loop-2023-11-27-05-31-03-utc.mov",
+          "source": "neon-light-vj-loop-2023-11-27-05-31-03-utc.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:08.320",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286296235,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\neon-vj-loops-shimmering-tunnel-02-2023-11-27-05-10-43-utc.mov",
+          "source": "neon-vj-loops-shimmering-tunnel-02-2023-11-27-05-10-43-utc.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:12.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286296687,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\sequentially-flashing-neon-light-in-the-rotating-p-2023-11-27-05-32-45-utc.mov",
+          "source": "sequentially-flashing-neon-light-in-the-rotating-p-2023-11-27-05-32-45-utc.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:10.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286297139,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\VJ Loop 3.mov",
+          "source": "VJ Loop 3.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 29.97 Fps\n00:00:22.122",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286297591,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\VJ Loop 4.mov",
+          "source": "VJ Loop 4.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 29.97 Fps\n00:00:20.020",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286298043,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\VJ Sci-Fy loop 01.mov",
+          "source": "VJ Sci-Fy loop 01.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:08.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286298495,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\VJ Sci-Fy loop 02.mov",
+          "source": "VJ Sci-Fy loop 02.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:08.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286298947,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\vj-loop-2023-11-27-05-11-39-utc.mov",
+          "source": "vj-loop-2023-11-27-05-11-39-utc.mov\nDXV 3.0 Normal Quality, No Alpha, 2560x1440, 60.00 Fps\n00:00:10.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286299399,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\vj-loop-is-an-abstract-mystical-tunnel-made-of-cub-2023-11-27-05-32-03-utc.mov",
+          "source": "vj-loop-is-an-abstract-mystical-tunnel-made-of-cub-2023-11-27-05-32-03-utc.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:10.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286299851,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\vj-loop-pulsating-heart-2023-11-27-05-13-39-utc.mov",
+          "source": "vj-loop-pulsating-heart-2023-11-27-05-13-39-utc.mov\nDXV 3.0 Normal Quality, No Alpha, 4096x2160, 30.00 Fps\n00:00:10.000",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286300303,
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\vj-loops-03-2023-11-27-04-59-25-utc.mov",
+          "source": "vj-loops-03-2023-11-27-04-59-25-utc.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:06.667",
+          "layer_id": 1796053321066
+        },
+        {
+          "id": 1796286266419,
+          "path": null,
+          "source": "Gradient",
+          "layer_id": 1796053322729
+        },
+        {
+          "id": 1796286266276,
+          "path": null,
+          "source": "DeckLink 8K Pro (1) - SDI 1",
+          "layer_id": 1796053323650
+        },
+        {
+          "id": 1796286266298,
+          "path": null,
+          "source": "DeckLink 8K Pro (2) - SDI 3",
+          "layer_id": 1796053323650
+        },
+        {
+          "id": 1796286266281,
+          "path": null,
+          "source": "Video Router",
+          "layer_id": 1796053324313
+        },
+        {
+          "id": 1796286266299,
+          "path": null,
+          "source": "Video Router",
+          "layer_id": 1796053324313
+        },
+        {
+          "id": 1796286266321,
+          "path": null,
+          "source": "Video Router",
+          "layer_id": 1796053324313
+        },
+        {
+          "id": 1796286266347,
+          "path": null,
+          "source": "Video Router",
+          "layer_id": 1796053324313
+        },
+        {
+          "id": 1796286266373,
+          "path": null,
+          "source": "Video Router",
+          "layer_id": 1796053324313
+        },
+        {
+          "id": 1796286266399,
+          "path": null,
+          "source": "Video Router",
+          "layer_id": 1796053324313
+        },
+        {
+          "id": 1796286266285,
+          "path": null,
+          "source": "Text Block",
+          "layer_id": 1796053324931
+        },
+        {
+          "id": 1796286266307,
+          "path": null,
+          "source": "Text Block",
+          "layer_id": 1796053324931
+        },
+        {
+          "id": 1796286266333,
+          "path": null,
+          "source": "Text Block",
+          "layer_id": 1796053324931
+        },
+        {
+          "id": 1796286266359,
+          "path": null,
+          "source": "Text Block",
+          "layer_id": 1796053324931
+        },
+        {
+          "id": 1796286266385,
+          "path": null,
+          "source": "Text Block",
+          "layer_id": 1796053324931
+        },
+        {
+          "id": 1796286266407,
+          "path": null,
+          "source": "Text Block",
+          "layer_id": 1796053324931
+        },
+        {
+          "id": 1796286266426,
+          "path": null,
+          "source": "Gradient",
+          "layer_id": 1796053324931
+        },
+        {
+          "id": 1796286266441,
+          "path": null,
+          "source": "Solid Color",
+          "layer_id": 1796053324931
+        },
+        {
+          "id": 1796286266456,
+          "path": null,
+          "source": "Text Block",
+          "layer_id": 1796053324931
+        }
+      ],
+      "banks": 8
     }
   ],
   "ignoredClipNames": 1,

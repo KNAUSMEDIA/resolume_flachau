@@ -14,12 +14,13 @@ const composition = await fs.readFile(new URL('windows/resolume/Flachau_2026_DXV
 assert.equal(manifest.composition, 'Flachau_2026_DXV_Windows');
 assert.equal(strobes.composition, manifest.composition);
 assert.deepEqual(schedule.plans.map(plan => plan.name), ['FR Vorprogramm', 'FR Nachprogramm', 'SA Vorprogramm', 'SA Nachprogramm']);
-assert.equal(Object.keys(profile.pages).length, 115);
-assert.equal(manifest.pages.length, 14);
+assert.equal(Object.keys(profile.pages).length, 116);
+assert.equal(manifest.pages.length, 15);
 assert.equal(profile.pages[113].name, 'Vor-/Nachprogramm');
 assert(profile.surfaces['emulator:km-show-xl'].groupConfig.allowed_page_ids.includes(profile.pages[113].id));
 assert(profile.custom_variables.kmxl_prepost_active);
 assert(JSON.stringify(profile.pages[112].controls['2']['3']).includes('VOR/'));
+assert(JSON.stringify(profile.pages[112].controls['1']['0']).includes('/km/xl/page/116'));
 for (const [number, name] of [[114, 'Boney M'], [115, 'LOONA']]) {
   const page = manifest.pages.find(item => item.number === number);
   assert.equal(page?.name, name);
@@ -32,6 +33,19 @@ for (const [number, name] of [[114, 'Boney M'], [115, 'LOONA']]) {
     if (cue.path) assert(composition.includes(Buffer.from(cue.path)));
   }
 }
+const reserve = manifest.pages.find(item => item.number === 116);
+assert.equal(reserve?.name, 'VJ Reserve');
+assert.equal(reserve.cues.filter(cue => cue.role === 'main').length, 102);
+assert.equal(reserve.cues.filter(cue => cue.role === 'input').length, 2);
+assert.equal(reserve.banks, 8);
+assert.equal(profile.pages[116]?.name, reserve.name);
+assert(profile.surfaces['emulator:km-show-xl'].groupConfig.allowed_page_ids.includes(profile.pages[116].id));
+assert(composition.includes(Buffer.from(String(reserve.id))));
+for (const cue of reserve.cues) {
+  assert(composition.includes(Buffer.from(String(cue.id))));
+  if (cue.path) assert(composition.includes(Buffer.from(cue.path)));
+}
+for (const side of reserve.cues.filter(cue => cue.role === 'input')) assert(JSON.stringify(profile.pages[116]).includes(`/km/xl/cue/116/${side.id}`));
 for (const key of ['fr-before', 'fr-after', 'sa-before', 'sa-after', 'stop']) {
   assert(JSON.stringify(profile.pages[113]).includes(`/km/xl/prepost/${key}`));
 }
@@ -46,4 +60,4 @@ for (const plan of schedule.plans) {
 for (const name of ['bridge', 'arena_control', 'companion_rpc', 'labels', 'prepost_scheduler', 'strobes']) {
   execFileSync(process.execPath, ['--check', fileURLToPath(new URL(`windows/controller/${name}.mjs`, root))]);
 }
-console.log(JSON.stringify({passed: true, pages: 115, prepostDecks: schedule.plans.length, fridayArtists: 2, controllerSyntaxValid: true}));
+console.log(JSON.stringify({passed: true, pages: 116, vjLoops: 102, prepostDecks: schedule.plans.length, fridayArtists: 2, controllerSyntaxValid: true}));
