@@ -27,7 +27,7 @@
                 "usage": "auto"
               },
               {
-                "id": "1xCGzvwk8SUFSH3I7L35mg",
+                "id": "YAY9Hxc4VoDTIO-YdQc6e",
                 "name": "Box",
                 "usage": "auto",
                 "type": "box",
@@ -63,7 +63,7 @@
                   "isExpression": false
                 },
                 "color": {
-                  "value": 3161175,
+                  "value": 986895,
                   "isExpression": false
                 },
                 "cornerRadius": {
@@ -84,7 +84,7 @@
                 }
               },
               {
-                "id": "rSakYwMGXTABJtI5j26FWg",
+                "id": "RqPU8HHkKnOF8z0rzvhyl",
                 "name": "Group",
                 "usage": "auto",
                 "type": "group",
@@ -123,7 +123,7 @@
                 },
                 "children": [
                   {
-                    "id": "xjNqDoT0k80dA9krFebiFA",
+                    "id": "7YZskZfymv7xlx_lczlJM",
                     "name": "Line",
                     "usage": "auto",
                     "type": "line",
@@ -169,7 +169,7 @@
                     }
                   },
                   {
-                    "id": "mfkpQSyQVTXt4PfJOFolHw",
+                    "id": "jaBILutAPJEbU4t5ZmTpd",
                     "name": "Line",
                     "usage": "auto",
                     "type": "line",
@@ -217,7 +217,7 @@
                 ]
               },
               {
-                "id": "U-o3qwI3UuhMFF2iDeYQNg",
+                "id": "bHHpAluGOQG-zuW9Sj71K",
                 "name": "Text",
                 "usage": "auto",
                 "type": "text",
@@ -258,8 +258,8 @@
                   "isExpression": false
                 },
                 "text": {
-                  "value": "ZUR\nFX",
-                  "isExpression": false
+                  "value": "$(internal:_graphics_page_direction_flipped) ? \"–\" : \"+\"",
+                  "isExpression": true
                 },
                 "color": {
                   "value": 16777215,
@@ -274,11 +274,11 @@
                   "isExpression": false
                 },
                 "fontsize": {
-                  "value": 20,
+                  "value": 30,
                   "isExpression": false
                 },
                 "fontsizeAllowShrink": {
-                  "value": true,
+                  "value": false,
                   "isExpression": false
                 },
                 "font": {
@@ -299,7 +299,7 @@
                 }
               },
               {
-                "id": "2QvHtFI37SE0ci7hT2GAqA",
+                "id": "3KWrpJNxu0sbSeh8Vim1f",
                 "name": "Text",
                 "usage": "auto",
                 "type": "text",
@@ -340,7 +340,7 @@
                   "isExpression": false
                 },
                 "text": {
-                  "value": "",
+                  "value": "UP",
                   "isExpression": false
                 },
                 "color": {
@@ -396,7 +396,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "9hcjbzY5jRIQzrG2rjvibg",
+                    "id": "hXmS_HzFj_Gpji2KRg2osw",
                     "connectionId": "internal",
                     "definitionId": "set_page",
                     "options": {
@@ -405,36 +405,11 @@
                         "isExpression": false
                       },
                       "page": {
-                        "value": 112,
+                        "value": 111,
                         "isExpression": false
                       }
                     },
                     "children": {}
-                  },
-                  {
-                    "type": "action",
-                    "id": "XGeBC7I9pnhjVXPxNLjaOw",
-                    "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
-                    "definitionId": "oscCustomCommand",
-                    "options": {
-                      "customPath": {
-                        "value": "/km/xl/fx/open/116",
-                        "isExpression": false
-                      },
-                      "relativeType": {
-                        "value": "n",
-                        "isExpression": false
-                      },
-                      "oscType": {
-                        "value": "n",
-                        "isExpression": false
-                      },
-                      "customValue": {
-                        "value": "",
-                        "isExpression": false
-                      }
-                    },
-                    "upgradeIndex": 5
                   }
                 ],
                 "up": []
@@ -4272,7 +4247,7 @@
                 "usage": "auto"
               },
               {
-                "id": "WE3Y_l09pY70cyyfxmJkeg",
+                "id": "IlMAVv2OQsljq2Gd5vF2f",
                 "name": "Box",
                 "usage": "auto",
                 "type": "box",
@@ -4308,7 +4283,7 @@
                   "isExpression": false
                 },
                 "color": {
-                  "value": 9063460,
+                  "value": 986895,
                   "isExpression": false
                 },
                 "cornerRadius": {
@@ -4329,7 +4304,7 @@
                 }
               },
               {
-                "id": "TPxS2yrr99bVK6YEkRWxEA",
+                "id": "m5idNrvsWia7azaD6hJO3",
                 "name": "Group",
                 "usage": "auto",
                 "type": "group",
@@ -4368,7 +4343,7 @@
                 },
                 "children": [
                   {
-                    "id": "HhvopIYxc44qsgp_5Y2FwA",
+                    "id": "vsok68SpyoY2EJ2uTFJ6I",
                     "name": "Line",
                     "usage": "auto",
                     "type": "line",
@@ -4389,7 +4364,7 @@
                       "isExpression": false
                     },
                     "fromY": {
-                      "value": 42,
+                      "value": 55,
                       "isExpression": false
                     },
                     "toX": {
@@ -4397,7 +4372,7 @@
                       "isExpression": false
                     },
                     "toY": {
-                      "value": 28,
+                      "value": 69,
                       "isExpression": false
                     },
                     "borderWidth": {
@@ -4414,7 +4389,7 @@
                     }
                   },
                   {
-                    "id": "483bidFxI8h1f0lWR0WlEw",
+                    "id": "GhrdjWbBx1xLuuXoOCNOf",
                     "name": "Line",
                     "usage": "auto",
                     "type": "line",
@@ -4435,7 +4410,7 @@
                       "isExpression": false
                     },
                     "fromY": {
-                      "value": 42,
+                      "value": 55,
                       "isExpression": false
                     },
                     "toX": {
@@ -4443,7 +4418,7 @@
                       "isExpression": false
                     },
                     "toY": {
-                      "value": 28,
+                      "value": 69,
                       "isExpression": false
                     },
                     "borderWidth": {
@@ -4462,7 +4437,7 @@
                 ]
               },
               {
-                "id": "SueW0TLw5HSG_4v_9HUv8w",
+                "id": "sfZp1Bo6fvHPRFDx4cVd1",
                 "name": "Text",
                 "usage": "auto",
                 "type": "text",
@@ -4487,7 +4462,7 @@
                   "isExpression": false
                 },
                 "y": {
-                  "value": 0,
+                  "value": 50,
                   "isExpression": false
                 },
                 "width": {
@@ -4503,8 +4478,8 @@
                   "isExpression": false
                 },
                 "text": {
-                  "value": "SA\nSHOW",
-                  "isExpression": false
+                  "value": "$(internal:_graphics_page_direction_flipped) ? \"+\" : \"–\"",
+                  "isExpression": true
                 },
                 "color": {
                   "value": 16777215,
@@ -4515,15 +4490,15 @@
                   "isExpression": false
                 },
                 "valign": {
-                  "value": "bottom",
+                  "value": "top",
                   "isExpression": false
                 },
                 "fontsize": {
-                  "value": 20,
+                  "value": 30,
                   "isExpression": false
                 },
                 "fontsizeAllowShrink": {
-                  "value": true,
+                  "value": false,
                   "isExpression": false
                 },
                 "font": {
@@ -4544,7 +4519,7 @@
                 }
               },
               {
-                "id": "u5Q6zeZg0gXQwKlBW3xC0Q",
+                "id": "StRNb5ZrF-t0pZBlPspyk",
                 "name": "Text",
                 "usage": "auto",
                 "type": "text",
@@ -4569,7 +4544,7 @@
                   "isExpression": false
                 },
                 "y": {
-                  "value": 53,
+                  "value": 0,
                   "isExpression": false
                 },
                 "width": {
@@ -4585,7 +4560,7 @@
                   "isExpression": false
                 },
                 "text": {
-                  "value": "",
+                  "value": "DOWN",
                   "isExpression": false
                 },
                 "color": {
@@ -4597,7 +4572,7 @@
                   "isExpression": false
                 },
                 "valign": {
-                  "value": "top",
+                  "value": "bottom",
                   "isExpression": false
                 },
                 "fontsize": {
@@ -4641,7 +4616,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "VA5WUIEVUPw91WGqss8jLQ",
+                    "id": "-vdA_jfui-9OJzgBw_bguA",
                     "connectionId": "internal",
                     "definitionId": "set_page",
                     "options": {
@@ -4650,7 +4625,7 @@
                         "isExpression": false
                       },
                       "page": {
-                        "value": 104,
+                        "value": 115,
                         "isExpression": false
                       }
                     },
@@ -4658,12 +4633,12 @@
                   },
                   {
                     "type": "action",
-                    "id": "TTPFn9tRUvFh3yPO9J_LEw",
+                    "id": "OHKO3FrndNGZdw2M0b_gSw",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
                       "customPath": {
-                        "value": "/km/xl/page/104",
+                        "value": "/km/xl/page/115",
                         "isExpression": false
                       },
                       "relativeType": {

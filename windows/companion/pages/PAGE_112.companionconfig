@@ -421,7 +421,7 @@
                   },
                   {
                     "type": "action",
-                    "id": "unSXljFM6i46d8cPEOhAG",
+                    "id": "0qpsgNkrTb2KcOnYOPMTDQ",
                     "connectionId": "internal",
                     "definitionId": "set_page",
                     "options": {
@@ -430,8 +430,8 @@
                         "isExpression": false
                       },
                       "page": {
-                        "value": "$(custom:kmxl_fx_origin)",
-                        "isExpression": true
+                        "value": 113,
+                        "isExpression": false
                       }
                     },
                     "children": {}
@@ -4726,7 +4726,7 @@
                   },
                   {
                     "type": "action",
-                    "id": "QIIrMSrzdKWX5_rVFdmr1",
+                    "id": "cZDeMB3iDSkEP5XgaLJ5ZQ",
                     "connectionId": "internal",
                     "definitionId": "set_page",
                     "options": {
@@ -4735,8 +4735,8 @@
                         "isExpression": false
                       },
                       "page": {
-                        "value": "$(custom:kmxl_fx_origin)",
-                        "isExpression": true
+                        "value": 111,
+                        "isExpression": false
                       }
                     },
                     "children": {}

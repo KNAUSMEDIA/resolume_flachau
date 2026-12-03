@@ -38,6 +38,8 @@ function remap(value, sourceInstances = friday.instances) {
 // Copy only the internal navigation button; the live FX export uses this PC's connection IDs.
 const utilityUp = utility.page.controls['0']['0'];
 profile.pages[111].controls['0']['0'] = remap(utilityUp, utility.instances);
+profile.pages[112].controls['0']['0'] = remap(fx.page.controls['0']['0'], fx.instances);
+profile.pages[112].controls['2']['0'] = remap(fx.page.controls['2']['0'], fx.instances);
 profile.pages[112].controls['2']['3'] = fx.page.controls['2']['3'];
 profile.pages[112].controls['1']['0'] = remap(fx.page.controls['1']['0'], fx.instances);
 profile.pages[113] = prepost.page;

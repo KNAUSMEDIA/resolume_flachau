@@ -35,7 +35,7 @@ Ein bloßer Reiterwechsel in Resolume oder Companion beendet den laufenden Werbe
 
 **WERBUNG WEITER** auf Seite 113 beendet den aktuellen Eintrag sofort und startet den nächsten Eintrag derselben aktiven Vor- oder Nachprogramm-Liste. Dessen Abspielzeit beginnt neu mit den Sekunden aus Excel. Am Listenende springt die Taste zu Position 1 des nächsten Durchlaufs; die Wechselregel für „Unser Flachau“ und „Sommer Hero“ bleibt erhalten. Ohne aktiven Werbe-Loop zeigt der Controller einen Fehler an und startet keine Liste.
 
-Auf dem Stream Deck führt **UP** auf der Utility-Seite 111 zur FX-Seite 112. Von dort öffnen **VOR/NACH** die Werbeseite 113 und **VJ RESERVE** die Seite 116. Die Boney-M- und LOONA-Seiten 114 und 115 sind über die Freitag-Seite 101 erreichbar.
+Auf dem Stream Deck stehen **UP** auf jeder Showseite links oben und **DOWN** links in der dritten Reihe. Ab Utility-Seite 111 führt **UP** nacheinander zu FX 112, Vor-/Nachprogramm 113, Boney M 114, LOONA 115 und VJ Reserve 116; von dort führt **UP** zurück zu Utility 111. **DOWN** geht in dieser Folge jeweils eine Seite zurück. Die direkten Tasten **VOR/NACH**, **VJ RESERVE** sowie die Künstler-Tasten auf Freitag 101 bleiben erhalten.
 
 Auf **Boney M** liegen sechs Videos und ein Logo für die Mittelwand. Das Discoball-Video ist ein zuschaltbares IMAG-Overlay. Auf **LOONA** liegen fünf DXV-Visuals und drei Logo-Varianten für die Mittelwand; das weiße Logo ist auch als IMAG-Overlay verfügbar. Die zwei **IMAG LIVE**-Cues wählen DeckLink SDI 1 oder SDI 3 auf `Imag Input`; welcher Port das ATEM-Signal führt, muss am Veranstaltungssystem geprüft werden. Overlay-Audio ist stummgeschaltet.
 

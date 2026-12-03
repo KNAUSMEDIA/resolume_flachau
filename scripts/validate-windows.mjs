@@ -26,6 +26,13 @@ assert(JSON.stringify(profile.pages[112].controls['2']['3']).includes('VOR/'));
 assert(JSON.stringify(profile.pages[112].controls['1']['0']).includes('/km/xl/page/116'));
 assert(JSON.stringify(profile.pages[113].controls['2']['4']).includes('/km/xl/prepost/next'));
 assert(JSON.stringify(profile.pages[113].controls['1']['4']).includes('/km/xl/prepost/start'));
+for (const [number, up, down] of [[111, 112, 110], [112, 113, 111], [113, 114, 112], [114, 115, 113], [115, 116, 114], [116, 111, 115]]) {
+  for (const [row, label, target] of [['0', 'UP', up], ['2', 'DOWN', down]]) {
+    const control = profile.pages[number].controls[row]['0'];
+    assert(control?.style?.layers?.some(layer => layer.type === 'text' && layer.text?.value === label), `Seite ${number}: ${label} fehlt`);
+    assert(control.steps['0'].action_sets.down.some(action => action.definitionId === 'set_page' && action.options.page.value === target), `Seite ${number}: ${label} führt nicht zu ${target}`);
+  }
+}
 for (const [number, name] of [[114, 'Boney M'], [115, 'LOONA']]) {
   const page = manifest.pages.find(item => item.number === number);
   assert.equal(page?.name, name);
