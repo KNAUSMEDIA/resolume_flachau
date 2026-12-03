@@ -9,6 +9,7 @@ Diese Fassung gehört zur Resolume-Komposition [Flachau_2026_DXV_Windows.avc](re
 | [Resolume-Komposition](resolume/Flachau_2026_DXV_Windows.avc) | Vor-/Nachprogramm-Reiter sowie Freitag-Reiter für Boney M und LOONA |
 | [Controller](controller/bridge.mjs) und [Ablaufplan](controller/PREPOST_PLAN.json) | Start ab Position 1, feste Excel-Sekunden, automatischer Endlosdurchlauf, Werbesprung und Stop/Schwarz |
 | [FX-Seite 112](companion/pages/PAGE_112.companionconfig) | Enthält die Tasten **VOR/NACH** und **VJ RESERVE** |
+| [Seite 111](companion/pages/PAGE_111.companionconfig) | **UP** öffnet die FX-Seite 112 |
 | [Seite 113](companion/pages/PAGE_113.companionconfig) | Vier Starttasten, **WERBUNG WEITER**, Stop/Schwarz und Rückkehr zu FX/Freitag/Samstag |
 | [Freitag-Seite 101](companion/pages/PAGE_101.companionconfig) | Direkte Tasten zu Boney M und LOONA statt der ungenutzten Banktasten |
 | [Boney-M-Seite 114](companion/pages/PAGE_114.companionconfig) und [LOONA-Seite 115](companion/pages/PAGE_115.companionconfig) | Künstler-Visuals, Logos und IMAG-Steuerung |
@@ -24,12 +25,14 @@ Die Videodateien selbst sind nicht auf GitHub. Die Komposition verweist auf `D:\
 ## In Betrieb nehmen
 
 1. Die Windows-Komposition in Resolume Arena öffnen und die Medienpfade prüfen. REST auf Port 8080 aktivieren.
-2. In einer bestehenden Companion-Instanz die Einzelseiten **101** und **112–116** importieren und die Verbindungen `arena` und `km_show` den vorhandenen Verbindungen zuordnen. Seiten 113–116 für das Stream Deck freigeben. Für eine neue Instanz kann stattdessen das Gesamtprofil importiert werden; ein vollständiger Import ersetzt die dortige Konfiguration.
+2. In einer bestehenden Companion-Instanz die Einzelseiten **101** und **111–116** importieren und die Verbindungen `arena` und `km_show` den vorhandenen Verbindungen zuordnen. Seiten 113–116 für das Stream Deck freigeben. Für eine neue Instanz kann stattdessen das Gesamtprofil importiert werden; ein vollständiger Import ersetzt die dortige Konfiguration.
 3. Den Windows-Controller mit Node.js 26 aus dem Repository-Stamm starten: `node windows/controller/bridge.mjs`. Er verbindet sich mit Companion auf `127.0.0.1:8000/trpc`, Arena auf Port 8080 und nimmt Befehle auf UDP 17301 entgegen. `run_controller.ps1` wartet beim Windows-Login auf beide Programme und startet den Controller erneut, falls er beendet wird. Nur eine Controller-Instanz gleichzeitig starten.
 
 Die vier Starttasten beginnen ihre Liste jeweils bei Position 1. Nach dem letzten Eintrag beginnt sie erneut. Die Zeiten entsprechen `AblaufplanScreens.xlsx`. Bei der ersten Vorprogramm-Position wechseln „Unser Flachau“ und „Sommer Hero“ pro Listendurchlauf; ihr Ton läuft über Resolume. Im Nachprogramm bleibt die Mitte schwarz. **STOP SCHWARZ** wählt den Utility-Reiter und leert die aktiven Layer. **FR SHOW** und **SA SHOW** öffnen die jeweilige Showseite.
 
 **WERBUNG WEITER** auf Seite 113 beendet den aktuellen Eintrag sofort und startet den nächsten Eintrag derselben aktiven Vor- oder Nachprogramm-Liste. Dessen Abspielzeit beginnt neu mit den Sekunden aus Excel. Am Listenende springt die Taste zu Position 1 des nächsten Durchlaufs; die Wechselregel für „Unser Flachau“ und „Sommer Hero“ bleibt erhalten. Ohne aktives Vor-/Nachprogramm zeigt der Controller einen Fehler an und startet keine Liste.
+
+Auf dem Stream Deck führt **UP** auf der Utility-Seite 111 zur FX-Seite 112. Von dort öffnen **VOR/NACH** die Werbeseite 113 und **VJ RESERVE** die Seite 116. Die Boney-M- und LOONA-Seiten 114 und 115 sind über die Freitag-Seite 101 erreichbar.
 
 Auf **Boney M** liegen sechs Videos und ein Logo für die Mittelwand. Das Discoball-Video ist ein zuschaltbares IMAG-Overlay. Auf **LOONA** liegen fünf DXV-Visuals und drei Logo-Varianten für die Mittelwand; das weiße Logo ist auch als IMAG-Overlay verfügbar. Die zwei **IMAG LIVE**-Cues wählen DeckLink SDI 1 oder SDI 3 auf `Imag Input`; welcher Port das ATEM-Signal führt, muss am Veranstaltungssystem geprüft werden. Overlay-Audio ist stummgeschaltet.
 

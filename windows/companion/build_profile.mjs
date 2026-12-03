@@ -3,6 +3,7 @@ import fs from 'node:fs/promises';
 
 const read = async path => JSON.parse(await fs.readFile(new URL(path, import.meta.url), 'utf8'));
 const profile = await read('../../companion/Flachau_SHOW_ONLY.companionconfig');
+const utility = await read('./pages/PAGE_111.companionconfig');
 const fx = await read('./pages/PAGE_112.companionconfig');
 const prepost = await read('./pages/PAGE_113.companionconfig');
 const friday = await read('./pages/PAGE_101.companionconfig');
@@ -10,6 +11,7 @@ const boney = await read('./pages/PAGE_114.companionconfig');
 const loona = await read('./pages/PAGE_115.companionconfig');
 const reserve = await read('./pages/PAGE_116.companionconfig');
 
+assert.equal(utility.oldPageNumber, 111);
 assert.equal(fx.oldPageNumber, 112);
 assert.equal(prepost.oldPageNumber, 113);
 assert.deepEqual(Object.keys(prepost.instances).sort(), Object.keys(profile.instances).sort());
@@ -34,6 +36,8 @@ function remap(value, sourceInstances = friday.instances) {
 }
 
 // Copy only the internal navigation button; the live FX export uses this PC's connection IDs.
+const utilityUp = utility.page.controls['0']['0'];
+profile.pages[111].controls['0']['0'] = remap(utilityUp, utility.instances);
 profile.pages[112].controls['2']['3'] = fx.page.controls['2']['3'];
 profile.pages[112].controls['1']['0'] = remap(fx.page.controls['1']['0'], fx.instances);
 profile.pages[113] = prepost.page;
