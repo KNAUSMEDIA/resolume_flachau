@@ -1,5 +1,6 @@
 const compact=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase().slice(0,5);
 export function label(cue,index){
+ if(cue.role==='imag_overlay'&&/^IMAG MIX\s+/i.test(cue.name))return `IMAG\nMIX\n${cue.name.replace(/^IMAG MIX\s+/i,'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase().slice(0,5)}`;
  const vj=cue.name.match(/^VJ(\d{3})\s+(.+)/i);
  if(vj){const words=vj[2].split(/\s+/).filter(Boolean);return `VJ${vj[1]}\n${words[0]?.slice(0,6).toUpperCase()||''}${words[1]?`\n${words[1].slice(0,5).toUpperCase()}`:''}`;}
  if(cue.role==='input')return /SDI\s*([13])/i.test(cue.name)?`IMAG\nLIVE\nSDI${cue.name.match(/SDI\s*([13])/i)[1]}`:`IN${index+1}\nINPUT\nSTART`;

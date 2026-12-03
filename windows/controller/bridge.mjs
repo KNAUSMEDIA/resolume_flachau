@@ -9,8 +9,8 @@ import {PrePostScheduler} from './prepost_scheduler.mjs';
 const root=new URL('./',import.meta.url),manifest=JSON.parse(await fs.readFile(new URL('SHOW_MANIFEST.json',root)));
 const arena=new ArenaControl(manifest),rpc=new CompanionRpc(),values=new Map(),banks=new Map(manifest.pages.map(p=>[p.number,1]));
 const fx=new Strobes(JSON.parse(await fs.readFile(new URL('STROBES.json',root))),manifest,set);
-let fxOrigin=101;
-let mode='main',busy=false,error='',epoch=0,queue=Promise.resolve(),polling=false,lastPollError='';
+let fxOrigin=101,activePage=101;
+let mode='main',selectedSdi=1,busy=false,error='',epoch=0,queue=Promise.resolve(),polling=false,lastPollError='';
 const log=entry=>console.log(JSON.stringify({time:new Date().toISOString(),...entry}));
 const prepost=new PrePostScheduler(arena,log,()=>{epoch++;},name=>set('kmxl_prepost_active',name));
 rpc.socket.addEventListener('close',()=>{Promise.allSettled([fx.off('all',true),prepost.stop()]).finally(()=>process.exit(1));});
@@ -20,6 +20,8 @@ export function label(cue,index){
  return formatLabel(cue,index);
 }
 const names={main:['MAIN\nCLEAN','MAIN\nMONO','MAIN\nECHO','MAIN\nSPIEG','MAIN\nRGB','MAIN\nPOP\nTILES','MAIN\nGRID'],imag:['IMAG\nCLEAN','IMAG\nMONO','IMAG\nECHO','IMAG\nPRISM','IMAG\nRGB','IMAG\nHOLD','IMAG\nLIVE']};
+const cameraNames=(number,target)=>number===116&&target==='main'?['MAIN\nCLEAN','MAIN\nMONO','MAIN\nECHO','MAIN\nPRISM','MAIN\nRGB','MAIN\nHOLD','MAIN\nLIVE']:names[target];
+async function publishCameraNames(){const list=cameraNames(activePage,mode);for(let i=0;i<7;i++)await set(`kmxl_cam${i}_label`,list[i]);}
 async function set(name,value){value=String(value);if(values.get(name)===value)return;await rpc.call('customVariables.setCurrent','mutation',{name,value});values.set(name,value);}
 function shortName(p){if(p.emergency)return 'NOTF.';const names={'Friday Live':'FREIT','Lou Bega':'LOU','Münchner Freiheit':'M.FRE','Saturday Visuals':'SAMST','Utility':'TOOLS'};if(names[p.name])return names[p.name];const name=p.name.replace(/^Sat \d{2}\.\d{2} /,'');return name.includes('Medun')?'M/J':name.includes('Toby')?'TOBY':name.toUpperCase().slice(0,5);}
 async function publish(p){
@@ -35,7 +37,7 @@ async function run(address){
  const [, ,command,a,b,c]=parts;
  if(command==='fx'){
   try{
-   if(a==='open'){const p=page(b);if(p.emergency)throw new Error('Keine Strobes auf der Notfallseite');fxOrigin=p.number;await set('kmxl_fx_origin',fxOrigin);}
+   if(a==='open'){const p=page(b);if(p.emergency)throw new Error('Keine Strobes auf der Notfallseite');fxOrigin=p.number;activePage=p.number;await set('kmxl_fx_origin',fxOrigin);await publishCameraNames();}
    else if(a==='close'||a==='all-off')await fx.off('all',true);
    else if(a==='dest-off')await fx.off(b,true);
    else await fx.command(a,b,c);
@@ -48,7 +50,7 @@ async function run(address){
   const p=page(a),current=banks.get(p.number);banks.set(p.number,(current-1+(b==='next'?1:p.banks-1))%p.banks+1);await publish(p);await poll();return;
  }
  if(command==='mode'){
-  mode=mode==='main'?'imag':'main';await set('kmxl_mode',`ZIEL\n${mode.toUpperCase()}`);await set('kmxl_camera_off_label',mode==='main'?'CAM\nAUS':'FX\nAUS');for(let i=0;i<7;i++)await set(`kmxl_cam${i}_label`,names[mode][i]);await poll();return;
+  mode=mode==='main'?'imag':'main';await set('kmxl_mode',`ZIEL\n${mode.toUpperCase()}`);await set('kmxl_camera_off_label',mode==='main'?'CAM\nAUS':'FX\nAUS');await publishCameraNames();await poll();return;
  }
  const token=++epoch,issuedMode=mode;
  const task=async()=>{
@@ -64,19 +66,24 @@ async function run(address){
     result=await prepost.select(a==='stop'?null:names[a]);
    }else if(command==='page'){
     const p=page(a);
+    const previous=await arena.state();
+    const switched=!previous.decks.find(deck=>deck.id===p.id)?.selected.value;
     result=await arena.ensure(p,cancel);
-    const side=page(114).cues.find(cue=>cue.role==='imag_overlay');
-    const imag=result.layers.find(layer=>layer.id===manifest.layers.imag);
-    if(p.number!==114&&imag?.active_clip?.id===side?.id)await api('POST',`/composition/layers/by-id/${manifest.layers.imag}/clear`);
-    if(p.number===114&&side&&imag?.active_clip?.id!==side.id)await arena.play(p,side,cancel);
-    if(p.number===115){
-     const input=result.layers.find(layer=>layer.id===manifest.layers.input);
-     const captures=input?.clips.filter(clip=>clip.video&&!clip.video.fileinfo&&clip.video.description!=='Test Card'&&/decklink|capture|ultrastudio|atem/i.test(clip.name.value+' '+clip.video.description))||[];
-     if(captures.length===1){const cue=p.cues.find(cue=>cue.role==='input');if(cue)await arena.play(p,cue,cancel);}
+    activePage=p.number;await publishCameraNames();
+    const inputs=p.cues.filter(cue=>cue.role==='input'&&/ATEM LIVE SDI [13]/i.test(cue.name));
+    if(inputs.length){
+     if(switched){
+      for(const id of [manifest.layers.imag,manifest.layers.imagLook]){
+       if(result.layers.find(layer=>layer.id===id)?.active_clip)await api('POST',`/composition/layers/by-id/${id}/clear`);
+      }
+     }
+     const chosen=inputs.find(cue=>new RegExp(`SDI ${selectedSdi}$`,'i').test(cue.name))||inputs[0];
+     await arena.play(p,chosen,cancel);
     }
    }
    else if(command==='cue'){
     const p=page(a),cue=p.cues.find(cue=>cue.id===Number(b));if(!cue&&Number(b)!==0)throw new Error('Clip nicht in Belegung');if(cue)result=await arena.play(p,cue,cancel);
+    if(cue?.role==='input'){const match=cue.name.match(/SDI ([13])$/i);if(match)selectedSdi=Number(match[1]);}
    }else if(command==='camera')result=await arena.camera(page(a),issuedMode,Number(b),cancel);
    else if(command==='camera-off')await arena.cameraOff(issuedMode);
    else if(command==='content-off')await arena.contentOff(page(a));
@@ -98,9 +105,8 @@ async function poll(){
    const offset=(banks.get(p.number)-1)*p.capacity;
    for(let i=0;i<p.capacity;i++){const cue=p.cues[offset+i];await set(`kmxl_p${p.number}_s${i}_active`,cue?.role==='input'?!!byLayer[manifest.layers.input]?1:0:active.has(cue?.id)?1:0);}
   }
-  const canonical=manifest.pages.find(p=>p.number===manifest.home);
   for(let i=0;i<7;i++){
-   const on=mode==='main'?manifest.pages.some(p=>!!p.mainCamera[i]?.id&&p.mainCamera[i].id===byLayer[manifest.layers.camera]):i===6?!!byLayer[manifest.layers.input]&&!byLayer[manifest.layers.imagLook]:canonical.imagCamera[i]?.id===byLayer[manifest.layers.imagLook];
+   const on=mode==='main'?manifest.pages.some(p=>!!p.mainCamera[i]?.id&&p.mainCamera[i].id===byLayer[manifest.layers.camera]):i===6?!!byLayer[manifest.layers.input]&&!byLayer[manifest.layers.imagLook]:manifest.pages.some(p=>!!p.imagCamera[i]?.id&&p.imagCamera[i].id===byLayer[manifest.layers.imagLook]);
    await set(`kmxl_cam${i}_active`,on?1:0);
   }
   if(lastPollError){lastPollError='';if(error==='Resolume nicht erreichbar'){error='';await status();}}
@@ -120,7 +126,7 @@ async function init(){
  const udp=dgram.createSocket('udp4');udp.on('message',buffer=>{const end=buffer.indexOf(0);if(end<0)return;const address=buffer.subarray(0,end).toString('utf8');run(address).catch(e=>log({error:e.message}));});udp.bind(manifest.udpPort,'127.0.0.1');
  const server=http.createServer(async(req,res)=>{
   res.setHeader('Content-Type','application/json');
-  if(req.method==='GET'&&req.url==='/health'){res.end(JSON.stringify({ready:true,pid:process.pid,busy,error,mode,prepost:prepost.status(),cameraOffLabel:values.get('kmxl_camera_off_label'),fx:{active:fx.active,origin:fxOrigin},banks:Object.fromEntries(banks),events:arena.events.slice(-20)}));return;}
+  if(req.method==='GET'&&req.url==='/health'){res.end(JSON.stringify({ready:true,pid:process.pid,busy,error,mode,selectedSdi,prepost:prepost.status(),cameraOffLabel:values.get('kmxl_camera_off_label'),fx:{active:fx.active,origin:fxOrigin},banks:Object.fromEntries(banks),events:arena.events.slice(-20)}));return;}
   if(req.method==='POST'&&req.url?.startsWith('/km/xl/')){await run(req.url);res.end(JSON.stringify({busy,error}));return;}
   res.statusCode=404;res.end('{}');
  });server.listen(manifest.httpPort,'127.0.0.1');setInterval(()=>poll(),1500);await prepost.init();log({ready:true,udp:manifest.udpPort,http:manifest.httpPort,pages:manifest.pages.length,prepostDecks:prepost.plans.length});

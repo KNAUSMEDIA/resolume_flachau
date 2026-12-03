@@ -12,11 +12,12 @@ Diese Fassung gehört zur Resolume-Komposition [Flachau_2026_DXV_Windows.avc](re
 | [Seite 113](companion/pages/PAGE_113.companionconfig) | Vier Starttasten, Stop/Schwarz, Rückkehr zur FX- sowie Freitag-/Samstagsshow |
 | [Freitag-Seite 101](companion/pages/PAGE_101.companionconfig) | Direkte Tasten zu Boney M und LOONA statt der ungenutzten Banktasten |
 | [Boney-M-Seite 114](companion/pages/PAGE_114.companionconfig) und [LOONA-Seite 115](companion/pages/PAGE_115.companionconfig) | Künstler-Visuals, Logos und IMAG-Steuerung |
-| [VJ-Reserve-Seite 116](companion/pages/PAGE_116.companionconfig) | 102 Reserve-Loops auf acht Bänken sowie zwei IMAG-Live-Eingänge |
+| [VJ-Reserve-Seite 116](companion/pages/PAGE_116.companionconfig) | 102 Reserve-Loops auf neun Bänken, zwei IMAG-Live-Eingänge und eine direkte Mix-Taste |
 | [Gesamtprofil](companion/Flachau_SHOW_ONLY_Windows.companionconfig) | Seiten 100–116 für eine neue Companion-Instanz; keine PTZ-Verbindungen oder Geräte-Seriennummern |
 | [Zuordnung](docs/PrePost_Zuordnung.csv) | Medien und Reihenfolge der Vor- und Nachprogramme |
 | [Freitag-Zuordnung](docs/Friday_Artists_Zuordnung.csv) | Clip-IDs und Medienpfade für Boney M und LOONA |
 | [VJ-Zuordnung](docs/VJ_Reserve_Zuordnung.csv) | Reihenfolge, Clip-IDs und lokale Pfade der Reserve-Loops |
+| [Live-Mix-Zuordnung](docs/Live_Mix_Zuordnung.csv) | ATEM-Eingänge und IMAG-Overlay-Cues je Reiter |
 
 Die Videodateien selbst sind nicht auf GitHub. Die Komposition verweist auf `D:\Flachau_2026_Opening\Bevor_MOV`, `D:\Flachau_2026_Opening\After_MOV`, `D:\Flachau_2026_Opening\VJ_loops\Convert_Resolume`, die DJ-Dateien unter `D:\Flachau_2026_Opening\02_Flachau_2026\01_Visuals\01_Visuals_DJs` und die Freitag-Dateien unter `D:\Flachau_2026_Opening\02_Flachau_2026\02_Visulas_Freitag`. Auf einem anderen Rechner müssen diese Pfade neu verknüpft und die Manifeste bei geänderten Clip-IDs aktualisiert werden.
 
@@ -28,7 +29,7 @@ Die Videodateien selbst sind nicht auf GitHub. Die Komposition verweist auf `D:\
 
 Die vier Starttasten beginnen ihre Liste jeweils bei Position 1. Nach dem letzten Eintrag beginnt sie erneut. Die Zeiten entsprechen `AblaufplanScreens.xlsx`. Bei der ersten Vorprogramm-Position wechseln „Unser Flachau“ und „Sommer Hero“ pro Listendurchlauf; ihr Ton läuft über Resolume. Im Nachprogramm bleibt die Mitte schwarz. **STOP SCHWARZ** wählt den Utility-Reiter und leert die aktiven Layer. **FR SHOW** und **SA SHOW** öffnen die jeweilige Showseite.
 
-Auf **Boney M** liegen sechs Videos und ein Logo für die Mittelwand. Das Discoball-Video für die seitlichen Wände startet beim Öffnen der Companion-Seite 114 und läuft beim Wechsel der Mittelwand-Clips weiter. Auf **LOONA** liegen fünf DXV-Visuals und drei Logo-Varianten für die Mittelwand. Beim Öffnen der Seite 115 wird ein vorheriges Boney-M-Side-Visual beendet. Die zwei **IMAG LIVE**-Tasten starten wahlweise DeckLink SDI 1 oder SDI 3 auf `Imag Input`; welcher Port das ATEM-Signal führt, muss am Veranstaltungssystem gewählt werden. Die Clip-Audios sind stummgeschaltet, damit die Visuals keine unbeabsichtigte Musik ausgeben.
+Auf **Boney M** liegen sechs Videos und ein Logo für die Mittelwand. Das Discoball-Video ist ein zuschaltbares IMAG-Overlay. Auf **LOONA** liegen fünf DXV-Visuals und drei Logo-Varianten für die Mittelwand; das weiße Logo ist auch als IMAG-Overlay verfügbar. Die zwei **IMAG LIVE**-Cues wählen DeckLink SDI 1 oder SDI 3 auf `Imag Input`; welcher Port das ATEM-Signal führt, muss am Veranstaltungssystem geprüft werden. Overlay-Audio ist stummgeschaltet.
 
 Die aktuelle Windows-Installation wurde mit allen vier Starts, Stop/Schwarz, der Navigation zu den Showseiten sowie Clip- und Audiopfaden geprüft. Video- und Audioausgänge sowie Capture-Hardware müssen am Veranstaltungssystem geprüft werden. Ein Git-Pull allein aktualisiert eine bereits laufende Installation nicht automatisch.
 
@@ -36,6 +37,16 @@ Die aktuelle Windows-Installation wurde mit allen vier Starts, Stop/Schwarz, der
 
 Der Reiter **VJ Reserve** enthält 102 DXV-Loops aus `D:\Flachau_2026_Opening\VJ_loops\Convert_Resolume` auf der Mittelwand. Alle Loops sind auf Endlosschleife gestellt; vorhandenes Clip-Audio ist stummgeschaltet. Die Reihenfolge und Clip-IDs stehen in [VJ_Reserve_Zuordnung.csv](docs/VJ_Reserve_Zuordnung.csv). Die Videodateien selbst sind nicht Teil des Git-Repositories.
 
-Companion-Seite **116** zeigt je 13 Cues in acht Bänken. Auf der FX-Seite **112** öffnet **VJ RESERVE** diese Seite; **BANK ◀/▶** wechselt die Auswahl, **CONTENT AUS** beendet den Mittelwand-Clip. Unten rechts wählen **IMAG LIVE SDI1** und **IMAG LIVE SDI3** das ATEM-Livebild für die seitlichen Wände. Der angeschlossene Eingang muss an der Veranstaltungshardware geprüft werden. Der neue Reiter und die Seite wurden auf diesem PC mit Clip-Start, Bankwechsel, Loop, Audio-Stummschaltung, Content-Aus und beiden IMAG-Eingängen geprüft.
+Companion-Seite **116** zeigt je 13 Cues in neun Bänken. Auf der FX-Seite **112** öffnet **VJ RESERVE** diese Seite; **BANK ◀/▶** wechselt die Auswahl, **CONTENT AUS** beendet den Mittelwand-Clip. Unten rechts wählen **IMAG LIVE SDI1** und **IMAG LIVE SDI3** das ATEM-Livebild. **IMAG MIX** blendet einen VJ-Loop über das Livebild und schaltet ihn beim nächsten Druck wieder aus. Über **FX** sind auch Livebild und Effekte auf der Content Wall erreichbar.
 
 Bei einer bestehenden Companion-Instanz Seite **116**, die aktualisierte FX-Seite **112** und die Freitag-Seite **101** importieren. Seite **116** für das Stream Deck freigeben. Für eine neue Instanz enthält das Gesamtprofil bereits alle drei Änderungen. Das aktuelle Resolume-Projekt liegt unter [Flachau_2026_DXV_Windows.avc](resolume/Flachau_2026_DXV_Windows.avc).
+
+## Livebild und Künstler-Overlay
+
+Beim Öffnen der Künstler- und DJ-Seiten startet IMAG mit dem ATEM-Livebild auf **SDI 1**. Wird auf einer Seite **ATEM LIVE SDI 3** gewählt, bleibt SDI 3 beim Wechsel zu einem anderen Act ausgewählt; **ATEM LIVE SDI 1** schaltet zurück. Beide Cues befinden sich in den Clip-Bänken der jeweiligen Seite. Die Mittelwand-Visuals bleiben unabhängig davon über die normalen Content-Cues steuerbar.
+
+Jede Künstler- und DJ-Seite hat mindestens einen **IMAG MIX**-Cue. Er legt ein Künstler-Visual mit reduzierter Deckkraft über das Livebild; ein zweiter Druck auf denselben Cue entfernt es. Bei Rewi und Glockenbach sind mehrere Hochformat-Visuals als Mix verfügbar. Boney Ms Discoball startet nicht mehr automatisch. Auf der Reserve-Seite gibt es zusätzlich eine direkte **IMAG MIX**-Taste unten rechts.
+
+Die Taste **ZIEL MAIN/IMAG** bestimmt, auf welchen Ausgang die sieben unteren Kamera-Look-Tasten wirken. Bei **MAIN** legen diese Livebild mit Effekten über die laufenden Content-Visuals; **CAM AUS** holt die Content-Visuals zurück. Bei **IMAG** ändern die Looks das seitliche Livebild; **FX AUS** stellt das unverfremdete Livebild wieder her. Die Overlay-Cues können dabei eingeschaltet bleiben. Die vorhandenen Show- und Notfallseiten behalten ihre eigenen Visual-Cues.
+
+Auf diesem PC wurden Content plus IMAG-Livebild plus Overlay, der Content-Kameraeffekt, der Wechsel zwischen SDI 1 und SDI 3, Rewis Hochformat-Mix, Boney Ms Discoball, LOONAs Logo-Mix sowie die Effekte aus dem jeweils geöffneten Reiter geprüft. Die tatsächlichen ATEM-Signale und die LED-Ausgänge müssen am Veranstaltungssystem kontrolliert werden.

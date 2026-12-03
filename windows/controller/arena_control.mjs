@@ -80,10 +80,6 @@ export class ArenaControl{
   if(cue.role==='camera_imag'||cue.role==='camera_live'||cue.role==='camera_main'){
    const input=state.layers.find(layer=>layer.id===this.manifest.layers.input);
    assert(input?.active_clip,'Zuerst den Live-Clip in Imag Input starten');
-   if(cue.role!=='camera_main'){
-    const imag=state.layers.find(layer=>layer.id===this.manifest.layers.imag);
-    if(imag?.active_clip&&!/logo/i.test(imag.active_clip.name?.value||''))await api('POST',`/composition/layers/by-id/${imag.id}/clear`);
-   }
   }
   await this.visible(state,cue.target,group);
   const oldLayer=state.layers.find(layer=>layer.selected.value)?.id;
@@ -121,11 +117,9 @@ export class ArenaControl{
   if(mode==='imag'&&index===6){
    const state=await this.state();assert(state.layers.find(layer=>layer.id===l.input)?.active_clip,'Imag Input läuft nicht');
    await api('POST',`/composition/layers/by-id/${l.imagLook}/clear`);
-   const overlay=state.layers.find(layer=>layer.id===l.imag);
-   if(overlay?.active_clip&&!/logo/i.test(overlay.active_clip.name.value))await api('POST',`/composition/layers/by-id/${l.imag}/clear`);
    await this.visible(state,l.input,this.manifest.groups.imag);return {role:'camera_live'};
   }
-  const owner=mode==='main'&&page.mainCamera[index]?page:canonical;
+  const owner=(mode==='main'?page.mainCamera[index]:page.imagCamera[index])?page:canonical;
   const original=mode==='main'?owner.mainCamera[index]:owner.imagCamera[index];assert(original,'Kamera-Look fehlt');
   const event=await this.play(owner,{...original,role:mode==='main'?'camera_main':'camera_imag',target:mode==='main'?l.camera:l.imagLook},cancel);
   if(owner.id!==page.id)await this.ensure(page,cancel);

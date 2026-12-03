@@ -37,8 +37,11 @@ const reserve = manifest.pages.find(item => item.number === 116);
 assert.equal(reserve?.name, 'VJ Reserve');
 assert.equal(reserve.cues.filter(cue => cue.role === 'main').length, 102);
 assert.equal(reserve.cues.filter(cue => cue.role === 'input').length, 2);
-assert.equal(reserve.banks, 8);
 assert.equal(profile.pages[116]?.name, reserve.name);
+assert.equal(reserve.cues.filter(cue => cue.role === 'imag_overlay').length, 1);
+assert.equal(reserve.banks, 9);
+assert.equal(Object.keys(reserve.mainCamera).length, 7);
+assert.equal(Object.keys(reserve.imagCamera).length, 6);
 assert(profile.surfaces['emulator:km-show-xl'].groupConfig.allowed_page_ids.includes(profile.pages[116].id));
 assert(composition.includes(Buffer.from(String(reserve.id))));
 for (const cue of reserve.cues) {
@@ -46,6 +49,22 @@ for (const cue of reserve.cues) {
   if (cue.path) assert(composition.includes(Buffer.from(cue.path)));
 }
 for (const side of reserve.cues.filter(cue => cue.role === 'input')) assert(JSON.stringify(profile.pages[116]).includes(`/km/xl/cue/116/${side.id}`));
+assert(JSON.stringify(profile.pages[116].controls['3']['6']).includes(`/km/xl/cue/116/${reserve.cues.find(cue => cue.role === 'imag_overlay').id}`));
+for (const number of [101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 114, 115, 116]) {
+  const page = manifest.pages.find(item => item.number === number);
+  assert.equal(page.cues.filter(cue => cue.role === 'input').length, 2, `${page.name}: Live-Eingänge`);
+  assert(page.cues.filter(cue => cue.role === 'input').every(cue => /DeckLink 8K Pro/.test(cue.source)), `${page.name}: Capture-Quellen`);
+  assert(!page.cues.some(cue => /Test Card|Input Pending|Input Status \| Test Only/.test(cue.source + cue.name)), `${page.name}: Test-Cue`);
+  if (![101, 104].includes(number)) {
+    assert(page.cues.some(cue => cue.role === 'imag_overlay'), `${page.name}: IMAG Mix`);
+    assert.equal(Object.keys(page.mainCamera).length, 7, `${page.name}: Content-Liveeffekte`);
+    assert.equal(Object.keys(page.imagCamera).length, 6, `${page.name}: IMAG-Effekte`);
+  }
+  for (const cue of page.cues) {
+    assert(composition.includes(Buffer.from(String(cue.id))), `${page.name}: Clip ${cue.id}`);
+    if (cue.path) assert(composition.includes(Buffer.from(cue.path)), `${page.name}: Pfad ${cue.path}`);
+  }
+}
 for (const key of ['fr-before', 'fr-after', 'sa-before', 'sa-after', 'stop']) {
   assert(JSON.stringify(profile.pages[113]).includes(`/km/xl/prepost/${key}`));
 }

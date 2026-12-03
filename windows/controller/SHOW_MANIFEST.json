@@ -860,10 +860,29 @@
           "layer_name": "Imag Input",
           "column": 1,
           "id": 1796053323850,
-          "name": "Atem Pending | Test Input",
+          "name": "ATEM LIVE SDI 1",
           "video": true,
           "audio": false,
-          "source": "Test Card",
+          "source": "DeckLink 8K Pro (1) - SDI 1",
+          "path": null,
+          "effects": [
+            "Transform"
+          ],
+          "width": 0,
+          "height": 0,
+          "role": "input",
+          "target": 1796053323650
+        },
+        {
+          "layer_id": 1796053323650,
+          "layer": 7,
+          "layer_name": "Imag Input",
+          "column": 2,
+          "id": 1796053323886,
+          "name": "ATEM LIVE SDI 3",
+          "video": true,
+          "audio": false,
+          "source": "DeckLink 8K Pro (2) - SDI 3",
           "path": null,
           "effects": [
             "Transform"
@@ -877,164 +896,12 @@
           "layer_id": 1796053324931,
           "layer": 9,
           "layer_name": "Imag Overlay",
-          "column": 1,
-          "id": 1796053325077,
-          "name": "Input Status | Test Only",
-          "video": true,
-          "audio": false,
-          "source": "Text Block",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324931,
-          "layer": 9,
-          "layer_name": "Imag Overlay",
-          "column": 2,
-          "id": 1796053325113,
-          "name": "Input Status | Test Only",
-          "video": true,
-          "audio": false,
-          "source": "Text Block",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324931,
-          "layer": 9,
-          "layer_name": "Imag Overlay",
-          "column": 3,
-          "id": 1796053325149,
-          "name": "Input Status | Test Only",
-          "video": true,
-          "audio": false,
-          "source": "Text Block",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324931,
-          "layer": 9,
-          "layer_name": "Imag Overlay",
-          "column": 4,
-          "id": 1796053325185,
-          "name": "Input Status | Test Only",
-          "video": true,
-          "audio": false,
-          "source": "Text Block",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324931,
-          "layer": 9,
-          "layer_name": "Imag Overlay",
-          "column": 5,
-          "id": 1796053325221,
-          "name": "Input Status | Test Only",
-          "video": true,
-          "audio": false,
-          "source": "Text Block",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324931,
-          "layer": 9,
-          "layer_name": "Imag Overlay",
-          "column": 6,
-          "id": 1796053325257,
-          "name": "Input Status | Test Only",
-          "video": true,
-          "audio": false,
-          "source": "Text Block",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324931,
-          "layer": 9,
-          "layer_name": "Imag Overlay",
-          "column": 7,
-          "id": 1796053325293,
-          "name": "Imag Standby | Input Cover",
-          "video": true,
-          "audio": false,
-          "source": "Gradient",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324931,
-          "layer": 9,
-          "layer_name": "Imag Overlay",
           "column": 8,
           "id": 1796053325329,
           "name": "Imag Black | Input Cover",
           "video": true,
           "audio": false,
           "source": "Solid Color",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324931,
-          "layer": 9,
-          "layer_name": "Imag Overlay",
-          "column": 9,
-          "id": 1796053325365,
-          "name": "Imag Test Label | Input Pending",
-          "video": true,
-          "audio": false,
-          "source": "Text Block",
           "path": null,
           "effects": [
             "Transform"
@@ -1355,7 +1222,13 @@
         {
           "id": 1796053323850,
           "path": null,
-          "source": "Test Card",
+          "source": "DeckLink 8K Pro (1) - SDI 1",
+          "layer_id": 1796053323650
+        },
+        {
+          "id": 1796053323886,
+          "path": null,
+          "source": "DeckLink 8K Pro (2) - SDI 3",
           "layer_id": 1796053323650
         },
         {
@@ -1679,10 +1552,10 @@
           "layer_name": "Imag Input",
           "column": 1,
           "id": 1796054772847,
-          "name": "Atem Pending | Test Input",
+          "name": "ATEM LIVE SDI 1",
           "video": true,
           "audio": false,
-          "source": "Test Card",
+          "source": "DeckLink 8K Pro (1) - SDI 1",
           "path": null,
           "effects": [
             "Transform"
@@ -1693,137 +1566,23 @@
           "target": 1796053323650
         },
         {
-          "layer_id": 1796053324931,
-          "layer": 9,
-          "layer_name": "Imag Overlay",
-          "column": 1,
-          "id": 1796054772856,
-          "name": "Input Status | Test Only",
-          "video": true,
-          "audio": false,
-          "source": "Text Block",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324931,
-          "layer": 9,
-          "layer_name": "Imag Overlay",
+          "layer_id": 1796053323650,
+          "layer": 7,
+          "layer_name": "Imag Input",
           "column": 2,
-          "id": 1796054772890,
-          "name": "Input Status | Test Only",
+          "id": 1796054772880,
+          "name": "ATEM LIVE SDI 3",
           "video": true,
           "audio": false,
-          "source": "Text Block",
+          "source": "DeckLink 8K Pro (2) - SDI 3",
           "path": null,
           "effects": [
             "Transform"
           ],
           "width": 0,
           "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324931,
-          "layer": 9,
-          "layer_name": "Imag Overlay",
-          "column": 3,
-          "id": 1796054772932,
-          "name": "Input Status | Test Only",
-          "video": true,
-          "audio": false,
-          "source": "Text Block",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324931,
-          "layer": 9,
-          "layer_name": "Imag Overlay",
-          "column": 4,
-          "id": 1796054772970,
-          "name": "Input Status | Test Only",
-          "video": true,
-          "audio": false,
-          "source": "Text Block",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324931,
-          "layer": 9,
-          "layer_name": "Imag Overlay",
-          "column": 5,
-          "id": 1796054773012,
-          "name": "Input Status | Test Only",
-          "video": true,
-          "audio": false,
-          "source": "Text Block",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324931,
-          "layer": 9,
-          "layer_name": "Imag Overlay",
-          "column": 6,
-          "id": 1796054773046,
-          "name": "Input Status | Test Only",
-          "video": true,
-          "audio": false,
-          "source": "Text Block",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324931,
-          "layer": 9,
-          "layer_name": "Imag Overlay",
-          "column": 7,
-          "id": 1796054773074,
-          "name": "Imag Standby | Input Cover",
-          "video": true,
-          "audio": false,
-          "source": "Gradient",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
+          "role": "input",
+          "target": 1796053323650
         },
         {
           "layer_id": 1796053324931,
@@ -1848,18 +1607,18 @@
           "layer_id": 1796053324931,
           "layer": 9,
           "layer_name": "Imag Overlay",
-          "column": 9,
-          "id": 1796054773127,
-          "name": "Imag Test Label | Input Pending",
+          "column": 10,
+          "id": 1796054788835,
+          "name": "IMAG MIX Lou Bega",
           "video": true,
-          "audio": false,
-          "source": "Text Block",
-          "path": null,
+          "audio": true,
+          "source": "01 buena-macarena-extended-1080p_LIVE_REMIX_aac320k.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:03:28.000",
+          "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Lou Bega\\01 buena-macarena-extended-1080p_LIVE_REMIX_aac320k.mov",
           "effects": [
             "Transform"
           ],
-          "width": 0,
-          "height": 0,
+          "width": 1920,
+          "height": 1080,
           "role": "imag_overlay",
           "target": 1796053324931
         }
@@ -2215,7 +1974,13 @@
         {
           "id": 1796054772847,
           "path": null,
-          "source": "Test Card",
+          "source": "DeckLink 8K Pro (1) - SDI 1",
+          "layer_id": 1796053323650
+        },
+        {
+          "id": 1796054772880,
+          "path": null,
+          "source": "DeckLink 8K Pro (2) - SDI 3",
           "layer_id": 1796053323650
         },
         {
@@ -2306,6 +2071,12 @@
           "id": 1796054773127,
           "path": null,
           "source": "Text Block",
+          "layer_id": 1796053324931
+        },
+        {
+          "id": 1796054788835,
+          "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Lou Bega\\01 buena-macarena-extended-1080p_LIVE_REMIX_aac320k.mov",
+          "source": "01 buena-macarena-extended-1080p_LIVE_REMIX_aac320k.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:03:28.000",
           "layer_id": 1796053324931
         }
       ],
@@ -2566,15 +2337,15 @@
           "target": 1796053321066
         },
         {
-          "layer_id": 1796053324313,
-          "layer": 8,
-          "layer_name": "Imag Looks",
+          "layer_id": 1796053323650,
+          "layer": 7,
+          "layer_name": "Imag Input",
           "column": 1,
-          "id": 1796149603296,
-          "name": "Atem Pending | Test Input",
+          "id": 1796149603290,
+          "name": "ATEM LIVE SDI 1",
           "video": true,
           "audio": false,
-          "source": "Test Card",
+          "source": "DeckLink 8K Pro (1) - SDI 1",
           "path": null,
           "effects": [
             "Transform"
@@ -2585,137 +2356,23 @@
           "target": 1796053323650
         },
         {
-          "layer_id": 1796149884378,
-          "layer": 10,
-          "layer_name": "Layer #",
-          "column": 1,
-          "id": 1796149603305,
-          "name": "Input Status | Test Only",
-          "video": true,
-          "audio": false,
-          "source": "Text Block",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796149884378,
-          "layer": 10,
-          "layer_name": "Layer #",
+          "layer_id": 1796053323650,
+          "layer": 7,
+          "layer_name": "Imag Input",
           "column": 2,
-          "id": 1796149603341,
-          "name": "Input Status | Test Only",
+          "id": 1796149634540,
+          "name": "ATEM LIVE SDI 3",
           "video": true,
           "audio": false,
-          "source": "Text Block",
+          "source": "DeckLink 8K Pro (2) - SDI 3",
           "path": null,
           "effects": [
             "Transform"
           ],
           "width": 0,
           "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796149884378,
-          "layer": 10,
-          "layer_name": "Layer #",
-          "column": 3,
-          "id": 1796149603385,
-          "name": "Input Status | Test Only",
-          "video": true,
-          "audio": false,
-          "source": "Text Block",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796149884378,
-          "layer": 10,
-          "layer_name": "Layer #",
-          "column": 4,
-          "id": 1796149603425,
-          "name": "Input Status | Test Only",
-          "video": true,
-          "audio": false,
-          "source": "Text Block",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796149884378,
-          "layer": 10,
-          "layer_name": "Layer #",
-          "column": 5,
-          "id": 1796149603469,
-          "name": "Input Status | Test Only",
-          "video": true,
-          "audio": false,
-          "source": "Text Block",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796149884378,
-          "layer": 10,
-          "layer_name": "Layer #",
-          "column": 6,
-          "id": 1796149603505,
-          "name": "Input Status | Test Only",
-          "video": true,
-          "audio": false,
-          "source": "Text Block",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796149884378,
-          "layer": 10,
-          "layer_name": "Layer #",
-          "column": 7,
-          "id": 1796149603532,
-          "name": "Imag Standby | Input Cover",
-          "video": true,
-          "audio": false,
-          "source": "Gradient",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
+          "role": "input",
+          "target": 1796053323650
         },
         {
           "layer_id": 1796149884378,
@@ -2737,21 +2394,21 @@
           "target": 1796053324931
         },
         {
-          "layer_id": 1796149884378,
-          "layer": 10,
-          "layer_name": "Layer #",
-          "column": 9,
-          "id": 1796149603589,
-          "name": "Imag Test Label | Input Pending",
+          "layer_id": 1796053324931,
+          "layer": 9,
+          "layer_name": "Imag Overlay",
+          "column": 7,
+          "id": 1796149603530,
+          "name": "IMAG MIX Münchner Freiheit",
           "video": true,
-          "audio": false,
-          "source": "Text Block",
-          "path": null,
+          "audio": true,
+          "source": "001 liebe auf den 1. blick.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:19.920",
+          "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Münchner Freiheit\\001 liebe auf den 1. blick.mov",
           "effects": [
             "Transform"
           ],
-          "width": 0,
-          "height": 0,
+          "width": 1920,
+          "height": 1080,
           "role": "imag_overlay",
           "target": 1796053324931
         }
@@ -3011,7 +2668,7 @@
         {
           "id": 1796149603367,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Münchner Freiheit\\002 tausendmal du.mov",
-          "source": "002 tausendmal du.mov\nAVF H.264, 1920x1080, 60.00 Fps\n00:00:11.466",
+          "source": "002 tausendmal du.mov\nMF h264, 1920x1080, 60.00 Fps\n00:00:11.466",
           "layer_id": 1796053321066
         },
         {
@@ -3117,6 +2774,18 @@
           "layer_id": 1796053322106
         },
         {
+          "id": 1796149603290,
+          "path": null,
+          "source": "DeckLink 8K Pro (1) - SDI 1",
+          "layer_id": 1796053323650
+        },
+        {
+          "id": 1796149634540,
+          "path": null,
+          "source": "DeckLink 8K Pro (2) - SDI 3",
+          "layer_id": 1796053323650
+        },
+        {
           "id": 1796149603296,
           "path": null,
           "source": "Test Card",
@@ -3156,6 +2825,12 @@
           "id": 1796149603497,
           "path": null,
           "source": "Video Router",
+          "layer_id": 1796053324931
+        },
+        {
+          "id": 1796149603530,
+          "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Münchner Freiheit\\001 liebe auf den 1. blick.mov",
+          "source": "001 liebe auf den 1. blick.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 25.00 Fps\n00:00:19.920",
           "layer_id": 1796053324931
         },
         {
@@ -3247,10 +2922,10 @@
           "layer_name": "Imag Input",
           "column": 1,
           "id": 1796053326323,
-          "name": "Atem Pending | Test Input",
+          "name": "ATEM LIVE SDI 1",
           "video": true,
           "audio": false,
-          "source": "Test Card",
+          "source": "DeckLink 8K Pro (1) - SDI 1",
           "path": null,
           "effects": [
             "Transform"
@@ -3264,20 +2939,20 @@
           "layer_id": 1796053323650,
           "layer": 7,
           "layer_name": "Imag Input",
-          "column": 3,
-          "id": 1796054562173,
-          "name": "Main Pixelmap Test",
+          "column": 2,
+          "id": 1796053326324,
+          "name": "ATEM LIVE SDI 3",
           "video": true,
           "audio": false,
-          "source": "Test Card",
+          "source": "DeckLink 8K Pro (2) - SDI 3",
           "path": null,
           "effects": [
             "Transform"
           ],
           "width": 0,
           "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
+          "role": "input",
+          "target": 1796053323650
         },
         {
           "layer_id": 1796053324313,
@@ -3343,164 +3018,12 @@
           "layer_id": 1796053324931,
           "layer": 9,
           "layer_name": "Imag Overlay",
-          "column": 1,
-          "id": 1796053326341,
-          "name": "Input Status | Test Only",
-          "video": true,
-          "audio": false,
-          "source": "Text Block",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324931,
-          "layer": 9,
-          "layer_name": "Imag Overlay",
-          "column": 2,
-          "id": 1796053339119,
-          "name": "Input Status | Test Only",
-          "video": true,
-          "audio": false,
-          "source": "Text Block",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324931,
-          "layer": 9,
-          "layer_name": "Imag Overlay",
-          "column": 3,
-          "id": 1796053339851,
-          "name": "Input Status | Test Only",
-          "video": true,
-          "audio": false,
-          "source": "Text Block",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324931,
-          "layer": 9,
-          "layer_name": "Imag Overlay",
-          "column": 4,
-          "id": 1796053340602,
-          "name": "Input Status | Test Only",
-          "video": true,
-          "audio": false,
-          "source": "Text Block",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324931,
-          "layer": 9,
-          "layer_name": "Imag Overlay",
-          "column": 5,
-          "id": 1796053341484,
-          "name": "Input Status | Test Only",
-          "video": true,
-          "audio": false,
-          "source": "Text Block",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324931,
-          "layer": 9,
-          "layer_name": "Imag Overlay",
-          "column": 6,
-          "id": 1796053342277,
-          "name": "Input Status | Test Only",
-          "video": true,
-          "audio": false,
-          "source": "Text Block",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324931,
-          "layer": 9,
-          "layer_name": "Imag Overlay",
-          "column": 7,
-          "id": 1796053326342,
-          "name": "Imag Standby | Input Cover",
-          "video": true,
-          "audio": false,
-          "source": "Gradient",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324931,
-          "layer": 9,
-          "layer_name": "Imag Overlay",
           "column": 8,
           "id": 1796053326343,
           "name": "Imag Black | Input Cover",
           "video": true,
           "audio": false,
           "source": "Solid Color",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324931,
-          "layer": 9,
-          "layer_name": "Imag Overlay",
-          "column": 9,
-          "id": 1796053346680,
-          "name": "Imag Test Label | Input Pending",
-          "video": true,
-          "audio": false,
-          "source": "Text Block",
           "path": null,
           "effects": [
             "Transform"
@@ -3802,7 +3325,13 @@
         {
           "id": 1796053326323,
           "path": null,
-          "source": "Test Card",
+          "source": "DeckLink 8K Pro (1) - SDI 1",
+          "layer_id": 1796053323650
+        },
+        {
+          "id": 1796053326324,
+          "path": null,
+          "source": "DeckLink 8K Pro (2) - SDI 3",
           "layer_id": 1796053323650
         },
         {
@@ -3920,7 +3449,7 @@
           "layer_id": 1796053324931
         }
       ],
-      "banks": 2
+      "banks": 1
     },
     {
       "number": 105,
@@ -4068,10 +3597,10 @@
           "layer_name": "Imag Input",
           "column": 1,
           "id": 1796053480464,
-          "name": "Atem Pending | Test Input",
+          "name": "ATEM LIVE SDI 1",
           "video": true,
           "audio": false,
-          "source": "Test Card",
+          "source": "DeckLink 8K Pro (1) - SDI 1",
           "path": null,
           "effects": [
             "Transform"
@@ -4080,6 +3609,44 @@
           "height": 0,
           "role": "input",
           "target": 1796053323650
+        },
+        {
+          "layer_id": 1796053323650,
+          "layer": 7,
+          "layer_name": "Imag Input",
+          "column": 2,
+          "id": 1796053480496,
+          "name": "ATEM LIVE SDI 3",
+          "video": true,
+          "audio": false,
+          "source": "DeckLink 8K Pro (2) - SDI 3",
+          "path": null,
+          "effects": [
+            "Transform"
+          ],
+          "width": 0,
+          "height": 0,
+          "role": "input",
+          "target": 1796053323650
+        },
+        {
+          "layer_id": 1796053324931,
+          "layer": 9,
+          "layer_name": "Imag Overlay",
+          "column": 1,
+          "id": 1796053480473,
+          "name": "IMAG MIX MA:RK",
+          "video": true,
+          "audio": false,
+          "source": "MARK_Closeup1_Calm_Alpha.mov\nDXV 3.0 High Quality, With Alpha, 1920x1920, 30.00 Fps\n00:00:08.000",
+          "path": "D:\\Flachau_2026_Opening\\02_Flachau_2026\\01_Visuals\\01_Visuals_DJs\\MARK Visuals 2026\\DXV3\\MARK_Closeup1_Calm_Alpha.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1920,
+          "role": "imag_overlay",
+          "target": 1796053324931
         }
       ],
       "mainCamera": {
@@ -4409,7 +3976,13 @@
         {
           "id": 1796053480464,
           "path": null,
-          "source": "Test Card",
+          "source": "DeckLink 8K Pro (1) - SDI 1",
+          "layer_id": 1796053323650
+        },
+        {
+          "id": 1796053480496,
+          "path": null,
+          "source": "DeckLink 8K Pro (2) - SDI 3",
           "layer_id": 1796053323650
         },
         {
@@ -4447,6 +4020,12 @@
           "path": null,
           "source": "Video Router",
           "layer_id": 1796053324313
+        },
+        {
+          "id": 1796053480473,
+          "path": "D:\\Flachau_2026_Opening\\02_Flachau_2026\\01_Visuals\\01_Visuals_DJs\\MARK Visuals 2026\\DXV3\\MARK_Closeup1_Calm_Alpha.mov",
+          "source": "MARK_Closeup1_Calm_Alpha.mov\nDXV 3.0 High Quality, With Alpha, 1920x1920, 30.00 Fps\n00:00:08.000",
+          "layer_id": 1796053324931
         }
       ],
       "banks": 1
@@ -4635,10 +4214,10 @@
           "layer_name": "Imag Input",
           "column": 1,
           "id": 1796053479898,
-          "name": "Atem Pending | Test Input",
+          "name": "ATEM LIVE SDI 1",
           "video": true,
           "audio": false,
-          "source": "Test Card",
+          "source": "DeckLink 8K Pro (1) - SDI 1",
           "path": null,
           "effects": [
             "Transform"
@@ -4649,175 +4228,23 @@
           "target": 1796053323650
         },
         {
-          "layer_id": 1796053324313,
-          "layer": 8,
-          "layer_name": "Imag Looks",
-          "column": 7,
-          "id": 1796053480191,
-          "name": "Portrait Backing - Black",
+          "layer_id": 1796053323650,
+          "layer": 7,
+          "layer_name": "Imag Input",
+          "column": 2,
+          "id": 1796053479930,
+          "name": "ATEM LIVE SDI 3",
           "video": true,
           "audio": false,
-          "source": "Solid Color",
+          "source": "DeckLink 8K Pro (2) - SDI 3",
           "path": null,
           "effects": [
             "Transform"
           ],
           "width": 0,
           "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324313,
-          "layer": 8,
-          "layer_name": "Imag Looks",
-          "column": 8,
-          "id": 1796053480200,
-          "name": "Portrait Backing - Black",
-          "video": true,
-          "audio": false,
-          "source": "Solid Color",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324313,
-          "layer": 8,
-          "layer_name": "Imag Looks",
-          "column": 9,
-          "id": 1796053480209,
-          "name": "Portrait Backing - Black",
-          "video": true,
-          "audio": false,
-          "source": "Solid Color",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324313,
-          "layer": 8,
-          "layer_name": "Imag Looks",
-          "column": 10,
-          "id": 1796053480218,
-          "name": "Portrait Backing - Black",
-          "video": true,
-          "audio": false,
-          "source": "Solid Color",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324313,
-          "layer": 8,
-          "layer_name": "Imag Looks",
-          "column": 11,
-          "id": 1796053480227,
-          "name": "Portrait Backing - Black",
-          "video": true,
-          "audio": false,
-          "source": "Solid Color",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324313,
-          "layer": 8,
-          "layer_name": "Imag Looks",
-          "column": 12,
-          "id": 1796053494774,
-          "name": "Portrait Backing - Black",
-          "video": true,
-          "audio": false,
-          "source": "Solid Color",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324313,
-          "layer": 8,
-          "layer_name": "Imag Looks",
-          "column": 13,
-          "id": 1796053494793,
-          "name": "Portrait Backing - Black",
-          "video": true,
-          "audio": false,
-          "source": "Solid Color",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324313,
-          "layer": 8,
-          "layer_name": "Imag Looks",
-          "column": 14,
-          "id": 1796053494897,
-          "name": "Portrait Backing - Black",
-          "video": true,
-          "audio": false,
-          "source": "Solid Color",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053324313,
-          "layer": 8,
-          "layer_name": "Imag Looks",
-          "column": 15,
-          "id": 1796053495277,
-          "name": "Portrait Backing - Black",
-          "video": true,
-          "audio": false,
-          "source": "Solid Color",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
+          "role": "input",
+          "target": 1796053323650
         },
         {
           "layer_id": 1796053324931,
@@ -4835,7 +4262,7 @@
           ],
           "width": 1080,
           "height": 1920,
-          "role": "imag",
+          "role": "imag_overlay",
           "target": 1796053324931
         },
         {
@@ -4854,7 +4281,7 @@
           ],
           "width": 1080,
           "height": 1920,
-          "role": "imag",
+          "role": "imag_overlay",
           "target": 1796053324931
         },
         {
@@ -4873,7 +4300,7 @@
           ],
           "width": 1080,
           "height": 1920,
-          "role": "imag",
+          "role": "imag_overlay",
           "target": 1796053324931
         },
         {
@@ -4892,7 +4319,7 @@
           ],
           "width": 1080,
           "height": 1920,
-          "role": "imag",
+          "role": "imag_overlay",
           "target": 1796053324931
         },
         {
@@ -4911,7 +4338,7 @@
           ],
           "width": 1080,
           "height": 1920,
-          "role": "imag",
+          "role": "imag_overlay",
           "target": 1796053324931
         },
         {
@@ -4930,7 +4357,7 @@
           ],
           "width": 1080,
           "height": 1920,
-          "role": "imag",
+          "role": "imag_overlay",
           "target": 1796053324931
         },
         {
@@ -4949,7 +4376,7 @@
           ],
           "width": 1080,
           "height": 1920,
-          "role": "imag",
+          "role": "imag_overlay",
           "target": 1796053324931
         },
         {
@@ -4968,7 +4395,7 @@
           ],
           "width": 1080,
           "height": 1920,
-          "role": "imag",
+          "role": "imag_overlay",
           "target": 1796053324931
         },
         {
@@ -4987,7 +4414,7 @@
           ],
           "width": 1080,
           "height": 1920,
-          "role": "imag",
+          "role": "imag_overlay",
           "target": 1796053324931
         }
       ],
@@ -5234,55 +4661,55 @@
         {
           "id": 1796053480185,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17\\165BPM RIDE 169.mp4",
-          "source": "165BPM RIDE 169.mp4\nAVF AVC Coding, 1820x1080, 25.00 Fps\n00:00:17.520",
+          "source": "165BPM RIDE 169.mp4\nMF h264, 1820x1080, 25.00 Fps\n00:00:17.520",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053480194,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17\\169 CS 169.mp4",
-          "source": "169 CS 169.mp4\nAVF AVC Coding, 1920x1080, 30.00 Fps\n00:00:22.399",
+          "source": "169 CS 169.mp4\nMF h264, 1920x1080, 30.00 Fps\n00:00:22.400",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053480203,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17\\169 TEKKEN BASTIGHG VER4.mp4",
-          "source": "169 TEKKEN BASTIGHG VER4.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:07.920",
+          "source": "169 TEKKEN BASTIGHG VER4.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:07.920",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053480212,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17\\CHOOSE CHAR 169.mp4",
-          "source": "CHOOSE CHAR 169.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:21.640",
+          "source": "CHOOSE CHAR 169.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:21.640",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053480221,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17\\GRID RIDE 169.mp4",
-          "source": "GRID RIDE 169.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:21.360",
+          "source": "GRID RIDE 169.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:21.360",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053494786,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17\\GTA 169.mp4",
-          "source": "GTA 169.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:12.920",
+          "source": "GTA 169.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:12.920",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053494805,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17\\MORP GLITCH ROTATE169.mp4",
-          "source": "MORP GLITCH ROTATE169.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:59.880",
+          "source": "MORP GLITCH ROTATE169.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:59.880",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053495113,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17\\REWI MC.mp4",
-          "source": "REWI MC.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:31.399",
+          "source": "REWI MC.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:31.400",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053495493,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17\\TEKKEN ROTATE 169.mp4",
-          "source": "TEKKEN ROTATE 169.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:18.000",
+          "source": "TEKKEN ROTATE 169.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:18.000",
           "layer_id": 1796053321066
         },
         {
@@ -5330,7 +4757,13 @@
         {
           "id": 1796053479898,
           "path": null,
-          "source": "Test Card",
+          "source": "DeckLink 8K Pro (1) - SDI 1",
+          "layer_id": 1796053323650
+        },
+        {
+          "id": 1796053479930,
+          "path": null,
+          "source": "DeckLink 8K Pro (2) - SDI 3",
           "layer_id": 1796053323650
         },
         {
@@ -5426,59 +4859,59 @@
         {
           "id": 1796053480192,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17\\165 BPM RIDE FIN 333.mp4",
-          "source": "165 BPM RIDE FIN 333.mp4\nAVF AVC Coding, 1080x1920, 25.00 Fps\n00:00:17.520",
+          "source": "165 BPM RIDE FIN 333.mp4\nMF h264, 1080x1920, 25.00 Fps\n00:00:17.520",
           "layer_id": 1796053324931
         },
         {
           "id": 1796053480201,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17\\CS16 VER3.mp4",
-          "source": "CS16 VER3.mp4\nAVF AVC Coding, 1080x1920, 30.00 Fps\n00:00:22.399",
+          "source": "CS16 VER3.mp4\nMF h264, 1080x1920, 30.00 Fps\n00:00:22.400",
           "layer_id": 1796053324931
         },
         {
           "id": 1796053480210,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17\\TEKKEN BASTIGHG VER4619.mp4",
-          "source": "TEKKEN BASTIGHG VER4619.mp4\nAVF AVC Coding, 1080x1920, 25.00 Fps\n00:00:07.920",
+          "source": "TEKKEN BASTIGHG VER4619.mp4\nMF h264, 1080x1920, 25.00 Fps\n00:00:07.920",
           "layer_id": 1796053324931
         },
         {
           "id": 1796053480219,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17\\Choose Character VER7.mp4",
-          "source": "Choose Character VER7.mp4\nAVF AVC Coding, 1080x1920, 25.00 Fps\n00:00:21.640",
+          "source": "Choose Character VER7.mp4\nMF h264, 1080x1920, 25.00 Fps\n00:00:21.640",
           "layer_id": 1796053324931
         },
         {
           "id": 1796053480228,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17\\GRID  RIDE.mp4",
-          "source": "GRID  RIDE.mp4\nAVF AVC Coding, 1080x1920, 25.00 Fps\n00:00:21.360",
+          "source": "GRID  RIDE.mp4\nMF h264, 1080x1920, 25.00 Fps\n00:00:21.360",
           "layer_id": 1796053324931
         },
         {
           "id": 1796053494772,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17\\GTA67 VER2.mp4",
-          "source": "GTA67 VER2.mp4\nAVF AVC Coding, 1080x1920, 25.00 Fps\n00:00:25.600",
+          "source": "GTA67 VER2.mp4\nMF h264, 1080x1920, 25.00 Fps\n00:00:25.600",
           "layer_id": 1796053324931
         },
         {
           "id": 1796053494791,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17\\MORPH GLITCH LOOP VER2.mp4",
-          "source": "MORPH GLITCH LOOP VER2.mp4\nAVF AVC Coding, 1080x1920, 25.00 Fps\n00:00:59.880",
+          "source": "MORPH GLITCH LOOP VER2.mp4\nMF h264, 1080x1920, 25.00 Fps\n00:00:59.880",
           "layer_id": 1796053324931
         },
         {
           "id": 1796053494861,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17\\MC VER2.mp4",
-          "source": "MC VER2.mp4\nAVF AVC Coding, 1080x1920, 25.00 Fps\n00:00:31.399",
+          "source": "MC VER2.mp4\nMF h264, 1080x1920, 25.00 Fps\n00:00:31.400",
           "layer_id": 1796053324931
         },
         {
           "id": 1796053495241,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17\\TEKKEN ROTATE.mp4",
-          "source": "TEKKEN ROTATE.mp4\nAVF AVC Coding, 1080x1920, 25.00 Fps\n00:00:18.000",
+          "source": "TEKKEN ROTATE.mp4\nMF h264, 1080x1920, 25.00 Fps\n00:00:18.000",
           "layer_id": 1796053324931
         }
       ],
-      "banks": 3
+      "banks": 2
     },
     {
       "number": 107,
@@ -6481,10 +5914,10 @@
           "layer_name": "Imag Input",
           "column": 1,
           "id": 1796053479332,
-          "name": "Atem Pending | Test Input",
+          "name": "ATEM LIVE SDI 1",
           "video": true,
           "audio": false,
-          "source": "Test Card",
+          "source": "DeckLink 8K Pro (1) - SDI 1",
           "path": null,
           "effects": [
             "Transform"
@@ -6493,6 +5926,44 @@
           "height": 0,
           "role": "input",
           "target": 1796053323650
+        },
+        {
+          "layer_id": 1796053323650,
+          "layer": 7,
+          "layer_name": "Imag Input",
+          "column": 2,
+          "id": 1796053479364,
+          "name": "ATEM LIVE SDI 3",
+          "video": true,
+          "audio": false,
+          "source": "DeckLink 8K Pro (2) - SDI 3",
+          "path": null,
+          "effects": [
+            "Transform"
+          ],
+          "width": 0,
+          "height": 0,
+          "role": "input",
+          "target": 1796053323650
+        },
+        {
+          "layer_id": 1796053324931,
+          "layer": 9,
+          "layer_name": "Imag Overlay",
+          "column": 1,
+          "id": 1796053479341,
+          "name": "IMAG MIX Medun x Jardin",
+          "video": true,
+          "audio": false,
+          "source": "!MEDUN VISUAL 1.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:10.000",
+          "path": "D:\\Flachau_2026_Opening\\02_Flachau_2026\\01_Visuals\\01_Visuals_DJs\\MEDUN FESTIVAL VISUALS 2026\\!MEDUN VISUAL 1.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "imag_overlay",
+          "target": 1796053324931
         }
       ],
       "mainCamera": {
@@ -6828,55 +6299,55 @@
         {
           "id": 1796053522997,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17_1\\7_tracking_fish.MOV",
-          "source": "7_tracking_fish.MOV\nAVF 'avc1', 1920x1080, 24.00 Fps\n00:00:10.417",
+          "source": "7_tracking_fish.MOV\nMF h264, 1920x1072, 24.00 Fps\n00:00:10.417",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053523377,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17_1\\BV_Jardin_Hoehenlinien.mp4",
-          "source": "BV_Jardin_Hoehenlinien.mp4\nAVF 'avc1', 1920x1080, 24.00 Fps\n00:00:08.000",
+          "source": "BV_Jardin_Hoehenlinien.mp4\nMF h264, 1920x1080, 24.00 Fps\n00:00:08.000",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053523757,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17_1\\BV_Slitscan_Jardin.mp4",
-          "source": "BV_Slitscan_Jardin.mp4\nAVF 'avc1', 1920x1080, 24.00 Fps\n00:00:08.000",
+          "source": "BV_Slitscan_Jardin.mp4\nMF h264, 1920x1080, 24.00 Fps\n00:00:08.000",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053524137,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17_1\\Drawing Effect.mov",
-          "source": "Drawing Effect.mov\nAVF HEVC, 3840x2160, 60.00 Fps\n00:00:23.266",
+          "source": "Drawing Effect.mov\n",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053524517,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17_1\\Green Slow Mo.mov",
-          "source": "Green Slow Mo.mov\nAVF HEVC, 3840x2160, 5.00 Fps\n00:00:23.399",
+          "source": "Green Slow Mo.mov\n",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053524897,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17_1\\Polaroide Effect 1.mov",
-          "source": "Polaroide Effect 1.mov\nAVF HEVC, 3840x2160, 60.00 Fps\n00:00:34.116",
+          "source": "Polaroide Effect 1.mov\n",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053525277,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17_1\\Slow Mo BW 1.mov",
-          "source": "Slow Mo BW 1.mov\nAVF H.264, 3840x2160, 60.00 Fps\n00:00:14.000",
+          "source": "Slow Mo BW 1.mov\nMF h264, 3840x2160, 60.00 Fps\n00:00:14.000",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053525657,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17_1\\Katzen_Video_1.mov",
-          "source": "Katzen_Video_1.mov\nAVF Lavc60.31.102 h264_slapi, 1920x1080, 24.00 Fps\n00:00:15.041",
+          "source": "Katzen_Video_1.mov\nMF h264, 1920x1080, 23.74 Fps\n00:00:15.041",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053526037,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17_1\\TV_Walk.mov",
-          "source": "TV_Walk.mov\nAVF Lavc60.31.102 h264_slapi, 1280x720, 24.00 Fps\n00:00:08.041",
+          "source": "TV_Walk.mov\nMF h264, 1280x720, 23.51 Fps\n00:00:08.041",
           "layer_id": 1796053321066
         },
         {
@@ -6942,73 +6413,73 @@
         {
           "id": 1796053530217,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17_1\\1_black_white_dance.MOV",
-          "source": "1_black_white_dance.MOV\nAVF H.264, 3840x2160, 60.00 Fps\n00:00:21.983",
+          "source": "1_black_white_dance.MOV\nMF h264, 3840x2160, 60.00 Fps\n00:00:21.983",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053530597,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17_1\\3_red.MOV",
-          "source": "3_red.MOV\nAVF H.264, 3840x2158, 60.00 Fps\n00:00:10.983",
+          "source": "3_red.MOV\nMF h264, 3840x2158, 60.00 Fps\n00:00:10.983",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053530977,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17_1\\5_red_eyes.mov",
-          "source": "5_red_eyes.mov\nAVF H.264, 3840x2160, 60.00 Fps\n00:00:18.870",
+          "source": "5_red_eyes.mov\nMF h264, 3840x2160, 59.69 Fps\n00:00:18.870",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053531357,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17_1\\8_tracking_fish.MOV",
-          "source": "8_tracking_fish.MOV\nAVF 'avc1', 1920x1080, 24.00 Fps\n00:00:10.417",
+          "source": "8_tracking_fish.MOV\nMF h264, 1920x1072, 24.00 Fps\n00:00:10.417",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053532169,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17_1\\BV_Jardin_Chrom.mp4",
-          "source": "BV_Jardin_Chrom.mp4\nAVF 'avc1', 1920x1080, 24.00 Fps\n00:00:08.000",
+          "source": "BV_Jardin_Chrom.mp4\nMF h264, 1920x1080, 24.00 Fps\n00:00:08.000",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053532549,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17_1\\BV_Jardin_Slices.mp4",
-          "source": "BV_Jardin_Slices.mp4\nAVF 'avc1', 1920x1080, 24.00 Fps\n00:00:08.000",
+          "source": "BV_Jardin_Slices.mp4\nMF h264, 1920x1080, 24.00 Fps\n00:00:08.000",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053532929,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17_1\\Slow Mo Red 1.mov",
-          "source": "Slow Mo Red 1.mov\nAVF H.264, 3840x2160, 60.00 Fps\n00:00:16.333",
+          "source": "Slow Mo Red 1.mov\nMF h264, 3840x2160, 60.00 Fps\n00:00:16.333",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053533309,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17_1\\Slow Mo Red 2.mov",
-          "source": "Slow Mo Red 2.mov\nAVF H.264, 3840x2160, 60.00 Fps\n00:00:48.750",
+          "source": "Slow Mo Red 2.mov\nMF h264, 3840x2160, 60.00 Fps\n00:00:48.750",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053533689,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17_1\\Slow Mo Red 3.mov",
-          "source": "Slow Mo Red 3.mov\nAVF HEVC, 3840x2160, 60.00 Fps\n00:00:23.266",
+          "source": "Slow Mo Red 3.mov\n",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053534069,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17_1\\Katze_Wasserfall.mov",
-          "source": "Katze_Wasserfall.mov\nAVF Lavc60.31.102 h264_slapi, 1920x1080, 24.00 Fps\n00:00:15.041",
+          "source": "Katze_Wasserfall.mov\nMF h264, 1920x1080, 23.74 Fps\n00:00:15.041",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053534449,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17_1\\TV_Strobo.mov",
-          "source": "TV_Strobo.mov\nAVF 'avc1', 1280x720, 24.00 Fps\n00:00:08.000",
+          "source": "TV_Strobo.mov\nMF h264, 1280x720, 23.75 Fps\n00:00:08.000",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053534829,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 17_1\\Wasserfall.mov",
-          "source": "Wasserfall.mov\nAVF Lavc60.31.102 h264_slapi, 1920x1080, 24.00 Fps\n00:00:15.041",
+          "source": "Wasserfall.mov\nMF h264, 1920x1080, 23.74 Fps\n00:00:15.041",
           "layer_id": 1796053321066
         },
         {
@@ -7092,7 +6563,13 @@
         {
           "id": 1796053479332,
           "path": null,
-          "source": "Test Card",
+          "source": "DeckLink 8K Pro (1) - SDI 1",
+          "layer_id": 1796053323650
+        },
+        {
+          "id": 1796053479364,
+          "path": null,
+          "source": "DeckLink 8K Pro (2) - SDI 3",
           "layer_id": 1796053323650
         },
         {
@@ -7130,6 +6607,12 @@
           "path": null,
           "source": "Video Router",
           "layer_id": 1796053324313
+        },
+        {
+          "id": 1796053479341,
+          "path": "D:\\Flachau_2026_Opening\\02_Flachau_2026\\01_Visuals\\01_Visuals_DJs\\MEDUN FESTIVAL VISUALS 2026\\!MEDUN VISUAL 1.mov",
+          "source": "!MEDUN VISUAL 1.mov\nDXV 3.0 Normal Quality, No Alpha, 1920x1080, 30.00 Fps\n00:00:10.000",
+          "layer_id": 1796053324931
         }
       ],
       "banks": 5
@@ -7185,10 +6668,10 @@
           "layer_name": "Imag Input",
           "column": 1,
           "id": 1796053478766,
-          "name": "Atem Pending | Test Input",
+          "name": "ATEM LIVE SDI 1",
           "video": true,
           "audio": false,
-          "source": "Test Card",
+          "source": "DeckLink 8K Pro (1) - SDI 1",
           "path": null,
           "effects": [
             "Transform"
@@ -7197,6 +6680,44 @@
           "height": 0,
           "role": "input",
           "target": 1796053323650
+        },
+        {
+          "layer_id": 1796053323650,
+          "layer": 7,
+          "layer_name": "Imag Input",
+          "column": 2,
+          "id": 1796053478798,
+          "name": "ATEM LIVE SDI 3",
+          "video": true,
+          "audio": false,
+          "source": "DeckLink 8K Pro (2) - SDI 3",
+          "path": null,
+          "effects": [
+            "Transform"
+          ],
+          "width": 0,
+          "height": 0,
+          "role": "input",
+          "target": 1796053323650
+        },
+        {
+          "layer_id": 1796053324931,
+          "layer": 9,
+          "layer_name": "Imag Overlay",
+          "column": 1,
+          "id": 1796053478775,
+          "name": "IMAG MIX Slashy Disco",
+          "video": true,
+          "audio": false,
+          "source": "230407_rotation.mov\nProRes 4444, 1920x1080, 30.00 Fps\n00:00:04.033",
+          "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 18\\230407_rotation.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "imag_overlay",
+          "target": 1796053324931
         }
       ],
       "mainCamera": {
@@ -7496,7 +7017,13 @@
         {
           "id": 1796053478766,
           "path": null,
-          "source": "Test Card",
+          "source": "DeckLink 8K Pro (1) - SDI 1",
+          "layer_id": 1796053323650
+        },
+        {
+          "id": 1796053478798,
+          "path": null,
+          "source": "DeckLink 8K Pro (2) - SDI 3",
           "layer_id": 1796053323650
         },
         {
@@ -7534,6 +7061,12 @@
           "path": null,
           "source": "Video Router",
           "layer_id": 1796053324313
+        },
+        {
+          "id": 1796053478775,
+          "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 18\\230407_rotation.mov",
+          "source": "230407_rotation.mov\nProRes 4444, 1920x1080, 30.00 Fps\n00:00:04.033",
+          "layer_id": 1796053324931
         }
       ],
       "banks": 1
@@ -8173,15 +7706,15 @@
           "target": 1796053321066
         },
         {
-          "layer_id": 1796053322729,
-          "layer": 6,
-          "layer_name": "Imag Fallback",
+          "layer_id": 1796053323650,
+          "layer": 7,
+          "layer_name": "Imag Input",
           "column": 1,
-          "id": 1796053478200,
-          "name": "Atem Pending | Test Input",
+          "id": 1796053478205,
+          "name": "ATEM LIVE SDI 1",
           "video": true,
           "audio": false,
-          "source": "Test Card",
+          "source": "DeckLink 8K Pro (1) - SDI 1",
           "path": null,
           "effects": [
             "Transform"
@@ -8195,115 +7728,21 @@
           "layer_id": 1796053323650,
           "layer": 7,
           "layer_name": "Imag Input",
-          "column": 11,
-          "id": 1796053478493,
-          "name": "Portrait Backing - Black",
+          "column": 2,
+          "id": 1796053478234,
+          "name": "ATEM LIVE SDI 3",
           "video": true,
           "audio": false,
-          "source": "Solid Color",
+          "source": "DeckLink 8K Pro (2) - SDI 3",
           "path": null,
           "effects": [
+            "Saturation",
             "Transform"
           ],
           "width": 0,
           "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053323650,
-          "layer": 7,
-          "layer_name": "Imag Input",
-          "column": 12,
-          "id": 1796053478502,
-          "name": "Portrait Backing - Black",
-          "video": true,
-          "audio": false,
-          "source": "Solid Color",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053323650,
-          "layer": 7,
-          "layer_name": "Imag Input",
-          "column": 13,
-          "id": 1796053478511,
-          "name": "Portrait Backing - Black",
-          "video": true,
-          "audio": false,
-          "source": "Solid Color",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053323650,
-          "layer": 7,
-          "layer_name": "Imag Input",
-          "column": 14,
-          "id": 1796053478520,
-          "name": "Portrait Backing - Black",
-          "video": true,
-          "audio": false,
-          "source": "Solid Color",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053323650,
-          "layer": 7,
-          "layer_name": "Imag Input",
-          "column": 15,
-          "id": 1796053478529,
-          "name": "Portrait Backing - Black",
-          "video": true,
-          "audio": false,
-          "source": "Solid Color",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
-        },
-        {
-          "layer_id": 1796053323650,
-          "layer": 7,
-          "layer_name": "Imag Input",
-          "column": 16,
-          "id": 1796053643872,
-          "name": "Portrait Backing - Black",
-          "video": true,
-          "audio": false,
-          "source": "Solid Color",
-          "path": null,
-          "effects": [
-            "Transform"
-          ],
-          "width": 0,
-          "height": 0,
-          "role": "imag_overlay",
-          "target": 1796053324931
+          "role": "input",
+          "target": 1796053323650
         },
         {
           "layer_id": 1796053324931,
@@ -8321,7 +7760,7 @@
           ],
           "width": 2160,
           "height": 3840,
-          "role": "imag",
+          "role": "imag_overlay",
           "target": 1796053324931
         },
         {
@@ -8340,7 +7779,7 @@
           ],
           "width": 2160,
           "height": 3840,
-          "role": "imag",
+          "role": "imag_overlay",
           "target": 1796053324931
         },
         {
@@ -8359,7 +7798,7 @@
           ],
           "width": 2160,
           "height": 3840,
-          "role": "imag",
+          "role": "imag_overlay",
           "target": 1796053324931
         },
         {
@@ -8378,7 +7817,7 @@
           ],
           "width": 2160,
           "height": 3840,
-          "role": "imag",
+          "role": "imag_overlay",
           "target": 1796053324931
         },
         {
@@ -8397,7 +7836,7 @@
           ],
           "width": 2160,
           "height": 3840,
-          "role": "imag",
+          "role": "imag_overlay",
           "target": 1796053324931
         },
         {
@@ -8416,7 +7855,7 @@
           ],
           "width": 2160,
           "height": 3840,
-          "role": "imag",
+          "role": "imag_overlay",
           "target": 1796053324931
         }
       ],
@@ -8909,13 +8348,13 @@
         {
           "id": 1796053478205,
           "path": null,
-          "source": "Video Router",
+          "source": "DeckLink 8K Pro (1) - SDI 1",
           "layer_id": 1796053323650
         },
         {
           "id": 1796053478234,
           "path": null,
-          "source": "Video Router",
+          "source": "DeckLink 8K Pro (2) - SDI 3",
           "layer_id": 1796053323650
         },
         {
@@ -11025,10 +10464,10 @@
           "layer_name": "Imag Input",
           "column": 1,
           "id": 1796053477634,
-          "name": "Atem Pending | Test Input",
+          "name": "ATEM LIVE SDI 1",
           "video": true,
           "audio": false,
-          "source": "Test Card",
+          "source": "DeckLink 8K Pro (1) - SDI 1",
           "path": null,
           "effects": [
             "Transform"
@@ -11037,6 +10476,44 @@
           "height": 0,
           "role": "input",
           "target": 1796053323650
+        },
+        {
+          "layer_id": 1796053323650,
+          "layer": 7,
+          "layer_name": "Imag Input",
+          "column": 2,
+          "id": 1796053477666,
+          "name": "ATEM LIVE SDI 3",
+          "video": true,
+          "audio": false,
+          "source": "DeckLink 8K Pro (2) - SDI 3",
+          "path": null,
+          "effects": [
+            "Transform"
+          ],
+          "width": 0,
+          "height": 0,
+          "role": "input",
+          "target": 1796053323650
+        },
+        {
+          "layer_id": 1796053324931,
+          "layer": 9,
+          "layer_name": "Imag Overlay",
+          "column": 1,
+          "id": 1796053477643,
+          "name": "IMAG MIX Toby Romeo",
+          "video": true,
+          "audio": true,
+          "source": "B_Donut.mp4\nMF h264, 1920x1080, 29.97 Fps\n00:00:10.581",
+          "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Donut.mp4",
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080,
+          "role": "imag_overlay",
+          "target": 1796053324931
         }
       ],
       "mainCamera": {
@@ -11282,631 +10759,631 @@
         {
           "id": 1796053477921,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Donut.mp4",
-          "source": "B_Donut.mp4\nAVF AVC Coding, 1920x1080, 29.97 Fps\n00:00:10.543",
+          "source": "B_Donut.mp4\nMF h264, 1920x1080, 29.97 Fps\n00:00:10.581",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053477930,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Geometric_1.mp4",
-          "source": "B_Geometric_1.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:10.039",
+          "source": "B_Geometric_1.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:10.069",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053477939,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Geometric_2.mp4",
-          "source": "B_Geometric_2.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:10.039",
+          "source": "B_Geometric_2.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:10.069",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053477948,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Geometric_3.mp4",
-          "source": "B_Geometric_3.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:10.039",
+          "source": "B_Geometric_3.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:10.069",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053477957,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Orbit_blue-yellow.mp4",
-          "source": "B_Orbit_blue-yellow.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.960",
+          "source": "B_Orbit_blue-yellow.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.984",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705238,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Orbit_blue.mp4",
-          "source": "B_Orbit_blue.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.960",
+          "source": "B_Orbit_blue.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.984",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705257,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Orbit_mint.mp4",
-          "source": "B_Orbit_mint.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.960",
+          "source": "B_Orbit_mint.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.984",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705276,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Orbit_pink.mp4",
-          "source": "B_Orbit_pink.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.960",
+          "source": "B_Orbit_pink.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.984",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705295,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Orbit_red-mint.mp4",
-          "source": "B_Orbit_red-mint.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.960",
+          "source": "B_Orbit_red-mint.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.984",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705314,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Orbit_red.mp4",
-          "source": "B_Orbit_red.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.960",
+          "source": "B_Orbit_red.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.984",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705333,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Orbit_yellow-pink.mp4",
-          "source": "B_Orbit_yellow-pink.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.960",
+          "source": "B_Orbit_yellow-pink.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.984",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705352,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Orbit_yellow.mp4",
-          "source": "B_Orbit_yellow.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.960",
+          "source": "B_Orbit_yellow.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.984",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705371,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_StopMotion4.mp4",
-          "source": "B_StopMotion4.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:03.080",
+          "source": "B_StopMotion4.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:03.114",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705390,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_StopMotion_1.mp4",
-          "source": "B_StopMotion_1.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:04.080",
+          "source": "B_StopMotion_1.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:04.117",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705409,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_StopMotion_2.mp4",
-          "source": "B_StopMotion_2.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:08.600",
+          "source": "B_StopMotion_2.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:08.640",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705428,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_StopMotion_3.mp4",
-          "source": "B_StopMotion_3.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:04.320",
+          "source": "B_StopMotion_3.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:04.352",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705447,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_StopMotion_5.mp4",
-          "source": "B_StopMotion_5.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:10.440",
+          "source": "B_StopMotion_5.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:10.474",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705466,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Tunnel2_darkblue.mp4",
-          "source": "B_Tunnel2_darkblue.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:16.640",
+          "source": "B_Tunnel2_darkblue.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:16.661",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705485,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Tunnel2_lightblue.mp4",
-          "source": "B_Tunnel2_lightblue.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:16.640",
+          "source": "B_Tunnel2_lightblue.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:16.661",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705504,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Tunnel2_mint.mp4",
-          "source": "B_Tunnel2_mint.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:16.640",
+          "source": "B_Tunnel2_mint.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:16.661",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705523,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Tunnel2_pink.mp4",
-          "source": "B_Tunnel2_pink.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:16.640",
+          "source": "B_Tunnel2_pink.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:16.661",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705542,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Tunnel2_red.mp4",
-          "source": "B_Tunnel2_red.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:16.640",
+          "source": "B_Tunnel2_red.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:16.661",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705561,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Tunnel2_yellow.mp4",
-          "source": "B_Tunnel2_yellow.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:16.640",
+          "source": "B_Tunnel2_yellow.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:16.661",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705580,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Tunnel3_darkblue.mp4",
-          "source": "B_Tunnel3_darkblue.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:10.000",
+          "source": "B_Tunnel3_darkblue.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:10.026",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705599,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Tunnel3_lightblue.mp4",
-          "source": "B_Tunnel3_lightblue.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:10.000",
+          "source": "B_Tunnel3_lightblue.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:10.026",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705618,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Tunnel3_mint.mp4",
-          "source": "B_Tunnel3_mint.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:10.000",
+          "source": "B_Tunnel3_mint.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:10.026",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705637,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Tunnel3_pink.mp4",
-          "source": "B_Tunnel3_pink.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:10.000",
+          "source": "B_Tunnel3_pink.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:10.026",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705656,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Tunnel3_red.mp4",
-          "source": "B_Tunnel3_red.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:10.000",
+          "source": "B_Tunnel3_red.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:10.026",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705675,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Tunnel3_yellow.mp4",
-          "source": "B_Tunnel3_yellow.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:10.000",
+          "source": "B_Tunnel3_yellow.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:10.026",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705694,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Tunnel_black.mp4",
-          "source": "B_Tunnel_black.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:16.640",
+          "source": "B_Tunnel_black.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:16.661",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705713,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Tunnel_blue.mp4",
-          "source": "B_Tunnel_blue.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:16.640",
+          "source": "B_Tunnel_blue.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:16.661",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705732,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Tunnel_mint.mp4",
-          "source": "B_Tunnel_mint.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:16.640",
+          "source": "B_Tunnel_mint.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:16.661",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705751,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Tunnel_orange.mp4",
-          "source": "B_Tunnel_orange.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:16.640",
+          "source": "B_Tunnel_orange.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:16.661",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705770,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Tunnel_pink.mp4",
-          "source": "B_Tunnel_pink.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:16.640",
+          "source": "B_Tunnel_pink.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:16.661",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705789,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Tunnel_violet.mp4",
-          "source": "B_Tunnel_violet.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:16.640",
+          "source": "B_Tunnel_violet.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:16.661",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705808,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Tunnel_white.mp4",
-          "source": "B_Tunnel_white.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:16.640",
+          "source": "B_Tunnel_white.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:16.661",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705827,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Tunnel_yellow.mp4",
-          "source": "B_Tunnel_yellow.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:16.640",
+          "source": "B_Tunnel_yellow.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:16.661",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705846,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\A_Head1_1.mp4",
-          "source": "A_Head1_1.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:08.000",
+          "source": "A_Head1_1.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:08.021",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705865,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\A_Head1_2.mp4",
-          "source": "A_Head1_2.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:08.000",
+          "source": "A_Head1_2.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:08.021",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705884,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\A_Head1_3.mp4",
-          "source": "A_Head1_3.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:08.000",
+          "source": "A_Head1_3.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:08.021",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705903,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\A_Head2_1.mp4",
-          "source": "A_Head2_1.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:08.000",
+          "source": "A_Head2_1.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:08.021",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705922,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\A_Head2_2.mp4",
-          "source": "A_Head2_2.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:08.000",
+          "source": "A_Head2_2.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:08.021",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705941,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\A_Head2_3.mp4",
-          "source": "A_Head2_3.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:08.000",
+          "source": "A_Head2_3.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:08.021",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705960,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\A_Head3_1.mp4",
-          "source": "A_Head3_1.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:08.000",
+          "source": "A_Head3_1.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:08.021",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705979,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\A_Head3_2.mp4",
-          "source": "A_Head3_2.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:08.000",
+          "source": "A_Head3_2.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:08.021",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053705998,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\A_Head3_3.mp4",
-          "source": "A_Head3_3.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:08.000",
+          "source": "A_Head3_3.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:08.021",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053706017,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\A_Head4_1.mp4",
-          "source": "A_Head4_1.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:08.000",
+          "source": "A_Head4_1.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:08.021",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053706036,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\A_Head4_2.mp4",
-          "source": "A_Head4_2.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:08.000",
+          "source": "A_Head4_2.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:08.021",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053706055,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\A_Head4_3.mp4",
-          "source": "A_Head4_3.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:08.000",
+          "source": "A_Head4_3.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:08.021",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053706074,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\A_Heart.mp4",
-          "source": "A_Heart.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:08.000",
+          "source": "A_Heart.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:08.021",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053706093,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\A_Logo_1.mp4",
-          "source": "A_Logo_1.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:17.480",
+          "source": "A_Logo_1.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:17.514",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053706112,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\A_Logo_2.mp4",
-          "source": "A_Logo_2.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:17.440",
+          "source": "A_Logo_2.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:17.472",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053706420,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\A_Statue.mp4",
-          "source": "A_Statue.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:07.200",
+          "source": "A_Statue.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:07.232",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053706800,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\A_Tube_1.mp4",
-          "source": "A_Tube_1.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "source": "A_Tube_1.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:02.026",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053707180,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\A_Tube_2.mp4",
-          "source": "A_Tube_2.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "source": "A_Tube_2.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:02.026",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053707560,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\A_Tube_3.mp4",
-          "source": "A_Tube_3.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "source": "A_Tube_3.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:02.026",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053707940,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\A_Tube_4.mp4",
-          "source": "A_Tube_4.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "source": "A_Tube_4.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:02.026",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053708320,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\A_Tube_5.mp4",
-          "source": "A_Tube_5.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "source": "A_Tube_5.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:02.026",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053708700,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\A_Tube_6.mp4",
-          "source": "A_Tube_6.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "source": "A_Tube_6.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:02.026",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053709080,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\A_Tube_7.mp4",
-          "source": "A_Tube_7.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "source": "A_Tube_7.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:02.026",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053709460,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\A_Tube_8.mp4",
-          "source": "A_Tube_8.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:02.000",
+          "source": "A_Tube_8.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:02.026",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053709840,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\A_WildShapes.mp4",
-          "source": "A_WildShapes.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:04.240",
+          "source": "A_WildShapes.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:04.266",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053710220,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\L_Glitch_symbol.mp4",
-          "source": "L_Glitch_symbol.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:04.600",
+          "source": "L_Glitch_symbol.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:04.629",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053710600,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\L_Glitch_text.mp4",
-          "source": "L_Glitch_text.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:04.600",
+          "source": "L_Glitch_text.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:04.629",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053710980,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\L_Grunge2_1.mp4",
-          "source": "L_Grunge2_1.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.600",
+          "source": "L_Grunge2_1.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.621",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053711360,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\L_Grunge2_2.mp4",
-          "source": "L_Grunge2_2.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.600",
+          "source": "L_Grunge2_2.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.621",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053711740,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\L_Grunge2_3.mp4",
-          "source": "L_Grunge2_3.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.600",
+          "source": "L_Grunge2_3.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.621",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053712120,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\L_Grunge2_4.mp4",
-          "source": "L_Grunge2_4.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.600",
+          "source": "L_Grunge2_4.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.621",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053712500,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\L_Grunge2_5.mp4",
-          "source": "L_Grunge2_5.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.600",
+          "source": "L_Grunge2_5.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.621",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053712880,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\L_Grunge2_6.mp4",
-          "source": "L_Grunge2_6.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.600",
+          "source": "L_Grunge2_6.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.621",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053713260,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\L_Grunge2_7.mp4",
-          "source": "L_Grunge2_7.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.600",
+          "source": "L_Grunge2_7.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.621",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053713640,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\L_Grunge3_1.mp4",
-          "source": "L_Grunge3_1.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.600",
+          "source": "L_Grunge3_1.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.621",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053714020,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\L_Grunge3_2.mp4",
-          "source": "L_Grunge3_2.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.600",
+          "source": "L_Grunge3_2.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.621",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053714400,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\L_Grunge3_3.mp4",
-          "source": "L_Grunge3_3.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.600",
+          "source": "L_Grunge3_3.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.621",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053714780,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\L_Grunge3_4.mp4",
-          "source": "L_Grunge3_4.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.600",
+          "source": "L_Grunge3_4.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.621",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053715160,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\L_Grunge3_5.mp4",
-          "source": "L_Grunge3_5.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.600",
+          "source": "L_Grunge3_5.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.621",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053715540,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\L_Grunge3_6.mp4",
-          "source": "L_Grunge3_6.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.600",
+          "source": "L_Grunge3_6.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.621",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053715920,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\L_Grunge3_7.mp4",
-          "source": "L_Grunge3_7.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.600",
+          "source": "L_Grunge3_7.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.621",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053716300,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\L_Grunge_2.mp4",
-          "source": "L_Grunge_2.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.600",
+          "source": "L_Grunge_2.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.621",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053716680,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\L_Grunge_3.mp4",
-          "source": "L_Grunge_3.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.600",
+          "source": "L_Grunge_3.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.621",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053717060,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\L_Grunge_4.mp4",
-          "source": "L_Grunge_4.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.600",
+          "source": "L_Grunge_4.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.621",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053717440,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\L_Grunge_5.mp4",
-          "source": "L_Grunge_5.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.600",
+          "source": "L_Grunge_5.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.621",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053717820,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\L_Grunge_6.mp4",
-          "source": "L_Grunge_6.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.600",
+          "source": "L_Grunge_6.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.621",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053718200,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\L_Grunge_7.mp4",
-          "source": "L_Grunge_7.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.600",
+          "source": "L_Grunge_7.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.621",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053718580,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\L_Gunge_1.mp4",
-          "source": "L_Gunge_1.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.600",
+          "source": "L_Gunge_1.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.621",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053718960,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\L_Logo_symbol.mp4",
-          "source": "L_Logo_symbol.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:05.000",
+          "source": "L_Logo_symbol.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:05.034",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053720204,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\L_Logo_text.mp4",
-          "source": "L_Logo_text.mp4\nAVF AVC Coding, 1920x1080, 25.00 Fps\n00:00:09.600",
+          "source": "L_Logo_text.mp4\nMF h264, 1920x1080, 25.00 Fps\n00:00:09.621",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053720584,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\Code Side 1.mp4",
-          "source": "Code Side 1.mp4\nAVF AVC Coding, 3840x2160, 25.00 Fps\n00:00:03.520",
+          "source": "Code Side 1.mp4\nMF h264, 3840x2160, 25.00 Fps\n00:00:03.541",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053720964,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\Code Side 2.mp4",
-          "source": "Code Side 2.mp4\nAVF AVC Coding, 3840x2160, 25.00 Fps\n00:00:03.520",
+          "source": "Code Side 2.mp4\nMF h264, 3840x2160, 25.00 Fps\n00:00:03.541",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053721344,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\Code Side 3.mp4",
-          "source": "Code Side 3.mp4\nAVF AVC Coding, 3840x2160, 25.00 Fps\n00:00:03.279",
+          "source": "Code Side 3.mp4\nMF h264, 3840x2160, 25.00 Fps\n00:00:03.306",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053721724,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\Look Down 1.mp4",
-          "source": "Look Down 1.mp4\nAVF AVC Coding, 3840x2160, 25.00 Fps\n00:00:08.720",
+          "source": "Look Down 1.mp4\nMF h264, 3840x2160, 25.00 Fps\n00:00:08.746",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053722104,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\Look Down Glitch.mp4",
-          "source": "Look Down Glitch.mp4\nAVF AVC Coding, 3840x2160, 25.00 Fps\n00:00:04.400",
+          "source": "Look Down Glitch.mp4\nMF h264, 3840x2160, 25.00 Fps\n00:00:04.437",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053722484,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\Look Sideways 1.mp4",
-          "source": "Look Sideways 1.mp4\nAVF AVC Coding, 3840x2160, 25.00 Fps\n00:00:04.480",
+          "source": "Look Sideways 1.mp4\nMF h264, 3840x2160, 25.00 Fps\n00:00:04.501",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053722864,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\Look Straight 1.mp4",
-          "source": "Look Straight 1.mp4\nAVF AVC Coding, 3840x2160, 25.00 Fps\n00:00:04.160",
+          "source": "Look Straight 1.mp4\nMF h264, 3840x2160, 25.00 Fps\n00:00:04.181",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053723244,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\Look Straight 2.mp4",
-          "source": "Look Straight 2.mp4\nAVF AVC Coding, 3840x2160, 25.00 Fps\n00:00:09.360",
+          "source": "Look Straight 2.mp4\nMF h264, 3840x2160, 25.00 Fps\n00:00:09.386",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053723624,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\Look Straight 3.mp4",
-          "source": "Look Straight 3.mp4\nAVF AVC Coding, 3840x2160, 25.00 Fps\n00:00:10.240",
+          "source": "Look Straight 3.mp4\nMF h264, 3840x2160, 25.00 Fps\n00:00:10.261",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053724004,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\Look Up 1.mp4",
-          "source": "Look Up 1.mp4\nAVF AVC Coding, 3840x2160, 25.00 Fps\n00:00:01.920",
+          "source": "Look Up 1.mp4\nMF h264, 3840x2160, 25.00 Fps\n00:00:01.941",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053724384,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\Look Up 2.mp4",
-          "source": "Look Up 2.mp4\nAVF AVC Coding, 3840x2160, 25.00 Fps\n00:00:03.160",
+          "source": "Look Up 2.mp4\nMF h264, 3840x2160, 25.00 Fps\n00:00:03.200",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053724764,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\Matrix.mp4",
-          "source": "Matrix.mp4\nAVF AVC Coding, 3840x2160, 25.00 Fps\n00:00:05.360",
+          "source": "Matrix.mp4\nMF h264, 3840x2160, 25.00 Fps\n00:00:05.397",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053725144,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\Scream 1.mp4",
-          "source": "Scream 1.mp4\nAVF AVC Coding, 3840x2160, 25.00 Fps\n00:00:04.920",
+          "source": "Scream 1.mp4\nMF h264, 3840x2160, 25.00 Fps\n00:00:04.949",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053725524,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\Scream 2.mp4",
-          "source": "Scream 2.mp4\nAVF AVC Coding, 3840x2160, 25.00 Fps\n00:00:04.920",
+          "source": "Scream 2.mp4\nMF h264, 3840x2160, 25.00 Fps\n00:00:04.949",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053725904,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\Scream 3.mp4",
-          "source": "Scream 3.mp4\nAVF AVC Coding, 3840x2160, 25.00 Fps\n00:00:04.920",
+          "source": "Scream 3.mp4\nMF h264, 3840x2160, 25.00 Fps\n00:00:04.949",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053726284,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\Three-Sixty 1.mp4",
-          "source": "Three-Sixty 1.mp4\nAVF AVC Coding, 3840x2160, 25.00 Fps\n00:00:09.600",
+          "source": "Three-Sixty 1.mp4\nMF h264, 3840x2160, 25.00 Fps\n00:00:09.621",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053726664,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\Three-Sixty 2.mp4",
-          "source": "Three-Sixty 2.mp4\nAVF AVC Coding, 3840x2160, 25.00 Fps\n00:00:09.600",
+          "source": "Three-Sixty 2.mp4\nMF h264, 3840x2160, 25.00 Fps\n00:00:09.621",
           "layer_id": 1796053321066
         },
         {
           "id": 1796053727044,
           "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\Three-Sixty 3.mp4",
-          "source": "Three-Sixty 3.mp4\nAVF AVC Coding, 3840x2160, 25.00 Fps\n00:00:09.600",
+          "source": "Three-Sixty 3.mp4\nMF h264, 3840x2160, 25.00 Fps\n00:00:09.621",
           "layer_id": 1796053321066
         },
         {
@@ -11954,7 +11431,13 @@
         {
           "id": 1796053477634,
           "path": null,
-          "source": "Test Card",
+          "source": "DeckLink 8K Pro (1) - SDI 1",
+          "layer_id": 1796053323650
+        },
+        {
+          "id": 1796053477666,
+          "path": null,
+          "source": "DeckLink 8K Pro (2) - SDI 3",
           "layer_id": 1796053323650
         },
         {
@@ -11992,6 +11475,12 @@
           "path": null,
           "source": "Video Router",
           "layer_id": 1796053324313
+        },
+        {
+          "id": 1796053477643,
+          "path": "D:\\Flachau_2026_Opening\\01_Resolume_Show\\Media\\Sat 20\\B_Donut.mp4",
+          "source": "B_Donut.mp4\nMF h264, 1920x1080, 29.97 Fps\n00:00:10.581",
+          "layer_id": 1796053324931
         }
       ],
       "banks": 9
@@ -12597,10 +12086,29 @@
           "layer_name": "Imag Input",
           "column": 1,
           "id": 1796286122039,
-          "name": "Atem Pending | Test Input",
+          "name": "ATEM LIVE SDI 1",
           "video": true,
           "audio": false,
-          "source": "Test Card",
+          "source": "DeckLink 8K Pro (1) - SDI 1",
+          "path": null,
+          "effects": [
+            "Transform"
+          ],
+          "width": 0,
+          "height": 0,
+          "role": "input",
+          "target": 1796053323650
+        },
+        {
+          "layer_id": 1796053323650,
+          "layer": 7,
+          "layer_name": "Imag Input",
+          "column": 2,
+          "id": 1796286122071,
+          "name": "ATEM LIVE SDI 3",
+          "video": true,
+          "audio": false,
+          "source": "DeckLink 8K Pro (2) - SDI 3",
           "path": null,
           "effects": [
             "Transform"
@@ -12944,7 +12452,13 @@
         {
           "id": 1796286122039,
           "path": null,
-          "source": "Test Card",
+          "source": "DeckLink 8K Pro (1) - SDI 1",
+          "layer_id": 1796053323650
+        },
+        {
+          "id": 1796286122071,
+          "path": null,
+          "source": "DeckLink 8K Pro (2) - SDI 3",
           "layer_id": 1796053323650
         },
         {
@@ -13188,6 +12702,25 @@
           "height": 0,
           "role": "input",
           "target": 1796053323650
+        },
+        {
+          "layer_id": 1796053324931,
+          "layer": 9,
+          "layer_name": "Imag Overlay",
+          "column": 1,
+          "id": 1796286123062,
+          "name": "IMAG MIX LOONA",
+          "video": true,
+          "audio": false,
+          "source": "LOONA LOGO WHITE.png\nPNG, 5712x2500",
+          "path": "D:\\Flachau_2026_Opening\\02_Flachau_2026\\02_Visulas_Freitag\\03_Loona\\Logos\\LOONA LOGO WHITE.png",
+          "effects": [
+            "Transform"
+          ],
+          "width": 5712,
+          "height": 2500,
+          "role": "imag_overlay",
+          "target": 1796053324931
         }
       ],
       "mainCamera": {
@@ -13567,6 +13100,12 @@
           "path": null,
           "source": "Video Router",
           "layer_id": 1796053324313
+        },
+        {
+          "id": 1796286123062,
+          "path": "D:\\Flachau_2026_Opening\\02_Flachau_2026\\02_Visulas_Freitag\\03_Loona\\Logos\\LOONA LOGO WHITE.png",
+          "source": "LOONA LOGO WHITE.png\nPNG, 5712x2500",
+          "layer_id": 1796053324931
         }
       ],
       "banks": 1
@@ -15553,10 +15092,268 @@
           "height": 0,
           "role": "input",
           "target": 1796053323650
+        },
+        {
+          "layer_id": 1796053324931,
+          "layer": 9,
+          "layer_name": "Imag Overlay",
+          "column": 1,
+          "id": 1796286266285,
+          "name": "IMAG MIX VJ Reserve",
+          "video": true,
+          "audio": false,
+          "source": "7020154_Disco_Fantasy_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:10.000",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020154_Disco_Fantasy_3840x2160.mov",
+          "effects": [
+            "Transform"
+          ],
+          "width": 3840,
+          "height": 2160,
+          "role": "imag_overlay",
+          "target": 1796053324931
         }
       ],
-      "mainCamera": {},
-      "imagCamera": {},
+      "mainCamera": {
+        "0": {
+          "layer_id": 1796053324313,
+          "layer": 8,
+          "layer_name": "Imag Looks",
+          "column": 1,
+          "id": 1796286266281,
+          "name": "Camera Clean",
+          "video": true,
+          "audio": false,
+          "source": "Video Router",
+          "path": null,
+          "effects": [
+            "Transform"
+          ],
+          "width": 0,
+          "height": 0
+        },
+        "1": {
+          "layer_id": 1796053324313,
+          "layer": 8,
+          "layer_name": "Imag Looks",
+          "column": 2,
+          "id": 1796286266299,
+          "name": "Camera Mono",
+          "video": true,
+          "audio": false,
+          "source": "Video Router",
+          "path": null,
+          "effects": [
+            "Transform",
+            "Saturation"
+          ],
+          "width": 0,
+          "height": 0
+        },
+        "2": {
+          "layer_id": 1796053324313,
+          "layer": 8,
+          "layer_name": "Imag Looks",
+          "column": 3,
+          "id": 1796286266321,
+          "name": "Camera Echo",
+          "video": true,
+          "audio": false,
+          "source": "Video Router",
+          "path": null,
+          "effects": [
+            "Transform",
+            "Trails",
+            "Colorize"
+          ],
+          "width": 0,
+          "height": 0
+        },
+        "3": {
+          "layer_id": 1796053324313,
+          "layer": 8,
+          "layer_name": "Imag Looks",
+          "column": 4,
+          "id": 1796286266347,
+          "name": "Camera Prism",
+          "video": true,
+          "audio": false,
+          "source": "Video Router",
+          "path": null,
+          "effects": [
+            "Transform",
+            "Mirror",
+            "Kaleidoscope"
+          ],
+          "width": 0,
+          "height": 0
+        },
+        "4": {
+          "layer_id": 1796053324313,
+          "layer": 8,
+          "layer_name": "Imag Looks",
+          "column": 5,
+          "id": 1796286266373,
+          "name": "Camera RGB Stutter",
+          "video": true,
+          "audio": false,
+          "source": "Video Router",
+          "path": null,
+          "effects": [
+            "Transform",
+            "Shift RGB",
+            "Stop Motion"
+          ],
+          "width": 0,
+          "height": 0
+        },
+        "5": {
+          "layer_id": 1796053324313,
+          "layer": 8,
+          "layer_name": "Imag Looks",
+          "column": 6,
+          "id": 1796286266399,
+          "name": "Camera Freeze Hold",
+          "video": true,
+          "audio": false,
+          "source": "Video Router",
+          "path": null,
+          "effects": [
+            "Transform",
+            "Freeze"
+          ],
+          "width": 0,
+          "height": 0
+        },
+        "6": {
+          "layer_id": 1796053324313,
+          "layer": 8,
+          "layer_name": "Imag Looks",
+          "column": 1,
+          "id": 1796286266281,
+          "name": "Camera Clean",
+          "video": true,
+          "audio": false,
+          "source": "Video Router",
+          "path": null,
+          "effects": [
+            "Transform"
+          ],
+          "width": 0,
+          "height": 0
+        }
+      },
+      "imagCamera": {
+        "0": {
+          "layer_id": 1796053324313,
+          "layer": 8,
+          "layer_name": "Imag Looks",
+          "column": 1,
+          "id": 1796286266281,
+          "name": "Camera Clean",
+          "video": true,
+          "audio": false,
+          "source": "Video Router",
+          "path": null,
+          "effects": [
+            "Transform"
+          ],
+          "width": 0,
+          "height": 0
+        },
+        "1": {
+          "layer_id": 1796053324313,
+          "layer": 8,
+          "layer_name": "Imag Looks",
+          "column": 2,
+          "id": 1796286266299,
+          "name": "Camera Mono",
+          "video": true,
+          "audio": false,
+          "source": "Video Router",
+          "path": null,
+          "effects": [
+            "Transform",
+            "Saturation"
+          ],
+          "width": 0,
+          "height": 0
+        },
+        "2": {
+          "layer_id": 1796053324313,
+          "layer": 8,
+          "layer_name": "Imag Looks",
+          "column": 3,
+          "id": 1796286266321,
+          "name": "Camera Echo",
+          "video": true,
+          "audio": false,
+          "source": "Video Router",
+          "path": null,
+          "effects": [
+            "Transform",
+            "Trails",
+            "Colorize"
+          ],
+          "width": 0,
+          "height": 0
+        },
+        "3": {
+          "layer_id": 1796053324313,
+          "layer": 8,
+          "layer_name": "Imag Looks",
+          "column": 4,
+          "id": 1796286266347,
+          "name": "Camera Prism",
+          "video": true,
+          "audio": false,
+          "source": "Video Router",
+          "path": null,
+          "effects": [
+            "Transform",
+            "Mirror",
+            "Kaleidoscope"
+          ],
+          "width": 0,
+          "height": 0
+        },
+        "4": {
+          "layer_id": 1796053324313,
+          "layer": 8,
+          "layer_name": "Imag Looks",
+          "column": 5,
+          "id": 1796286266373,
+          "name": "Camera RGB Stutter",
+          "video": true,
+          "audio": false,
+          "source": "Video Router",
+          "path": null,
+          "effects": [
+            "Transform",
+            "Shift RGB",
+            "Stop Motion"
+          ],
+          "width": 0,
+          "height": 0
+        },
+        "5": {
+          "layer_id": 1796053324313,
+          "layer": 8,
+          "layer_name": "Imag Looks",
+          "column": 6,
+          "id": 1796286266399,
+          "name": "Camera Freeze Hold",
+          "video": true,
+          "audio": false,
+          "source": "Video Router",
+          "path": null,
+          "effects": [
+            "Transform",
+            "Freeze"
+          ],
+          "width": 0,
+          "height": 0
+        }
+      },
       "anchors": [
         {
           "id": 1796286266272,
@@ -16226,8 +16023,8 @@
         },
         {
           "id": 1796286266285,
-          "path": null,
-          "source": "Text Block",
+          "path": "D:\\Flachau_2026_Opening\\VJ_loops\\Convert_Resolume\\7020154_Disco_Fantasy_3840x2160.mov",
+          "source": "7020154_Disco_Fantasy_3840x2160.mov\nDXV 3.0 Normal Quality, No Alpha, 3840x2160, 30.00 Fps\n00:00:10.000",
           "layer_id": 1796053324931
         },
         {
@@ -16279,7 +16076,7 @@
           "layer_id": 1796053324931
         }
       ],
-      "banks": 8
+      "banks": 9
     }
   ],
   "ignoredClipNames": 1,
