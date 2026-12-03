@@ -14,6 +14,7 @@ export class PrePostScheduler {
     this.generation = 0;
     this.checking = false;
     this.commanding = false;
+    this.stepping = null;
     this.timer = null;
     this.previousVolume = null;
     this.volumeId = null;
@@ -83,6 +84,24 @@ export class PrePostScheduler {
       throw e;
     } finally { this.commanding = false; }
   }
+  async next() {
+    if (this.commanding) throw new Error('Vor-/Nachprogramm wird bereits umgeschaltet');
+    this.commanding = true;
+    try {
+      while (this.checking) await pause(25);
+      const plan = this.active;
+      if (!plan) throw new Error('Kein Vor-/Nachprogramm aktiv');
+      clearTimeout(this.timer);
+      this.timer = null;
+      if (this.stepping) await this.stepping;
+      if (this.active !== plan) throw new Error('Vor-/Nachprogramm wurde beendet');
+      clearTimeout(this.timer);
+      this.timer = null;
+      this.nextAt = 0;
+      await this.step(this.generation);
+      return this.status();
+    } finally { this.commanding = false; }
+  }
   async start(plan) {
     if (!this.commanding) this.onStart();
     const generation = ++this.generation;
@@ -105,6 +124,12 @@ export class PrePostScheduler {
     await this.step(generation);
   }
   async step(generation) {
+    const pending = this.runStep(generation);
+    this.stepping = pending;
+    try { return await pending; }
+    finally { if (this.stepping === pending) this.stepping = null; }
+  }
+  async runStep(generation) {
     if (generation !== this.generation || !this.active) return;
     const deck = await api('GET', `/composition/decks/by-id/${this.active.deckId}`);
     if (!deck.selected.value) { await this.stop(); return; }
@@ -121,6 +146,7 @@ export class PrePostScheduler {
     if (!variant.centerId) await api('POST', `/composition/layers/by-id/${this.arena.manifest.layers.main}/clear`);
     const at = performance.now();
     await Promise.all([variant.centerId, variant.sideId].filter(Boolean).map(id => api('POST', `/composition/clips/by-id/${id}/connect`)));
+    if (generation !== this.generation || !this.active) return;
     this.lastPosition = entry.position;
     this.lastCycle = this.cycle + 1;
     this.log({prepost: this.active.name, position: entry.position, cycle: this.cycle + 1, variant: this.cycle % entry.variants.length + 1, seconds: variant.seconds});

@@ -61,10 +61,13 @@ async function run(address){
    let result;
    if(['page','cue','camera'].includes(command))await prepost.stop();
    if(command==='prepost'){
-    const names={'fr-before':'FR Vorprogramm','fr-after':'FR Nachprogramm','sa-before':'SA Vorprogramm','sa-after':'SA Nachprogramm'};
-    if(a!=='stop'&&!names[a])throw new Error('Unbekannter Vor-/Nachprogramm-Reiter');
-    await fx.off('all',true);
-    result=await prepost.select(a==='stop'?null:names[a]);
+    if(a==='next')result=await prepost.next();
+    else {
+     const names={'fr-before':'FR Vorprogramm','fr-after':'FR Nachprogramm','sa-before':'SA Vorprogramm','sa-after':'SA Nachprogramm'};
+     if(a!=='stop'&&!names[a])throw new Error('Unbekannter Vor-/Nachprogramm-Reiter');
+     await fx.off('all',true);
+     result=await prepost.select(a==='stop'?null:names[a]);
+    }
    }else if(command==='page'){
     const p=page(a);
     const previous=await arena.state();
