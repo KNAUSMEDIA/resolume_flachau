@@ -92,6 +92,7 @@ for (const plan of schedule.plans) {
   if (before) {
     assert.equal(plan.entries.filter(entry => entry.kind === 'excel').length, 33);
     assert.deepEqual(plan.entries.filter(entry => entry.kind === 'excel').map(entry => entry.excelPosition), Array.from({length: 33}, (_, i) => i + 1));
+    assert(plan.entries.every(entry => entry.variants[0].column === entry.position), `${plan.name}: sichtbare Spaltenfolge weicht vom Ablauf ab`);
   }
   for (const entry of plan.entries) for (const variant of entry.variants) {
     assert(variant.seconds > 0);
@@ -102,6 +103,7 @@ for (const plan of schedule.plans) {
       assert(id && file, `${plan.name} ${entry.position}: ${part} fehlt`);
       const clipStart = compositionText.indexOf(`<Clip name="Clip" uniqueId="${id}"`, deckStart);
       assert(clipStart > deckStart && clipStart < deckEnd, `${plan.name} ${entry.position}: Clip ${id} nicht im Reiter`);
+      assert(compositionText.slice(clipStart, compositionText.indexOf('>', clipStart)).includes(`columnIndex="${variant.column - 1}"`), `${plan.name} ${entry.position}: Clip ${id} in falscher Spalte`);
       const clipEnd = compositionText.indexOf('</Clip>', clipStart);
       assert(compositionText.slice(clipStart, clipEnd).includes(file.replaceAll('&', '&amp;')), `${plan.name} ${entry.position}: ${part}-Pfad stimmt nicht`);
     }
