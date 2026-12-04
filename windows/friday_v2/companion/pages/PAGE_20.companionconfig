@@ -282,7 +282,7 @@
                   "isExpression": false
                 },
                 "color": {
-                  "value": 1522520,
+                  "value": 2374481,
                   "isExpression": false
                 },
                 "borderWidth": {
@@ -339,7 +339,7 @@
                   "isExpression": false
                 },
                 "text": {
-                  "value": "$(custom:kmfri_p20_s0_label)",
+                  "value": "PERF\nFX",
                   "isExpression": false
                 },
                 "color": {
@@ -394,57 +394,37 @@
             "stepExpression": "",
             "rotaryActions": false,
             "canModifyStyleInApis": false,
-            "notes": "Kamera FX Live; Bank 1."
+            "notes": ""
           },
-          "feedbacks": [
-            {
-              "type": "feedback",
-              "id": "42db063f8f6f4815acffe40258084bd8",
-              "connectionId": "internal",
-              "definitionId": "variable_value",
-              "options": {
-                "variable": {
-                  "value": "custom:kmfri_p20_s0_active",
-                  "isExpression": false
-                },
-                "op": {
-                  "value": "eq",
-                  "isExpression": false
-                },
-                "value": {
-                  "value": "1",
-                  "isExpression": false
-                }
-              },
-              "isInverted": {
-                "value": false,
-                "isExpression": false
-              },
-              "styleOverrides": [
-                {
-                  "overrideId": "51188ae943c04cdaad7be4604c078cad",
-                  "elementId": "box0",
-                  "elementProperty": "color",
-                  "override": {
-                    "value": 1475660,
-                    "isExpression": false
-                  }
-                }
-              ]
-            }
-          ],
+          "feedbacks": [],
           "steps": {
             "0": {
               "action_sets": {
                 "down": [
                   {
                     "type": "action",
-                    "id": "cabddd62f0714cb79e99af208d9031d8",
+                    "id": "ee98328a3cda4eb589707fb0f5f44fcb",
+                    "connectionId": "internal",
+                    "definitionId": "set_page",
+                    "options": {
+                      "surfaceId": {
+                        "value": "self",
+                        "isExpression": false
+                      },
+                      "page": {
+                        "value": 21,
+                        "isExpression": false
+                      }
+                    }
+                  },
+                  {
+                    "type": "action",
+                    "id": "5021d17accb5424fa3e60127c10193af",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
                       "customPath": {
-                        "value": "/km/fri/cue/20/$(custom:kmfri_p20_s0_id)",
+                        "value": "/km/fri/page/20",
                         "isExpression": false
                       },
                       "relativeType": {

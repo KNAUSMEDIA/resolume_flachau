@@ -8299,8 +8299,8 @@
           "effects": [
             "Transform"
           ],
-          "width": 1920,
-          "height": 1080
+          "width": 3840,
+          "height": 2160
         },
         {
           "id": 1796385340292,
@@ -8316,8 +8316,8 @@
             "Transform",
             "Saturation"
           ],
-          "width": 1920,
-          "height": 1080
+          "width": 3840,
+          "height": 2160
         },
         {
           "id": 1796385340326,
@@ -8333,8 +8333,8 @@
             "Transform",
             "BrightnessContrast"
           ],
-          "width": 1920,
-          "height": 1080
+          "width": 3840,
+          "height": 2160
         },
         {
           "id": 1796385340358,
@@ -8350,8 +8350,8 @@
             "Transform",
             "Colorize"
           ],
-          "width": 1920,
-          "height": 1080
+          "width": 3840,
+          "height": 2160
         },
         {
           "id": 1796385340390,
@@ -8367,8 +8367,8 @@
             "Transform",
             "Colorize"
           ],
-          "width": 1920,
-          "height": 1080
+          "width": 3840,
+          "height": 2160
         },
         {
           "id": 1796385340419,
@@ -8384,8 +8384,8 @@
             "Transform",
             "ShiftRGB"
           ],
-          "width": 1920,
-          "height": 1080
+          "width": 3840,
+          "height": 2160
         },
         {
           "id": 1796385340444,
@@ -8401,8 +8401,91 @@
             "Transform",
             "Mirror"
           ],
-          "width": 1920,
-          "height": 1080
+          "width": 3840,
+          "height": 2160
+        },
+        {
+          "id": 1796385540897,
+          "name": "FX Random Position",
+          "layer": 4,
+          "layerId": 1796053322106,
+          "column": 8,
+          "path": null,
+          "source": "Video Router",
+          "video": true,
+          "audio": false,
+          "effects": [
+            "Transform"
+          ],
+          "width": 3840,
+          "height": 2160
+        },
+        {
+          "id": 1796385541920,
+          "name": "FX Camera Multiplication",
+          "layer": 4,
+          "layerId": 1796053322106,
+          "column": 9,
+          "path": null,
+          "source": "Video Router",
+          "video": true,
+          "audio": false,
+          "effects": [
+            "Transform",
+            "GridCloner"
+          ],
+          "width": 3840,
+          "height": 2160
+        },
+        {
+          "id": 1796385543897,
+          "name": "FX Flying Camera",
+          "layer": 4,
+          "layerId": 1796053322106,
+          "column": 10,
+          "path": null,
+          "source": "Video Router",
+          "video": true,
+          "audio": false,
+          "effects": [
+            "Transform"
+          ],
+          "width": 3840,
+          "height": 2160
+        },
+        {
+          "id": 1796385544968,
+          "name": "FX Camera Tunnel",
+          "layer": 4,
+          "layerId": 1796053322106,
+          "column": 11,
+          "path": null,
+          "source": "Video Router",
+          "video": true,
+          "audio": false,
+          "effects": [
+            "Transform",
+            "InfiniteZoom"
+          ],
+          "width": 3840,
+          "height": 2160
+        },
+        {
+          "id": 1796385547019,
+          "name": "FX Split & Slice",
+          "layer": 4,
+          "layerId": 1796053322106,
+          "column": 12,
+          "path": null,
+          "source": "Video Router",
+          "video": true,
+          "audio": false,
+          "effects": [
+            "Transform",
+            "ShiftGlitch"
+          ],
+          "width": 3840,
+          "height": 2160
         },
         {
           "id": 1796385340271,
@@ -8433,8 +8516,8 @@
           "effects": [
             "Transform"
           ],
-          "width": 1920,
-          "height": 1080
+          "width": 3840,
+          "height": 2160
         },
         {
           "id": 1796385340306,
@@ -8450,8 +8533,8 @@
             "Transform",
             "BrightnessContrast"
           ],
-          "width": 1920,
-          "height": 1080
+          "width": 3840,
+          "height": 2160
         },
         {
           "id": 1796385340337,
@@ -8467,8 +8550,8 @@
             "Transform",
             "Saturation"
           ],
-          "width": 1920,
-          "height": 1080
+          "width": 3840,
+          "height": 2160
         },
         {
           "id": 1796385340369,
@@ -8484,8 +8567,8 @@
             "Transform",
             "Colorize"
           ],
-          "width": 1920,
-          "height": 1080
+          "width": 3840,
+          "height": 2160
         },
         {
           "id": 1796385340401,
@@ -8501,8 +8584,8 @@
             "Transform",
             "Colorize"
           ],
-          "width": 1920,
-          "height": 1080
+          "width": 3840,
+          "height": 2160
         },
         {
           "id": 1796385340430,
@@ -8518,8 +8601,94 @@
             "Transform",
             "ShiftRGB"
           ],
-          "width": 1920,
-          "height": 1080
+          "width": 3840,
+          "height": 2160
+        },
+        {
+          "id": 1796385549133,
+          "name": "FX Digital Glitch",
+          "layer": 8,
+          "layerId": 1796053324313,
+          "column": 7,
+          "path": null,
+          "source": "Video Router",
+          "video": true,
+          "audio": false,
+          "effects": [
+            "Transform",
+            "ShiftRGB",
+            "ShiftGlitch"
+          ],
+          "width": 3840,
+          "height": 2160
+        },
+        {
+          "id": 1796385552314,
+          "name": "FX Beat Zoom",
+          "layer": 8,
+          "layerId": 1796053324313,
+          "column": 8,
+          "path": null,
+          "source": "Video Router",
+          "video": true,
+          "audio": false,
+          "effects": [
+            "Transform"
+          ],
+          "width": 3840,
+          "height": 2160
+        },
+        {
+          "id": 1796385553483,
+          "name": "FX Mirror Kaleidoscope",
+          "layer": 8,
+          "layerId": 1796053324313,
+          "column": 9,
+          "path": null,
+          "source": "Video Router",
+          "video": true,
+          "audio": false,
+          "effects": [
+            "Transform",
+            "Mirror",
+            "Kaleidoscope"
+          ],
+          "width": 3840,
+          "height": 2160
+        },
+        {
+          "id": 1796385556788,
+          "name": "FX Echo Trails",
+          "layer": 8,
+          "layerId": 1796053324313,
+          "column": 10,
+          "path": null,
+          "source": "Video Router",
+          "video": true,
+          "audio": false,
+          "effects": [
+            "Transform",
+            "Trails"
+          ],
+          "width": 3840,
+          "height": 2160
+        },
+        {
+          "id": 1796385559077,
+          "name": "FX Shake Distortion",
+          "layer": 8,
+          "layerId": 1796053324313,
+          "column": 11,
+          "path": null,
+          "source": "Video Router",
+          "video": true,
+          "audio": false,
+          "effects": [
+            "Transform",
+            "Distortion"
+          ],
+          "width": 3840,
+          "height": 2160
         }
       ]
     }

@@ -9,6 +9,7 @@
     "start": "node controller/bridge.mjs",
     "test": "node tests/strobes.test.mjs",
     "check": "node scripts/validate.mjs",
-    "check:windows": "node scripts/validate-windows.mjs"
+    "check:windows": "node scripts/validate-windows.mjs",
+    "check:camera-fx": "node windows/friday_v2/validate_camera_fx.mjs"
   }
 }

@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "composition": "Flachau_2026_FREITAG_V2",
+  "deckId": 1796385340249,
+  "targets": {
+    "wall": {
+      "layerId": 1796053322106,
+      "groupId": 1796053321007,
+      "clips": {
+        "random": {
+          "id": 1796385540897,
+          "name": "FX Random Position",
+          "column": 8,
+          "effects": [],
+          "defaults": {
+            "Transform": {
+              "Scale": 35
+            }
+          }
+        },
+        "multiply": {
+          "id": 1796385541920,
+          "name": "FX Camera Multiplication",
+          "column": 9,
+          "effects": [
+            "Grid Cloner"
+          ],
+          "defaults": {
+            "GridCloner": {
+              "Columns": 2,
+              "Rows": 2,
+              "Input Scale": 44,
+              "Width": 1,
+              "Height": 1,
+              "Random Shift": 0
+            }
+          }
+        },
+        "flying": {
+          "id": 1796385543897,
+          "name": "FX Flying Camera",
+          "column": 10,
+          "effects": [],
+          "defaults": {
+            "Transform": {
+              "Scale": 36
+            }
+          }
+        },
+        "tunnel": {
+          "id": 1796385544968,
+          "name": "FX Camera Tunnel",
+          "column": 11,
+          "effects": [
+            "Infinite Zoom"
+          ],
+          "defaults": {
+            "Transform": {
+              "Scale": 75
+            },
+            "InfiniteZoom": {
+              "Rotation Speed": 0.08,
+              "Zoom": 0.018,
+              "Range": 2,
+              "Alpha": 0.35,
+              "Num Slices": 4
+            }
+          }
+        },
+        "slice": {
+          "id": 1796385547019,
+          "name": "FX Split & Slice",
+          "column": 12,
+          "effects": [
+            "Shift Glitch"
+          ],
+          "defaults": {
+            "ShiftGlitch": {
+              "Opacity": 0.26,
+              "Frequency": 0.16,
+              "Horizontal": 0.5,
+              "Vertical": 0,
+              "Size": 0.18
+            }
+          }
+        }
+      }
+    },
+    "imag": {
+      "layerId": 1796053324313,
+      "groupId": 1796053322670,
+      "clips": {
+        "glitch": {
+          "id": 1796385549133,
+          "name": "FX Digital Glitch",
+          "column": 7,
+          "effects": [
+            "Shift RGB",
+            "Shift Glitch"
+          ],
+          "defaults": {
+            "ShiftRGB": {
+              "Opacity": 0.25,
+              "Distance": 0.08,
+              "R": 0.04,
+              "G": 0,
+              "B": -0.04
+            },
+            "ShiftGlitch": {
+              "Opacity": 0.16,
+              "Frequency": 0.18,
+              "Horizontal": 0.5,
+              "Size": 0.14
+            }
+          }
+        },
+        "beatzoom": {
+          "id": 1796385552314,
+          "name": "FX Beat Zoom",
+          "column": 8,
+          "effects": [],
+          "defaults": {
+            "Transform": {
+              "Scale": 100
+            }
+          }
+        },
+        "mirror": {
+          "id": 1796385553483,
+          "name": "FX Mirror Kaleidoscope",
+          "column": 9,
+          "effects": [
+            "Mirror",
+            "Kaleidoscope"
+          ],
+          "defaults": {
+            "Mirror": {
+              "Opacity": 0.4,
+              "X": 0.5,
+              "Y": 0.5,
+              "Flip X": true
+            },
+            "Kaleidoscope": {
+              "Opacity": 0.25,
+              "Angles": 0.2,
+              "Rotation": 0
+            }
+          }
+        },
+        "echo": {
+          "id": 1796385556788,
+          "name": "FX Echo Trails",
+          "column": 10,
+          "effects": [
+            "Trails"
+          ],
+          "defaults": {
+            "Trails": {
+              "Opacity": 0.28,
+              "Feedback": 0.34
+            }
+          }
+        },
+        "shake": {
+          "id": 1796385559077,
+          "name": "FX Shake Distortion",
+          "column": 11,
+          "effects": [
+            "Distortion"
+          ],
+          "defaults": {
+            "Distortion": {
+              "Opacity": 0.3,
+              "Distort": 0.08,
+              "Radius": 0.55
+            }
+          }
+        }
+      }
+    }
+  }
+}

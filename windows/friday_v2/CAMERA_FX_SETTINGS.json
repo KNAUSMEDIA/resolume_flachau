@@ -1,0 +1,28 @@
+{
+  "wall": {
+    "speed": 0.5,
+    "intensity": 0.45,
+    "opacity": 0.78,
+    "bpmSync": false,
+    "division": 1,
+    "interval": 8,
+    "transition": 0.18,
+    "movement": "jump",
+    "count": 4,
+    "layoutAuto": false,
+    "mode": "latch"
+  },
+  "imag": {
+    "speed": 0.5,
+    "intensity": 0.45,
+    "opacity": 1,
+    "bpmSync": false,
+    "division": 1,
+    "interval": 8,
+    "transition": 0.18,
+    "movement": "jump",
+    "count": 4,
+    "layoutAuto": false,
+    "mode": "latch"
+  }
+}

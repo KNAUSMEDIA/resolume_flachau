@@ -18,6 +18,31 @@ Diese Belegung gehört ausschließlich zur Komposition `Flachau_2026_FREITAG_V2`
 | 19 | empty |
 | 20 | Kamera FX Live |
 
+## Kamera FX Performance
+
+Die bestehende Resolume-Weboberfläche wurde um **KAMERA FX** erweitert. Sie liegt unter `http://<PC-IP>:8080/resolume-control.html?fx=1`; für die kompakte Liveansicht `&performance=1` anhängen. Der Controller stellt den gemeinsamen Zustand und die Befehle auf Port `17303` bereit. Der Zugangscode liegt nur lokal in `%APPDATA%\KM_Flachau\camera_fx_access.json` und wird in der Oberfläche einmal eingegeben. PC, iPad und Companion sehen denselben Effektzustand. Beim Wechsel zur FX-Ansicht pausiert der bisherige große Composition-Abruf der Browseroberfläche und setzt beim Rückwechsel wieder ein.
+
+In Resolume liegen fünf zusätzliche Video-Router-Clips auf **Content Camera Remix** (Content-Gruppe) und fünf auf **Imag Looks** (Imag-Gruppe). Ihr Signal kommt aus **Imag Input**. Der Content-Wall-Effekt wird auf Layer 4 über dem laufenden Content auf Layer 3 eingeblendet. IMAG bleibt in dieser Composition ein gemeinsames Bild für beide Hochformat-Screens; `LEFT` und `RIGHT` lassen sich ohne Änderung des Advanced Output nicht getrennt schalten. Das Advanced Output wurde nicht geändert.
+
+| Content Wall | IMAG |
+| --- | --- |
+| Random Position; Camera Multiplication; Flying Camera; Camera Tunnel; Split & Slice | Digital Glitch; Beat Zoom; Mirror Kaleidoscope; Echo Trails; Shake Distortion |
+
+**Flying Camera**, **Beat Zoom** und die Kaleidoskop-Rotation laufen über Resolumes native Parameteranimation. Random Position und Shake setzen begrenzte Steuerimpulse; sie ändern keine Videoframes im Browser. Geschwindigkeit, Intensität und Opacity werden je Ziel getrennt gespeichert. Die Wall-Multiplikation bietet 2, 4 oder 9 Bilder und optional einen automatischen Layoutwechsel. BPM Sync verwendet das in Resolume eingestellte Tempo; **TAP BPM** ändert dieses Tempo für die ganze Composition. Glitch, Trails und Tunnel sind bewusst stärkere Effekte. Die tatsächliche Ausgabe-Bildrate muss am Resolume-FPS-Monitor bei einer Probe geprüft werden.
+
+**PANIC** beendet nur die zehn neuen FX-Clips. Content-Visual, Kameracapture und IMAG-Overlay bleiben aktiv. Wenn der Controller den vorherigen Kameralook kennt, stellt er ihn wieder her; nach einem Controller-Neustart bleibt das rohe Livebild stehen. **RESET** beendet den Effekt des jeweiligen Ziels und stellt dessen Standardparameter wieder her. `HOLD` aktiviert einen Effekt nur während des Tastendrucks, `LATCH` schaltet ihn durch Antippen um.
+
+Auf Companion-Seite **20** öffnet `PERF FX` die Seite **21** mit zehn Effekt-Tasten, HOLD/LATCH, AUTO, RANDOM, RESET und PANIC. Seite **22** steuert die Parameter. Die Navigation und der Notfallknopf bleiben auf allen Seiten an den festen Positionen. Die Stream-Deck-XL-Gruppe und der Emulator sind für Seiten **10–22** freigegeben; aktive Effekte und AUTO/BPM Sync liefern Companion-Feedback.
+
+### Einrichtung und Schnittstellen
+
+1. `install_camera_fx_web.ps1` kopiert HTML, CSS und JavaScript in den Resolume-Webserver-Ordner. Die Dateien sind auf diesem Show-PC bereits installiert.
+2. `companion/import_pages.mjs` importiert die Seiten 10–22 und gibt sie für das Stream Deck XL frei. Das ist auf diesem PC bereits erledigt.
+3. Für Zugriffe vom iPad muss **einmalig** `install_camera_fx_firewall.ps1` in einer PowerShell **als Administrator** ausgeführt werden. Die Regel erlaubt TCP 17303 nur aus dem lokalen Subnetz. Dieser Schritt konnte aus der aktuellen Sitzung ohne Administratorrechte nicht ausgeführt werden. Resolumes Webserver muss selbst vom iPad über Port 8080 erreichbar sein.
+4. Im FX-Bereich unter **SETUP** können die Kamera-Layer und die zehn Video-Router-Clips zugeordnet werden. Die Zuordnung steht zentral in `CAMERA_FX_CONFIG.json`, die Bedienwerte in `CAMERA_FX_SETTINGS.json`; Effektparameter-IDs werden aus Resolume gelesen.
+
+Die HTTP-Schnittstelle verwendet `X-KM-FX-Token` aus der lokalen Zugangsdatei: `GET /fx/status`, `GET /fx/setup`, `POST /fx/command` und `POST /fx/setup` auf Port 17303. Beispiele für Befehle: `{"target":"wall","action":"select","key":"random"}`, `{"target":"imag","action":"set","name":"opacity","value":0.7}` und `{"action":"panic"}`. Companion nutzt lokal OSC-Pfade wie `/km/fri/fx/wall/press/random` und `/km/fri/fx/wall/release/random` über den bestehenden Port 17301.
+
 Die Seiten 10 bis 20 sind für das Show-Stream-Deck XL `A00NA43330VNFN` und den XL-Emulator freigegeben. Jede Seite nutzt 8 Spalten und 4 Reihen. Links stehen immer `UP`, `PAGE/HOME`, `DOWN` und unten `NOTFALL`. Reihe 3 enthält an denselben sieben Positionen die Content-Wall-Kameraeffekte; Reihe 4 enthält die IMAG-Kameraeffekte. Die neun Clip-Tasten liegen in den ersten zwei Reihen. `BANK` blättert innerhalb eines Reiters.
 
 Die Kameratasten starten bei Bedarf automatisch den Live-Eingang. Auf allen Seiten nutzen sie die leichten Presets aus `Kamera FX Live`, auch wenn ein Künstlerreiter ausgewählt ist. Auf der Content Wall stehen Clean, Mono, Kontrast, Eisblau, Warm, RGB Soft und Spiegel bereit; auf IMAG Clean, Kontrast, Mono, Eisblau, Warm, RGB Soft und Live. Die Presets verwenden keine zeitlichen Effekte wie Trails, Stop Motion oder Freeze; die Video Router arbeiten mit 1920 × 1080 Pixeln. Die tatsächliche Ausgabe-Bildrate muss während einer Probe im Resolume-FPS-Monitor geprüft werden. Ein neues Content-Visual beendet die vorherige Content-Kamera; eine neue Content-Kamera beendet das vorherige Visual. IMAG-Look und IMAG-Overlay können absichtlich zusammenlaufen. `IMAG FX AUS` entfernt den Look und lässt den Live-Eingang aktiv. Die Notfalltaste öffnet die Notfallseite, startet aber noch keine Meldung.
