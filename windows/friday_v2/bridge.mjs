@@ -41,7 +41,11 @@ function cueLabel(cue,index){if(cue.role==='ad_pair')return `W${String(cue.posit
 async function publish(p){const bank=banks.get(p.number),offset=(bank-1)*p.capacity;await set(`kmfri_p${p.number}_title`,`${p.name.toUpperCase().slice(0,9)}\n${bank}/${p.banks}`);for(let i=0;i<p.capacity;i++){const cue=p.cues[offset+i];await set(`kmfri_p${p.number}_s${i}_label`,cue?cueLabel(cue,offset+i):'—');await set(`kmfri_p${p.number}_s${i}_id`,cue?.id??0);}}
 async function status(){await set('kmfri_busy',busy?'1':'0');await set('kmfri_error',error?'1':'0');await set('kmfri_message',error||'Bereit');}
 async function ensureInput(p,cancel=()=>{}){const state=await arena.state();cancel();if(state.layers.find(l=>l.id===manifest.layers.input)?.active_clip)return;const owner=p.input?p:page(13);assert(owner.input,'Liveeingang fehlt');await arena.play(owner,{...owner.input,role:'input',target:manifest.layers.input},cancel);if(owner.id!==p.id)await arena.ensure(p,cancel);}
-async function selectPage(p,cancel=()=>{}){await prepost.browse(async()=>{
+async function selectPage(p,cancel=()=>{}){
+ // Stream Deck browsing must not unload the ad deck while its timed loop runs.
+ // A cue or camera command still selects its own deck when the operator triggers it.
+ if(prepost.status()){cancel();activePage=p.number;return;}
+ await prepost.browse(async()=>{
  let selected=false;
  for(let i=0;i<120;i++){cancel();if(i%10===0)await api('POST',`/composition/decks/by-id/${p.id}/select`);selected=(await api('GET',`/composition/decks/by-id/${p.id}`)).selected.value;if(selected)break;await pause(50);}
  assert(selected,`Reiter ${p.name} nicht ausgewählt`);
@@ -109,7 +113,7 @@ async function command(path){const parts=path.split('/').filter(Boolean);if(part
   else if(cmd==='content-off'){await prepost.stop();await arena.contentOff(page(a));}
   else if(cmd==='imag-fx-off'){await arena.cameraOff('imag');}
   else if(cmd==='emergency-off'){const s=await arena.state();if(s.layers.find(l=>l.id===manifest.layers.imag)?.active_clip)await api('POST',`/composition/layers/by-id/${manifest.layers.imag}/clear`);}
-  else if(cmd==='loop'){const p=page(a);assert(p.ad,'Kein Werbereiter');if(b==='start'){await arena.ensure(p);await prepost.startSelected();}else if(b==='next')await prepost.next();else if(b==='stop')await prepost.stop();else throw new Error('Unbekannter Loop-Befehl');}
+  else if(cmd==='loop'){const p=page(a);assert(p.ad,'Kein Werbereiter');if(b==='start'){await prepost.stop();if(prepost.stepping)await prepost.stepping;await arena.ensure(p);await prepost.startSelected();}else if(b==='next')await prepost.next();else if(b==='stop')await prepost.stop();else throw new Error('Unbekannter Loop-Befehl');}
   else throw new Error('Unbekannter Befehl');log({command:path});
  }catch(e){if(e.message!=='Auswahl überholt'){error=e.message;log({error,path});}}finally{busy=false;await status();await poll();}};
  queue=queue.then(task,task);return queue;
