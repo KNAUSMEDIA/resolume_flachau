@@ -93,10 +93,11 @@ for (const plan of schedule.plans) {
     assert.equal(plan.entries.filter(entry => entry.kind === 'excel').length, 33);
     assert.deepEqual(plan.entries.filter(entry => entry.kind === 'excel').map(entry => entry.excelPosition), Array.from({length: 33}, (_, i) => i + 1));
     assert(plan.entries.every(entry => entry.variants[0].column === entry.position), `${plan.name}: sichtbare Spaltenfolge weicht vom Ablauf ab`);
+    assert.deepEqual(plan.entries[0].variants.map(variant => variant.seconds), [132.16, 47], `${plan.name}: Startvideos nicht in voller Länge`);
   }
   for (const entry of plan.entries) for (const variant of entry.variants) {
     assert(variant.seconds > 0);
-    if (entry.kind === 'after-mix') { afterMixCount++; assert.equal(variant.centerPath, logo); }
+    if (entry.kind === 'after-mix') { afterMixCount++; assert.equal(variant.centerPath, logo); assert.equal(variant.seconds, 10); }
     if (!before) assert.equal(variant.centerPath, logo);
     for (const part of ['center', 'side']) {
       const id = variant[`${part}Id`], file = variant[`${part}Path`];

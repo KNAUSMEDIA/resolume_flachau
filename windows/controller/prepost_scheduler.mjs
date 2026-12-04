@@ -20,6 +20,7 @@ export class PrePostScheduler {
     this.timer = null;
     this.previousVolume = null;
     this.volumeId = null;
+    this.nativeAutopilot = null;
   }
   async init() {
     this.plans = (JSON.parse(await fs.readFile(configUrl))).plans;
@@ -66,6 +67,26 @@ export class PrePostScheduler {
     };
     const [center, side] = await Promise.all([this.arena.manifest.layers.main, this.arena.manifest.layers.imag].map(active));
     return {center, side};
+  }
+  async suspendNativeAutopilot(state) {
+    if (this.nativeAutopilot) return;
+    const snapshot = [this.arena.manifest.layers.main, this.arena.manifest.layers.imag].map(id => {
+      const target = state.layers.find(layer => layer.id === id)?.autopilot?.target;
+      if (!target?.id) throw new Error(`Autopilot-Parameter für Layer ${id} fehlt`);
+      return {id: target.id, value: target.value};
+    });
+    this.nativeAutopilot = snapshot;
+    try {
+      for (const target of snapshot) if (target.value !== 'Off') await api('PUT', `/parameter/by-id/${target.id}`, {value: 'Off'});
+    } catch (error) {
+      await this.restoreNativeAutopilot();
+      throw error;
+    }
+  }
+  async restoreNativeAutopilot() {
+    if (!this.nativeAutopilot) return;
+    for (const target of this.nativeAutopilot) await api('PUT', `/parameter/by-id/${target.id}`, {value: target.value});
+    this.nativeAutopilot = null;
   }
   async browse(task) {
     while (this.checking) await pause(25);
@@ -165,6 +186,7 @@ export class PrePostScheduler {
     const state = await this.arena.state();
     this.previousVolume = state.audio.volume.value;
     this.volumeId = state.audio.volume.id;
+    await this.suspendNativeAutopilot(state);
     for (const layer of state.layers) {
       if (!this.active || generation !== this.generation) return;
       if (layer.active_clip) await api('POST', `/composition/layers/by-id/${layer.id}/clear`);
@@ -189,6 +211,7 @@ export class PrePostScheduler {
     this.expectedIds = {center: first.centerId, side: first.sideId};
     this.previousVolume = state.audio.volume.value;
     this.volumeId = state.audio.volume.id;
+    await this.suspendNativeAutopilot(state);
     Promise.resolve(this.onState(plan.name)).catch(e => this.log({prepostStateError: e.message}));
     await Promise.all([
       this.arena.visible(state, this.arena.manifest.layers.main, this.arena.manifest.groups.main),
@@ -229,7 +252,6 @@ export class PrePostScheduler {
       if (generation !== this.generation || this.active !== plan) return;
       await api('PUT', `/parameter/by-id/${this.volumeId}`, {value: plan.name.includes('Vorprogramm') && entry.position === 1 ? 0 : -192});
       if (!variant.centerId) await api('POST', `/composition/layers/by-id/${this.arena.manifest.layers.main}/clear`);
-      const at = performance.now();
       await Promise.all([variant.centerId, variant.sideId].filter(Boolean).map(id => api('POST', `/composition/clips/by-id/${id}/connect`)));
       for (let i = 0; i < 80; i++) {
         if (generation !== this.generation || this.active !== plan) return;
@@ -244,7 +266,7 @@ export class PrePostScheduler {
       this.log({prepost: plan.name, position: entry.position, cycle: this.cycle + 1, variant: this.cycle % entry.variants.length + 1, seconds: variant.seconds});
       this.index++;
       if (this.index === plan.entries.length) { this.index = 0; this.cycle++; }
-      this.nextAt = (this.nextAt && this.nextAt > at - 1000 ? this.nextAt : at) + variant.seconds * 1000;
+      this.nextAt = performance.now() + variant.seconds * 1000;
       this.timer = setTimeout(() => this.step(generation).catch(async e => { this.log({prepostError: e.message}); await this.stop(); }), Math.max(0, this.nextAt - performance.now()));
     } finally {
       if (restore && generation === this.generation && this.active === plan) {
@@ -261,7 +283,7 @@ export class PrePostScheduler {
     }
   }
   async stop({clear = true} = {}) {
-    if (!this.active) return;
+    if (!this.active) { await this.restoreNativeAutopilot(); return; }
     const name = this.active.name;
     ++this.generation;
     clearTimeout(this.timer);
@@ -278,6 +300,7 @@ export class PrePostScheduler {
     }
     if (this.volumeId && this.previousVolume !== null) await api('PUT', `/parameter/by-id/${this.volumeId}`, {value: this.previousVolume});
     this.previousVolume = null;
+    await this.restoreNativeAutopilot();
     this.log({prepostStop: name});
   }
   status() { return this.active ? {name: this.active.name, position: this.lastPosition, cycle: this.lastCycle} : null; }
