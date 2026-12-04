@@ -27,7 +27,7 @@ const pages=inv.decks.map((d,i)=>{
  if(ad){const plan=ads.find(p=>p.name===d.name);cues=plan.entries.map(e=>{const v=e.variants[0],side=clips.find(c=>c.id===v.sideId),center=clips.find(c=>c.id===v.centerId);return {id:v.sideId||v.centerId,name:(center?.name||side?.name||`Position ${e.position}`),role:'ad_pair',position:e.position,column:v.column,centerId:v.centerId,sideId:v.sideId,seconds:v.seconds};});}
  else cues=clips.filter(c=>emergency?c.layer===9:(c.layer===3||c.layer===5||c.layer===9)&&!!c.path).map(c=>({...compact(c),role:emergency?'emergency':c.layer===9?'imag_overlay':'main',target:c.layer===5?layers.logo:c.layer===9?layers.imag:layers.main}));
  const cameras=(layer,count)=>Object.fromEntries(clips.filter(c=>c.layer===layer&&c.source==='Video Router').slice(0,count).map((c,i)=>[i,compact(c)]));
- const localMain=cameras(4,7),localImag=cameras(8,6);
+ const localMain=cameras(4,7),localImag=Object.keys(cameras(8,6)).length===6?cameras(8,6):cameras(9,6);
  const mainCamera=Object.keys(localMain).length===7?localMain:Object.fromEntries(mainGlobal.map((c,i)=>[i,{...compact(c),owner:13}]));
  const imagCamera=Object.keys(localImag).length===6?localImag:Object.fromEntries(imagGlobal.map((c,i)=>[i,{...compact(c),owner:13}]));
  const input=clips.find(c=>c.layer===7&&c.source!=='Test Card'&&/SDI [14]$/.test(c.name));

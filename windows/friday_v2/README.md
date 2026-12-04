@@ -21,6 +21,8 @@ Die Seiten 10 bis 19 sind für das Show-Stream-Deck XL `A00NA43330VNFN` und den 
 
 Die Kameratasten starten bei Bedarf automatisch den Live-Eingang. Auf Lou Bega, Boney M und den anderen Reitern ohne eigene Content-Kameraeffekte werden die vorhandenen LOONA-Effekte verwendet. Ein neues Content-Visual beendet die vorherige Content-Kamera; eine neue Content-Kamera beendet das vorherige Visual. IMAG-Look und IMAG-Overlay können absichtlich zusammenlaufen. `IMAG FX AUS` entfernt den Look und lässt den Live-Eingang aktiv. Die Notfalltaste öffnet die Notfallseite, startet aber noch keine Meldung.
 
+Beim Blättern bleibt das laufende Bild stehen. Wenn mehrere Seitentasten kurz nacheinander gedrückt werden, gilt die letzte Auswahl; ältere noch ladende Anforderungen werden abgebrochen.
+
 Auf den Werbeseiten gibt es `WERB. START`, `WERB. WEITER` und `LOOP STOP`. Die Reihenfolge und Zeiten stehen in `PREPOST_PLAN.json`: der erste Freitag-Vorprogrammclip läuft 132,16 Sekunden, die eingestreuten Hochformat-After-Videos jeweils 10 Sekunden. Das Vorprogramm kann im Hintergrund weiterlaufen, wenn man Companion-Seiten wechselt. Bei einem Sprung von einem anderen Resolume-Reiter zum nächsten Werbeclip kann Resolume die alte Clip-Liste festhalten; der Controller lädt dann den Werbereiter neu. Dabei kann für ungefähr eine Sekunde Schwarz erscheinen. Auch das manuelle Starten der ersten Spalte in Resolume wird vom Scheduler erkannt. Der Resolume-Autopilot wird während der Werbeschleife abgeschaltet und danach wiederhergestellt.
 
 ## Start und Wiederherstellung

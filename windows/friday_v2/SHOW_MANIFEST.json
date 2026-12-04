@@ -2156,70 +2156,64 @@
       },
       "imagCamera": {
         "0": {
-          "id": 1796286123058,
+          "id": 1796149603301,
           "name": "Camera Clean",
           "path": null,
-          "layer_id": 1796053324313,
-          "layer": 8,
+          "layer_id": 1796053324931,
+          "layer": 9,
           "column": 1,
           "source": "Video Router",
-          "target": 1796053324313,
-          "owner": 13
+          "target": 1796053324931
         },
         "1": {
-          "id": 1796286123089,
+          "id": 1796149603333,
           "name": "Camera Mono",
           "path": null,
-          "layer_id": 1796053324313,
-          "layer": 8,
+          "layer_id": 1796053324931,
+          "layer": 9,
           "column": 2,
           "source": "Video Router",
-          "target": 1796053324313,
-          "owner": 13
+          "target": 1796053324931
         },
         "2": {
-          "id": 1796286123124,
+          "id": 1796149603373,
           "name": "Camera Echo",
           "path": null,
-          "layer_id": 1796053324313,
-          "layer": 8,
+          "layer_id": 1796053324931,
+          "layer": 9,
           "column": 3,
           "source": "Video Router",
-          "target": 1796053324313,
-          "owner": 13
+          "target": 1796053324931
         },
         "3": {
-          "id": 1796286123163,
+          "id": 1796149603413,
           "name": "Camera Prism",
           "path": null,
-          "layer_id": 1796053324313,
-          "layer": 8,
+          "layer_id": 1796053324931,
+          "layer": 9,
           "column": 4,
           "source": "Video Router",
-          "target": 1796053324313,
-          "owner": 13
+          "target": 1796053324931
         },
         "4": {
-          "id": 1796286123202,
+          "id": 1796149603457,
           "name": "Camera RGB Stutter",
           "path": null,
-          "layer_id": 1796053324313,
-          "layer": 8,
+          "layer_id": 1796053324931,
+          "layer": 9,
           "column": 5,
           "source": "Video Router",
-          "target": 1796053324313,
-          "owner": 13
+          "target": 1796053324931
         },
         "5": {
-          "id": 1796286123241,
+          "id": 1796149603497,
           "name": "Camera Freeze Hold",
           "path": null,
-          "layer_id": 1796053324313,
-          "layer": 8,
+          "layer_id": 1796053324931,
+          "layer": 9,
           "column": 6,
           "source": "Video Router",
-          "target": 1796053324313,
-          "owner": 13
+          "target": 1796053324931
         }
       },
       "input": {
