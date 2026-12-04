@@ -1,0 +1,51 @@
+import fs from 'node:fs/promises';
+import dgram from 'node:dgram';
+import http from 'node:http';
+import assert from 'node:assert/strict';
+import {CompanionRpc} from './companion_rpc.mjs';
+import {ArenaControl,api,pause} from './arena_control.mjs';
+import {PrePostScheduler} from './prepost_scheduler.mjs';
+import {label} from './labels.mjs';
+
+const manifest=JSON.parse(await fs.readFile(new URL('SHOW_MANIFEST.json',import.meta.url)));
+const arena=new ArenaControl(manifest),rpc=new CompanionRpc();
+const banks=new Map(manifest.pages.map(p=>[p.number,1])),values=new Map();
+let activePage=10,busy=false,error='',queue=Promise.resolve(),polling=false;
+const log=entry=>console.log(JSON.stringify({at:new Date().toISOString(),...entry}));
+const prepost=new PrePostScheduler(arena,log,()=>{},name=>set('kmfri_loop',name));
+const page=n=>{const p=manifest.pages.find(p=>p.number===Number(n));assert(p,`Unbekannte Seite: ${n}`);return p;};
+async function set(name,value){value=String(value);if(values.get(name)===value)return;await rpc.call('customVariables.setCurrent','mutation',{name,value});values.set(name,value);}
+function cueLabel(cue,index){if(cue.role==='ad_pair')return `W${String(cue.position).padStart(2,'0')}\n${cue.name.replace(/^\d+[_ -]*/, '').replace(/_16x9|_2x3/gi,'').slice(0,11).toUpperCase()}`;return label(cue,index);}
+async function publish(p){const bank=banks.get(p.number),offset=(bank-1)*p.capacity;await set(`kmfri_p${p.number}_title`,`${p.name.toUpperCase().slice(0,9)}\n${bank}/${p.banks}`);for(let i=0;i<p.capacity;i++){const cue=p.cues[offset+i];await set(`kmfri_p${p.number}_s${i}_label`,cue?cueLabel(cue,offset+i):'—');await set(`kmfri_p${p.number}_s${i}_id`,cue?.id??0);}}
+async function status(){await set('kmfri_busy',busy?'1':'0');await set('kmfri_error',error?'1':'0');await set('kmfri_message',error||'Bereit');}
+async function ensureInput(p){const state=await arena.state();if(state.layers.find(l=>l.id===manifest.layers.input)?.active_clip)return;const owner=p.input?p:page(13);assert(owner.input,'Liveeingang fehlt');await arena.play(owner,{...owner.input,role:'input',target:manifest.layers.input});if(owner.id!==p.id)await arena.ensure(p);}
+async function selectPage(p){await prepost.browse(async()=>{
+ if(prepost.status()){
+  await api('POST',`/composition/decks/by-id/${p.id}/select`);
+  for(let i=0;i<80;i++){if((await api('GET',`/composition/decks/by-id/${p.id}`)).selected.value)break;await pause(50);}
+ }else{
+  await arena.ensure(p);
+  if(!p.ad&&!p.emergency){await ensureInput(p);await arena.ensure(p);}
+ }
+});activePage=p.number;}
+async function manualAd(p,cue){await prepost.stop();const state=await arena.ensure(p);await arena.visible(state,manifest.layers.main,manifest.groups.main);await arena.visible(state,manifest.layers.imag,manifest.groups.imag);await arena.clearContentStack(state,manifest.layers.main);for(const id of [manifest.layers.main,manifest.layers.imag]){const layer=state.layers.find(l=>l.id===id);if(layer?.active_clip)await api('POST',`/composition/layers/by-id/${id}/clear`);}if(cue.centerId)await api('POST',`/composition/clips/by-id/${cue.centerId}/connect`);if(cue.sideId)await api('POST',`/composition/clips/by-id/${cue.sideId}/connect`);for(let i=0;i<80;i++){const [center,side]=await Promise.all([manifest.layers.main,manifest.layers.imag].map(id=>api('GET',`/composition/layers/by-id/${id}/clips/active`).catch(()=>null)));if(center?.id===(cue.centerId||undefined)&&side?.id===(cue.sideId||undefined))return;await pause(50);}throw new Error('Werbung nicht gestartet');}
+async function command(path){const parts=path.split('/').filter(Boolean);if(parts[0]!=='km'||parts[1]!=='fri')return;const [, ,cmd,a,b]=parts;
+ if(cmd==='bank'){const p=page(a);banks.set(p.number,(banks.get(p.number)-1+(b==='next'?1:p.banks-1))%p.banks+1);await publish(p);await poll();return;}
+ const task=async()=>{busy=true;error='';await status();try{
+  if(cmd==='page')await selectPage(page(a));
+  else if(cmd==='cue'){const p=page(a),cue=p.cues.find(c=>c.id===Number(b));if(!cue&&Number(b)===0)return;assert(cue,'Taste nicht belegt');if(cue.role==='ad_pair')await manualAd(p,cue);else{await prepost.stop();await arena.play(p,cue);}}
+  else if(cmd==='camera'){const p=page(a),target=b,look=Number(parts[5]);assert(['main','imag'].includes(target));assert(look>=0&&look<=6);await prepost.stop();await ensureInput(p);if(target==='imag'&&look===6){await arena.camera(p,'imag',6);}else await arena.camera(p,target,look);}
+  else if(cmd==='content-off'){await prepost.stop();await arena.contentOff(page(a));}
+  else if(cmd==='imag-fx-off'){await arena.cameraOff('imag');}
+  else if(cmd==='emergency-off'){const s=await arena.state();if(s.layers.find(l=>l.id===manifest.layers.imag)?.active_clip)await api('POST',`/composition/layers/by-id/${manifest.layers.imag}/clear`);}
+  else if(cmd==='loop'){const p=page(a);assert(p.ad,'Kein Werbereiter');if(b==='start'){await arena.ensure(p);await prepost.startSelected();}else if(b==='next')await prepost.next();else if(b==='stop')await prepost.stop();else throw new Error('Unbekannter Loop-Befehl');}
+  else throw new Error('Unbekannter Befehl');log({command:path});
+ }catch(e){error=e.message;log({error,path});}finally{busy=false;await status();await poll();}};
+ queue=queue.then(task,task);return queue;
+}
+async function poll(){if(polling)return;polling=true;try{const layers=await Promise.all([manifest.layers.main,manifest.layers.camera,manifest.layers.logo,manifest.layers.input,manifest.layers.imagLook,manifest.layers.imag].map(async id=>[id,await api('GET',`/composition/layers/by-id/${id}/clips/active`).catch(()=>null)]));const active=new Map(layers);for(const p of manifest.pages){const offset=(banks.get(p.number)-1)*p.capacity;for(let i=0;i<p.capacity;i++){const c=p.cues[offset+i];const on=c?.role==='ad_pair'?active.get(manifest.layers.main)?.id===c.centerId&&active.get(manifest.layers.imag)?.id===c.sideId:[...active.values()].some(x=>x?.id===c?.id);await set(`kmfri_p${p.number}_s${i}_active`,on?'1':'0');}}for(let i=0;i<7;i++){const m=active.get(manifest.layers.camera)?.id,im=active.get(manifest.layers.imagLook)?.id;await set(`kmfri_main${i}_active`,manifest.pages.some(p=>p.mainCamera[i]?.id===m)?'1':'0');await set(`kmfri_imag${i}_active`,i===6?(active.get(manifest.layers.input)&&!im?'1':'0'):(manifest.pages.some(p=>p.imagCamera[i]?.id===im)?'1':'0'));}await set('kmfri_loop_running',prepost.status()?'1':'0');}catch(e){log({pollError:e.message});}finally{polling=false;}}
+async function init(){const state=await arena.state();assert.equal(state.decks.length,manifest.pages.length,'Reiterzahl geändert');for(let i=0;i<manifest.pages.length;i++)assert.equal(state.decks[i].id,manifest.pages[i].id,`Reiter ${i+1} geändert`);
+ const entries=(await rpc.call('customVariables.watch','subscription'))[0]?.info||{};const defs={kmfri_busy:'0',kmfri_error:'0',kmfri_message:'Bereit',kmfri_loop:'',kmfri_loop_running:'0'};for(let i=0;i<7;i++){defs[`kmfri_main${i}_active`]='0';defs[`kmfri_imag${i}_active`]='0';}for(const p of manifest.pages){defs[`kmfri_p${p.number}_title`]='';for(let i=0;i<p.capacity;i++)for(const type of ['label','id','active'])defs[`kmfri_p${p.number}_s${i}_${type}`]=type==='label'?'—':'0';}for(const [name,value] of Object.entries(defs))if(!entries[name])await rpc.call('customVariables.create','mutation',{name,defaultVal:value});for(const [name,value] of Object.entries(defs))await set(name,value);for(const p of manifest.pages)await publish(p);
+ await prepost.init();await poll();const udp=dgram.createSocket('udp4');udp.on('message',buffer=>{const end=buffer.indexOf(0);if(end<0)return;command(buffer.subarray(0,end).toString('utf8')).catch(e=>log({error:e.message}));});udp.bind(manifest.udpPort,'127.0.0.1');const server=http.createServer(async(req,res)=>{res.setHeader('Content-Type','application/json');if(req.method==='GET'&&req.url==='/health'){res.end(JSON.stringify({ready:true,composition:manifest.composition,pid:process.pid,busy,error,activePage,prepost:prepost.status(),banks:Object.fromEntries(banks),events:arena.events.slice(-10)}));return;}if(req.method==='POST'&&req.url?.startsWith('/km/fri/')){await command(req.url);res.end(JSON.stringify({busy,error}));return;}res.statusCode=404;res.end('{}');});server.listen(manifest.httpPort,'127.0.0.1');setInterval(()=>poll(),1500);let wrongShow=0;setInterval(async()=>{try{const current=await api('GET','/composition');wrongShow=current.name.value===manifest.composition?0:wrongShow+1;if(wrongShow>=2){log({stop:'Andere Composition geöffnet',name:current.name.value});await prepost.stop();process.exit(0);}}catch{}},5000);log({ready:true,pages:manifest.pages.length,udp:manifest.udpPort,http:manifest.httpPort});}
+for(const signal of ['SIGINT','SIGTERM'])process.on(signal,()=>prepost.stop().finally(()=>process.exit(0)));
+await init();

@@ -1,0 +1,82 @@
+[
+  {
+    "number": 10,
+    "name": "Störung_Notfall",
+    "id": "kJtjVA-ffncV60R3ikEJo",
+    "file": "PAGE_10.companionconfig",
+    "cues": 32,
+    "banks": 4
+  },
+  {
+    "number": 11,
+    "name": "FR Vorprogramm",
+    "id": "yGkcv7QOLP8S5Sy6kWCNC",
+    "file": "PAGE_11.companionconfig",
+    "cues": 45,
+    "banks": 5
+  },
+  {
+    "number": 12,
+    "name": "Münchner Freiheit",
+    "id": "3yNzOJPUcXu6xv5h1KtHp",
+    "file": "PAGE_12.companionconfig",
+    "cues": 16,
+    "banks": 2
+  },
+  {
+    "number": 13,
+    "name": "LOONA",
+    "id": "Ee9EPxgw-MnuWuNttDw19",
+    "file": "PAGE_13.companionconfig",
+    "cues": 9,
+    "banks": 1
+  },
+  {
+    "number": 14,
+    "name": "Lou Bega",
+    "id": "_ShKkMA90f3VY49c8fizf",
+    "file": "PAGE_14.companionconfig",
+    "cues": 12,
+    "banks": 2
+  },
+  {
+    "number": 15,
+    "name": "Boney M",
+    "id": "mRfPyqXLDzoaoVHAhfVwI",
+    "file": "PAGE_15.companionconfig",
+    "cues": 8,
+    "banks": 1
+  },
+  {
+    "number": 16,
+    "name": "FR Nachprogramm",
+    "id": "XfCWdhnHocfttz3wirj6P",
+    "file": "PAGE_16.companionconfig",
+    "cues": 7,
+    "banks": 1
+  },
+  {
+    "number": 17,
+    "name": "Utility",
+    "id": "qlS_VVPfRXNiMbGqWQN27",
+    "file": "PAGE_17.companionconfig",
+    "cues": 0,
+    "banks": 1
+  },
+  {
+    "number": 18,
+    "name": "VJ Reserve",
+    "id": "DAmOXlxVvVrBK8VxuDneI",
+    "file": "PAGE_18.companionconfig",
+    "cues": 103,
+    "banks": 12
+  },
+  {
+    "number": 19,
+    "name": "empty",
+    "id": "l1f8nPaCKbQ_FrVbmILqw",
+    "file": "PAGE_19.companionconfig",
+    "cues": 0,
+    "banks": 1
+  }
+]
