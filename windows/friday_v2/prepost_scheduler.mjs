@@ -25,6 +25,23 @@ export class PrePostScheduler {
   async init() {
     this.plans = (JSON.parse(await fs.readFile(configUrl))).plans;
     this.ownedIds = new Set(this.plans.flatMap(p => p.entries.flatMap(e => e.variants.flatMap(v => [v.centerId, v.sideId]))).filter(Boolean));
+    this.pairs = new Map();
+    this.centerPairs = new Map();
+    this.sidePairs = new Map();
+    for (const plan of this.plans) for (const [entryIndex, entry] of plan.entries.entries()) for (const [variantIndex, variant] of entry.variants.entries()) {
+      const key = `${variant.centerId ?? 0}:${variant.sideId ?? 0}`;
+      if (this.pairs.has(key)) throw new Error(`Werbepaar mehrfach belegt: ${key}`);
+      const location = {plan, entryIndex, variantIndex};
+      this.pairs.set(key, location);
+      if (variant.centerId) {
+        if (this.centerPairs.has(variant.centerId)) throw new Error(`Content-Clip mehrfach belegt: ${variant.centerId}`);
+        this.centerPairs.set(variant.centerId, location);
+      }
+      if (variant.sideId) {
+        if (this.sidePairs.has(variant.sideId)) throw new Error(`IMAG-Clip mehrfach belegt: ${variant.sideId}`);
+        this.sidePairs.set(variant.sideId, location);
+      }
+    }
     this.monitor = setInterval(() => this.check().catch(e => this.log({prepostError: e.message})), 1000);
     await this.check();
   }
@@ -37,27 +54,29 @@ export class PrePostScheduler {
     this.checking = true;
     try {
       const state = await this.arena.state();
-      const selectedId = state.decks.find(deck => deck.selected.value)?.id;
-      const selected = this.plans.find(plan => plan.deckId === selectedId) ?? null;
       const ids = {
         center: state.layers.find(layer => layer.id === this.arena.manifest.layers.main)?.active_clip?.id ?? null,
         side: state.layers.find(layer => layer.id === this.arena.manifest.layers.imag)?.active_clip?.id ?? null,
       };
-      const first = selected?.entries[0].variants[0];
-      const firstTriggered = first && ids.center === first.centerId && ids.side === first.sideId;
+      const exact = this.pairs.get(`${ids.center ?? 0}:${ids.side ?? 0}`);
+      const centerChanged = ids.center !== this.lastObservedIds?.center;
+      const sideChanged = ids.side !== this.lastObservedIds?.side;
+      const match = exact ?? (centerChanged ? this.centerPairs.get(ids.center) : null) ?? (sideChanged ? this.sidePairs.get(ids.side) : null) ?? null;
+      this.lastObservedIds = ids;
       if (this.active) {
         const contentGroup = state.layergroups.find(group => group.id === this.arena.manifest.groups.main);
         const otherContent = contentGroup?.layers.some(entry => entry.id !== this.arena.manifest.layers.main && state.layers.find(layer => layer.id === entry.id)?.active_clip);
+        const changed = ids.center !== this.expectedIds?.center || ids.side !== this.expectedIds?.side;
         if (otherContent) {
-          if (firstTriggered && (selected.deckId !== this.active.deckId || ids.center !== this.expectedIds?.center || ids.side !== this.expectedIds?.side)) {
+          if (match && changed) {
             await this.stop({clear: false});
-            await this.adoptFirst(selected);
+            await this.adoptEntry(match, ids);
           } else await this.stop();
-        } else if (ids.center !== this.expectedIds?.center || ids.side !== this.expectedIds?.side) {
-          await this.stop({clear: !firstTriggered});
-          if (firstTriggered) await this.adoptFirst(selected);
+        } else if (changed) {
+          await this.stop({clear: !match});
+          if (match) await this.adoptEntry(match, ids);
         }
-      } else if (firstTriggered) await this.adoptFirst(selected);
+      } else if (match) await this.adoptEntry(match, ids);
     } finally { this.checking = false; }
   }
   async activeIds() {
@@ -198,17 +217,18 @@ export class PrePostScheduler {
     this.log({prepostStart: plan.name, deckId: plan.deckId});
     await this.step(generation);
   }
-  async adoptFirst(plan) {
+  async adoptEntry({plan, entryIndex, variantIndex}, observedIds = null) {
     this.onStart();
     const generation = ++this.generation;
-    const first = plan.entries[0].variants[0];
+    const entry = plan.entries[entryIndex];
+    const variant = entry.variants[variantIndex];
     const state = await this.arena.state();
     this.active = plan;
-    this.cycle = 0;
-    this.index = 1;
-    this.lastPosition = 1;
-    this.lastCycle = 1;
-    this.expectedIds = {center: first.centerId, side: first.sideId};
+    this.cycle = variantIndex + (entryIndex === plan.entries.length - 1 ? 1 : 0);
+    this.index = (entryIndex + 1) % plan.entries.length;
+    this.lastPosition = entry.position;
+    this.lastCycle = variantIndex + 1;
+    this.expectedIds = observedIds ?? {center: variant.centerId, side: variant.sideId};
     this.previousVolume = state.audio.volume.value;
     this.volumeId = state.audio.volume.id;
     await this.suspendNativeAutopilot(state);
@@ -218,11 +238,11 @@ export class PrePostScheduler {
       this.arena.visible(state, this.arena.manifest.layers.imag, this.arena.manifest.groups.imag),
     ]);
     await this.arena.clearContentStack(state, this.arena.manifest.layers.main);
-    await api('PUT', `/parameter/by-id/${this.volumeId}`, {value: plan.name.includes('Vorprogramm') ? 0 : -192});
-    this.nextAt = performance.now() + first.seconds * 1000;
-    this.timer = setTimeout(() => this.step(generation).catch(async e => { this.log({prepostError: e.message}); await this.stop(); }), first.seconds * 1000);
-    this.log({prepostStart: plan.name, deckId: plan.deckId, trigger: 'Spalte 1'});
-    this.log({prepost: plan.name, position: 1, cycle: 1, variant: 1, seconds: first.seconds});
+    await api('PUT', `/parameter/by-id/${this.volumeId}`, {value: plan.name.includes('Vorprogramm') && entry.position === 1 ? 0 : -192});
+    this.nextAt = performance.now() + variant.seconds * 1000;
+    this.timer = setTimeout(() => this.step(generation).catch(async e => { this.log({prepostError: e.message}); await this.stop(); }), variant.seconds * 1000);
+    this.log({prepostStart: plan.name, deckId: plan.deckId, trigger: `Spalte ${variant.column}`});
+    this.log({prepost: plan.name, position: entry.position, cycle: this.lastCycle, variant: variantIndex + 1, seconds: variant.seconds});
   }
   async step(generation) {
     const pending = this.runStep(generation);
@@ -244,7 +264,11 @@ export class PrePostScheduler {
         if (generation !== this.generation || this.active !== plan) return;
         const deck = await api('GET', `/composition/decks/by-id/${plan.deckId}`);
         if (!deck.selected.value && attempt % 10 === 0) await api('POST', `/composition/decks/by-id/${plan.deckId}/select`);
-        const ids = deck.selected.value ? await Promise.all([3, 9].map((layer, i) => variant[i ? 'sideId' : 'centerId'] ? api('GET', `/composition/layers/${layer}/clips/${variant.column}`).then(c => c?.id) : null)) : [];
+        const ids = deck.selected.value ? await Promise.all([3, 9].map((layer, i) => variant[i ? 'sideId' : 'centerId'] ? api('GET', `/composition/layers/${layer}/clips/${variant.column}`).then(c => c?.id).catch(e => {
+          // A deck may report selected before Resolume has loaded its clip grid.
+          if (/:\s*404\b/.test(e.message)) return null;
+          throw e;
+        }) : null)) : [];
         if (ids[0] === variant.centerId && ids[1] === variant.sideId) break;
         // Resolume can keep the previously viewed deck's clip grid while a clip
         // from the advertisement deck is still playing. Release that pair only
