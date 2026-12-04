@@ -1,0 +1,19 @@
+body{display:block;min-height:100dvh}
+main{margin:0 auto}
+#loonaSection{border-top:1px solid #414958;margin-top:30px;padding-top:24px}
+.loona-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.loona-head h2{margin:0;font-size:clamp(18px,3vw,24px);letter-spacing:.04em}
+#loonaConnection{font-size:13px;color:#fbbf24}
+#loonaConnection.good{color:#4ade80}
+#loonaConnection.bad{color:#fb7185}
+.loona-description{color:#a6afbe;font-size:14px;line-height:1.5;margin:12px 0 20px}
+.loona-group{margin:20px 0}
+.loona-group h3{margin:0 0 10px;color:#cbd5e1;font-size:13px;letter-spacing:.12em}
+.loona-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.loona-grid button{min-height:76px;padding:12px;text-align:left;overflow-wrap:anywhere;line-height:1.25}
+.loona-grid button.active{border-color:#4ade80;background:#174c35;box-shadow:0 0 0 1px #4ade80 inset}
+.loona-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:18px}
+.loona-actions input{min-height:48px;min-width:170px;flex:1;background:#101217;border:1px solid #414958;border-radius:10px;color:#fff;padding:0 12px;font:inherit}
+.loona-actions button{min-height:48px;padding:0 16px}
+.loona-actions #loonaOff{border-color:#a74242;background:#4b2222}
+#loonaMessage{min-height:1.5em;color:#a6afbe;font-size:13px;margin:12px 0 0}

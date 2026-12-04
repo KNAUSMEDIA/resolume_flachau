@@ -18,6 +18,12 @@ Diese Belegung gehört ausschließlich zur Komposition `Flachau_2026_FREITAG_V2`
 | 19 | empty |
 | 20 | Kamera FX Live |
 
+## Speed-Regler und LOONA-Auswahl
+
+Die Startseite `http://<PC-IP>:8080/` zeigt unter dem bestehenden Speed-Regler die fünf LOONA-Visuals und zwei Logos für die Content Wall. Ein Klick startet den Clip über denselben Freitag-Controller wie Companion-Seite 13 und beendet den vorherigen Content-Wall-Clip. IMAG bleibt aktiv. `CONTENT AUS` leert nur die Content-Gruppe. Der grün markierte Button zeigt den gerade laufenden LOONA-Clip.
+
+Zum Schalten ist derselbe lokale Zugangscode wie für Kamera FX erforderlich; er liegt auf dem Show-PC in `%APPDATA%\KM_Flachau\camera_fx_access.json`. Im Browser einmal eingeben und `CODE OK` drücken. Die Speed-Kalibrierung bleibt im jeweiligen Browser gespeichert. Für externe Geräte muss Port 17303 wie im Abschnitt Einrichtung freigegeben sein. Der Controller liefert `GET /show/loona` für den Status und `POST /show/loona` für `{"action":"play","id":<Clip-ID>}` oder `{"action":"off"}`.
+
 ## Kamera FX Performance
 
 Die bestehende Resolume-Weboberfläche wurde um **KAMERA FX** erweitert. Sie liegt unter `http://<PC-IP>:8080/resolume-control.html?fx=1`; für die kompakte Liveansicht `&performance=1` anhängen. Der Controller stellt den gemeinsamen Zustand und die Befehle auf Port `17303` bereit. Der Zugangscode liegt nur lokal in `%APPDATA%\KM_Flachau\camera_fx_access.json` und wird in der Oberfläche einmal eingegeben. PC, iPad und Companion sehen denselben Effektzustand. Beim Wechsel zur FX-Ansicht pausiert der bisherige große Composition-Abruf der Browseroberfläche und setzt beim Rückwechsel wieder ein.
