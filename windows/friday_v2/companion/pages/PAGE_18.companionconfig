@@ -181,7 +181,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "8f0eeddae44b45fcbe2fa3853aa69a77",
+                    "id": "83199703242641549d67010d63bc9770",
                     "connectionId": "internal",
                     "definitionId": "set_page",
                     "options": {
@@ -197,7 +197,7 @@
                   },
                   {
                     "type": "action",
-                    "id": "4f8df5aecb754b8bba3dc373d42fd5eb",
+                    "id": "9b1a69aa9c0a4d6391a69e3b8c498165",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -399,7 +399,7 @@
           "feedbacks": [
             {
               "type": "feedback",
-              "id": "11c4df499cb44c6b8500c25842483c13",
+              "id": "31ba5732555f4143a1d1dcf5da8fc259",
               "connectionId": "internal",
               "definitionId": "variable_value",
               "options": {
@@ -422,7 +422,7 @@
               },
               "styleOverrides": [
                 {
-                  "overrideId": "4a136264f66440a49b9f65b1f612a3c8",
+                  "overrideId": "5c22ff5935ee47f89f152ddc5db3ba34",
                   "elementId": "box0",
                   "elementProperty": "color",
                   "override": {
@@ -439,7 +439,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "e6649f44abb04135af7f6c0b6d448437",
+                    "id": "f9e683d1b230455eac313c9f85afe8c7",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -641,7 +641,7 @@
           "feedbacks": [
             {
               "type": "feedback",
-              "id": "b3027d1183814c76b5a4865e96a29968",
+              "id": "1b0f13a728064a3793d6cf86ce2d250d",
               "connectionId": "internal",
               "definitionId": "variable_value",
               "options": {
@@ -664,7 +664,7 @@
               },
               "styleOverrides": [
                 {
-                  "overrideId": "c0e8a9d35b46484a98b4daa1f1ffcb6f",
+                  "overrideId": "92ada2d55e17473396f8bdd9957189cd",
                   "elementId": "box0",
                   "elementProperty": "color",
                   "override": {
@@ -681,7 +681,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "38ddc91edf9442edba41452b89f6a7c5",
+                    "id": "a65b66f527694b46ade7bf2b95350077",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -883,7 +883,7 @@
           "feedbacks": [
             {
               "type": "feedback",
-              "id": "cb0bea8d0fc84949a7b96f651fba04dc",
+              "id": "fee8369c8a8b40409a28edbf7db22ef7",
               "connectionId": "internal",
               "definitionId": "variable_value",
               "options": {
@@ -906,7 +906,7 @@
               },
               "styleOverrides": [
                 {
-                  "overrideId": "623c85ca7a8040c4a777c9fd2c6e6bb1",
+                  "overrideId": "e47631ad30894cc7bf58400add2f0bac",
                   "elementId": "box0",
                   "elementProperty": "color",
                   "override": {
@@ -923,7 +923,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "e8ec1de12fb24c8cb6fb6e3169d98bed",
+                    "id": "6b0ae69018dc41dab9aa1bf3bde8ac04",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -1125,7 +1125,7 @@
           "feedbacks": [
             {
               "type": "feedback",
-              "id": "67175fd1421a4052acc21fe2addc0f06",
+              "id": "5ed72ee380b541f49152c954b8ef290c",
               "connectionId": "internal",
               "definitionId": "variable_value",
               "options": {
@@ -1148,7 +1148,7 @@
               },
               "styleOverrides": [
                 {
-                  "overrideId": "ebc9035251d344d0ba9efc111fc35e04",
+                  "overrideId": "5e912c20df69475b9844e6ce7beab93d",
                   "elementId": "box0",
                   "elementProperty": "color",
                   "override": {
@@ -1165,7 +1165,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "ad9ed3c9e1704c2495dfb3a1b206e565",
+                    "id": "d7f9387d731d465085fd02942d2c989f",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -1367,7 +1367,7 @@
           "feedbacks": [
             {
               "type": "feedback",
-              "id": "c36d22606afc4deeb3f46cc53b0d4b51",
+              "id": "4d1802cc112b4866b2e18f2b65b71390",
               "connectionId": "internal",
               "definitionId": "variable_value",
               "options": {
@@ -1390,7 +1390,7 @@
               },
               "styleOverrides": [
                 {
-                  "overrideId": "868783dee64143d387a6f7940954c344",
+                  "overrideId": "4d3bfa7b74fe481882fcf6e607cb381e",
                   "elementId": "box0",
                   "elementProperty": "color",
                   "override": {
@@ -1407,7 +1407,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "3d65f607e277480783445156ee58dc71",
+                    "id": "85f77e0b3a5645148dc50ed854da753c",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -1609,7 +1609,7 @@
           "feedbacks": [
             {
               "type": "feedback",
-              "id": "6f13ee01ed0540de8c4620df5fb2fb78",
+              "id": "ca83a888f9e049aba14020b1476c31de",
               "connectionId": "internal",
               "definitionId": "variable_value",
               "options": {
@@ -1632,7 +1632,7 @@
               },
               "styleOverrides": [
                 {
-                  "overrideId": "b4f5ec36903e4c89b94d226a9cb6b067",
+                  "overrideId": "7e10dab1c9734cfea5be8a1dbd7ee090",
                   "elementId": "box0",
                   "elementProperty": "color",
                   "override": {
@@ -1649,7 +1649,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "72864f91e72b416e9fe4d465d4318c42",
+                    "id": "3c8fe8838e324d628049841def30cfa9",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -1851,7 +1851,7 @@
           "feedbacks": [
             {
               "type": "feedback",
-              "id": "7857c2b180bf4ac4b9c70a8cb34586a9",
+              "id": "36a2a0858b2942bb875c19af48325a8f",
               "connectionId": "internal",
               "definitionId": "variable_value",
               "options": {
@@ -1874,7 +1874,7 @@
               },
               "styleOverrides": [
                 {
-                  "overrideId": "15015d9c41804e6f92c1907f79b05fa7",
+                  "overrideId": "8ff25920b152496ea593f86260cb5cb8",
                   "elementId": "box0",
                   "elementProperty": "color",
                   "override": {
@@ -1891,7 +1891,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "e865d2130758441f8b556abd9946d492",
+                    "id": "4af9fb68ff314fbfb76c93222d67f22b",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -2099,7 +2099,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "29f05278ad6940aba28f34d58dd16c24",
+                    "id": "8ee262436b464bfdbef80516d52f5bf6",
                     "connectionId": "internal",
                     "definitionId": "set_page",
                     "options": {
@@ -2115,7 +2115,7 @@
                   },
                   {
                     "type": "action",
-                    "id": "cf3b9b47998e4908b0ddb0adf49400f5",
+                    "id": "c6df973f42d34265895104fa6fc3d33a",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -2317,7 +2317,7 @@
           "feedbacks": [
             {
               "type": "feedback",
-              "id": "75aef5e99132438185c24ca79625e67c",
+              "id": "18e415214bc64b1485f50ea9e4328d66",
               "connectionId": "internal",
               "definitionId": "variable_value",
               "options": {
@@ -2340,7 +2340,7 @@
               },
               "styleOverrides": [
                 {
-                  "overrideId": "35c8900f38b540f39e849384c25d9de6",
+                  "overrideId": "042152ca2c23497283dbd997bdc226f5",
                   "elementId": "box0",
                   "elementProperty": "color",
                   "override": {
@@ -2357,7 +2357,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "62a77f7a657b4155ad58529ea6774fcd",
+                    "id": "d8d1d035589c49d99a0d7792329981de",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -2559,7 +2559,7 @@
           "feedbacks": [
             {
               "type": "feedback",
-              "id": "a1825861fbcb4818b9d84b11b41f241d",
+              "id": "510576ea408244379f17c28a98cf96a9",
               "connectionId": "internal",
               "definitionId": "variable_value",
               "options": {
@@ -2582,7 +2582,7 @@
               },
               "styleOverrides": [
                 {
-                  "overrideId": "b7905e00972841e8ba87758d6cf1cefc",
+                  "overrideId": "9e4e9018b1404cad8405149a818a003c",
                   "elementId": "box0",
                   "elementProperty": "color",
                   "override": {
@@ -2599,7 +2599,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "fe00d7136ef04e90a2b2eee04a49aae6",
+                    "id": "e6cfe24f9b0a4fdba7d0efa406c4b609",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -2805,7 +2805,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "74646fad551e41ecab548a163150bf55",
+                    "id": "12cbd34284bf4ab8ad753085d3c0ab90",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -3007,7 +3007,7 @@
           "feedbacks": [
             {
               "type": "feedback",
-              "id": "360a176fecee4d3cb8189846afa2eeb4",
+              "id": "72e10691ee8545279a2dffb12bb71557",
               "connectionId": "internal",
               "definitionId": "variable_value",
               "options": {
@@ -3030,7 +3030,7 @@
               },
               "styleOverrides": [
                 {
-                  "overrideId": "9168346e3e29441f83bc1981251614f7",
+                  "overrideId": "08cf8be6e5b840d7aff1990166cdc85b",
                   "elementId": "box0",
                   "elementProperty": "color",
                   "override": {
@@ -3042,7 +3042,7 @@
             },
             {
               "type": "feedback",
-              "id": "f1e5cef93b8545f4964faa52dc7fe395",
+              "id": "593c539fb74447a78a01ce41738aa351",
               "connectionId": "internal",
               "definitionId": "variable_value",
               "options": {
@@ -3065,7 +3065,7 @@
               },
               "styleOverrides": [
                 {
-                  "overrideId": "757921e883ec4947ae7ef62c2cc6a03d",
+                  "overrideId": "425c5bf8209e4fec84a61763f3b9682e",
                   "elementId": "box0",
                   "elementProperty": "color",
                   "override": {
@@ -3262,7 +3262,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "8254c4c0617049439d5c046b002d5cd0",
+                    "id": "11e41b5da3a44855895c138433c511f2",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -3468,7 +3468,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "499261ba05664800a84fa238a95ccb8d",
+                    "id": "0d233b7b5828492d9831c4ffd37a093a",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -3674,7 +3674,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "7e6eb9fe08d346c6bb90ed8d712f887e",
+                    "id": "00f5e5a03db04993af63772c244f3200",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -3882,7 +3882,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "1bdeafc1220544a8ba01b632bc0f1b1c",
+                    "id": "307248cd41974a28b707d64690c34240",
                     "connectionId": "internal",
                     "definitionId": "set_page",
                     "options": {
@@ -3898,7 +3898,7 @@
                   },
                   {
                     "type": "action",
-                    "id": "703a89c2b7e847c59a209ca4ed9553d0",
+                    "id": "36083723940a458b86251a837df64276",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -4100,7 +4100,7 @@
           "feedbacks": [
             {
               "type": "feedback",
-              "id": "0ef45a3643db442bbe7dabc58b270b3e",
+              "id": "daf5a581e8f748a58707e1e40b8e015a",
               "connectionId": "internal",
               "definitionId": "variable_value",
               "options": {
@@ -4123,7 +4123,7 @@
               },
               "styleOverrides": [
                 {
-                  "overrideId": "51b4e0a0a6ab497fb3ad0578928e1c02",
+                  "overrideId": "eddd9d3a48074175b818415830aad336",
                   "elementId": "box0",
                   "elementProperty": "color",
                   "override": {
@@ -4140,7 +4140,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "b6c372d7d62f478d89fded0d6545647c",
+                    "id": "b3956b5cc84a4372b0cdf85db0658e78",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -4342,7 +4342,7 @@
           "feedbacks": [
             {
               "type": "feedback",
-              "id": "d25398a5d07547528976ca69a2557482",
+              "id": "c13598a99b8b4b1cb3e44fd87c042059",
               "connectionId": "internal",
               "definitionId": "variable_value",
               "options": {
@@ -4365,7 +4365,7 @@
               },
               "styleOverrides": [
                 {
-                  "overrideId": "27b6d341d87d45398725b3b9dc6da350",
+                  "overrideId": "0bf7d42190f44163882b5b8c4f6643c1",
                   "elementId": "box0",
                   "elementProperty": "color",
                   "override": {
@@ -4382,7 +4382,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "a9c46e1999fc47ad9895e965d4230445",
+                    "id": "93f65c2c86c644f89417da6ba5072b6c",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -4524,7 +4524,7 @@
                   "isExpression": false
                 },
                 "text": {
-                  "value": "WALL\nECHO",
+                  "value": "WALL\nKONTRAST",
                   "isExpression": false
                 },
                 "color": {
@@ -4584,7 +4584,7 @@
           "feedbacks": [
             {
               "type": "feedback",
-              "id": "45e607470bcd40c4a4a21522de2d1260",
+              "id": "ef85a95c2c6b40f9b090e74c28cf7fb1",
               "connectionId": "internal",
               "definitionId": "variable_value",
               "options": {
@@ -4607,7 +4607,7 @@
               },
               "styleOverrides": [
                 {
-                  "overrideId": "d27973677e9040a687034b526f73d4c9",
+                  "overrideId": "ee60d830b9f64e2c8587da76840b6246",
                   "elementId": "box0",
                   "elementProperty": "color",
                   "override": {
@@ -4624,7 +4624,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "b823fe3e4e964028a8190f694d55baa9",
+                    "id": "531edb089d854901b00f2e37991321eb",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -4766,7 +4766,7 @@
                   "isExpression": false
                 },
                 "text": {
-                  "value": "WALL\nMIRROR",
+                  "value": "WALL\nEISBLAU",
                   "isExpression": false
                 },
                 "color": {
@@ -4826,7 +4826,7 @@
           "feedbacks": [
             {
               "type": "feedback",
-              "id": "20e04fab031a47428522e79b204a9c17",
+              "id": "9416949e0c1e424186c8a8fa295564e6",
               "connectionId": "internal",
               "definitionId": "variable_value",
               "options": {
@@ -4849,7 +4849,7 @@
               },
               "styleOverrides": [
                 {
-                  "overrideId": "517c8a73318042f1b4d8c8680b937e59",
+                  "overrideId": "e50f648bd87844a3ba9fbfc823291be6",
                   "elementId": "box0",
                   "elementProperty": "color",
                   "override": {
@@ -4866,7 +4866,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "114d1e3e8487478f809b57ff52473e12",
+                    "id": "44e38a082941422c9ad1a1879ffa1720",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -5008,7 +5008,7 @@
                   "isExpression": false
                 },
                 "text": {
-                  "value": "WALL\nRGB",
+                  "value": "WALL\nWARM",
                   "isExpression": false
                 },
                 "color": {
@@ -5068,7 +5068,7 @@
           "feedbacks": [
             {
               "type": "feedback",
-              "id": "172dfbcbe5b64d65b02707f1e30f670a",
+              "id": "b0d79064f1b949a98b572deb9ed0a92f",
               "connectionId": "internal",
               "definitionId": "variable_value",
               "options": {
@@ -5091,7 +5091,7 @@
               },
               "styleOverrides": [
                 {
-                  "overrideId": "aed43224a2c448cf83d3e6a30284cce5",
+                  "overrideId": "4ce573c7fec6455ba149189a56819f83",
                   "elementId": "box0",
                   "elementProperty": "color",
                   "override": {
@@ -5108,7 +5108,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "d553b3eea1114601b318127f8aad0b4d",
+                    "id": "b325d6e7e1c0431bb3f45b5678f7f434",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -5250,7 +5250,7 @@
                   "isExpression": false
                 },
                 "text": {
-                  "value": "WALL\nPOP\nTILES",
+                  "value": "WALL\nRGB SOFT",
                   "isExpression": false
                 },
                 "color": {
@@ -5310,7 +5310,7 @@
           "feedbacks": [
             {
               "type": "feedback",
-              "id": "36229d1733a645b4a6aa95265560a467",
+              "id": "bd6c16d4654c47889c0b7e9e20d0ea4f",
               "connectionId": "internal",
               "definitionId": "variable_value",
               "options": {
@@ -5333,7 +5333,7 @@
               },
               "styleOverrides": [
                 {
-                  "overrideId": "41c2ea3168154d449480bf5767537cd8",
+                  "overrideId": "6f9603e8eb234ceebf4f04358165376d",
                   "elementId": "box0",
                   "elementProperty": "color",
                   "override": {
@@ -5350,7 +5350,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "b95dc27ef31e4fe3b912d70c2004a6ff",
+                    "id": "78b137b50b1541af87f320560557f0f0",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -5492,7 +5492,7 @@
                   "isExpression": false
                 },
                 "text": {
-                  "value": "WALL\nGRID",
+                  "value": "WALL\nSPIEGEL",
                   "isExpression": false
                 },
                 "color": {
@@ -5552,7 +5552,7 @@
           "feedbacks": [
             {
               "type": "feedback",
-              "id": "6d95e2807fec4c7b9d0e35b7dc39c9fe",
+              "id": "b3b3196ae33a445e8c5a783b28f3c1da",
               "connectionId": "internal",
               "definitionId": "variable_value",
               "options": {
@@ -5575,7 +5575,7 @@
               },
               "styleOverrides": [
                 {
-                  "overrideId": "2501d5df03164e528ede95e30b951636",
+                  "overrideId": "37811fda8edd463c9e459807c5bd0d6e",
                   "elementId": "box0",
                   "elementProperty": "color",
                   "override": {
@@ -5592,7 +5592,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "5d1c7ef161304002a8312c17137edaeb",
+                    "id": "4ab18ac49ad04c37955056b1094395ac",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -5800,7 +5800,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "3d1449eb6e904872b19f80ebabdbbb47",
+                    "id": "3cebb6f2b43c4db0a062f922e57f39d2",
                     "connectionId": "internal",
                     "definitionId": "set_page",
                     "options": {
@@ -5816,7 +5816,7 @@
                   },
                   {
                     "type": "action",
-                    "id": "ac1c58be97904035af74b6754b23626c",
+                    "id": "3acc224e5d1342078599e7e3cd89032b",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -6018,7 +6018,7 @@
           "feedbacks": [
             {
               "type": "feedback",
-              "id": "5ec848f900b14c3580d7b4a49b9f3271",
+              "id": "f6abe40b46e64439b5dd915ecff779bf",
               "connectionId": "internal",
               "definitionId": "variable_value",
               "options": {
@@ -6041,7 +6041,7 @@
               },
               "styleOverrides": [
                 {
-                  "overrideId": "e297c247e6854a5ba0736c6ca5c2cf88",
+                  "overrideId": "01a2fca69e664c7abeb1913d32d1bbed",
                   "elementId": "box0",
                   "elementProperty": "color",
                   "override": {
@@ -6058,7 +6058,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "85e5006fb2e740e6973245ba0ce693ab",
+                    "id": "593ab6ed42f74b479ef1c432aa4b9040",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -6092,6 +6092,248 @@
           "localVariables": []
         },
         "2": {
+          "type": "button-layered",
+          "style": {
+            "layers": [
+              {
+                "id": "canvas",
+                "name": "Canvas",
+                "usage": "auto",
+                "type": "canvas",
+                "decoration": {
+                  "value": "none",
+                  "isExpression": false
+                },
+                "showStatusIcons": {
+                  "value": "default",
+                  "isExpression": false
+                }
+              },
+              {
+                "id": "box0",
+                "name": "Background",
+                "usage": "auto",
+                "type": "box",
+                "enabled": {
+                  "value": true,
+                  "isExpression": false
+                },
+                "opacity": {
+                  "value": 100,
+                  "isExpression": false
+                },
+                "x": {
+                  "value": 0,
+                  "isExpression": false
+                },
+                "y": {
+                  "value": 0,
+                  "isExpression": false
+                },
+                "width": {
+                  "value": 100,
+                  "isExpression": false
+                },
+                "height": {
+                  "value": 100,
+                  "isExpression": false
+                },
+                "rotation": {
+                  "value": 0,
+                  "isExpression": false
+                },
+                "color": {
+                  "value": 4073564,
+                  "isExpression": false
+                },
+                "borderWidth": {
+                  "value": 0,
+                  "isExpression": false
+                },
+                "borderColor": {
+                  "value": 0,
+                  "isExpression": false
+                },
+                "borderPosition": {
+                  "value": "inside",
+                  "isExpression": false
+                },
+                "pinnedProperties": [
+                  "color"
+                ],
+                "cornerRadius": {
+                  "value": 0,
+                  "isExpression": false
+                }
+              },
+              {
+                "id": "text0",
+                "name": "Text",
+                "usage": "auto",
+                "type": "text",
+                "enabled": {
+                  "value": true,
+                  "isExpression": false
+                },
+                "opacity": {
+                  "value": 100,
+                  "isExpression": false
+                },
+                "x": {
+                  "value": 0,
+                  "isExpression": false
+                },
+                "y": {
+                  "value": 0,
+                  "isExpression": false
+                },
+                "width": {
+                  "value": 100,
+                  "isExpression": false
+                },
+                "height": {
+                  "value": 100,
+                  "isExpression": false
+                },
+                "rotation": {
+                  "value": 0,
+                  "isExpression": false
+                },
+                "text": {
+                  "value": "IMAG\nKONTRAST",
+                  "isExpression": false
+                },
+                "color": {
+                  "value": 16777215,
+                  "isExpression": false
+                },
+                "halign": {
+                  "value": "center",
+                  "isExpression": false
+                },
+                "valign": {
+                  "value": "center",
+                  "isExpression": false
+                },
+                "fontsize": {
+                  "value": 22,
+                  "isExpression": false
+                },
+                "fontsizeAllowShrink": {
+                  "value": true,
+                  "isExpression": false
+                },
+                "font": {
+                  "value": "companion-sans",
+                  "isExpression": false
+                },
+                "outlineColor": {
+                  "value": 4278190080,
+                  "isExpression": false
+                },
+                "pinnedProperties": [
+                  "text",
+                  "fontsize",
+                  "fontsizeAllowShrink",
+                  "color",
+                  "halign",
+                  "valign"
+                ],
+                "weight": {
+                  "value": "normal",
+                  "isExpression": false
+                },
+                "styles": {
+                  "value": [],
+                  "isExpression": false
+                }
+              }
+            ]
+          },
+          "options": {
+            "stepProgression": "auto",
+            "stepExpression": "",
+            "rotaryActions": false,
+            "canModifyStyleInApis": false,
+            "notes": "IMAG: Livebild mit Effekt; Overlay bleibt für Kombination erhalten."
+          },
+          "feedbacks": [
+            {
+              "type": "feedback",
+              "id": "e4d3e0f0c6a14b0fa2bc272c85e79453",
+              "connectionId": "internal",
+              "definitionId": "variable_value",
+              "options": {
+                "variable": {
+                  "value": "custom:kmfri_imag1_active",
+                  "isExpression": false
+                },
+                "op": {
+                  "value": "eq",
+                  "isExpression": false
+                },
+                "value": {
+                  "value": "1",
+                  "isExpression": false
+                }
+              },
+              "isInverted": {
+                "value": false,
+                "isExpression": false
+              },
+              "styleOverrides": [
+                {
+                  "overrideId": "ec389e31a64748cf9d84acf2122a82d0",
+                  "elementId": "box0",
+                  "elementProperty": "color",
+                  "override": {
+                    "value": 1475660,
+                    "isExpression": false
+                  }
+                }
+              ]
+            }
+          ],
+          "steps": {
+            "0": {
+              "action_sets": {
+                "down": [
+                  {
+                    "type": "action",
+                    "id": "2b8d6d5fb3994821be0664184e10f012",
+                    "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
+                    "definitionId": "oscCustomCommand",
+                    "options": {
+                      "customPath": {
+                        "value": "/km/fri/camera/18/imag/1",
+                        "isExpression": false
+                      },
+                      "relativeType": {
+                        "value": "n",
+                        "isExpression": false
+                      },
+                      "oscType": {
+                        "value": "n",
+                        "isExpression": false
+                      },
+                      "customValue": {
+                        "value": "",
+                        "isExpression": false
+                      }
+                    },
+                    "upgradeIndex": 5
+                  }
+                ],
+                "up": []
+              },
+              "options": {
+                "runWhileHeld": []
+              }
+            }
+          },
+          "localVariables": []
+        },
+        "3": {
           "type": "button-layered",
           "style": {
             "layers": [
@@ -6260,249 +6502,7 @@
           "feedbacks": [
             {
               "type": "feedback",
-              "id": "2a0b73708c8d4160a3a9fe109ce26dd0",
-              "connectionId": "internal",
-              "definitionId": "variable_value",
-              "options": {
-                "variable": {
-                  "value": "custom:kmfri_imag1_active",
-                  "isExpression": false
-                },
-                "op": {
-                  "value": "eq",
-                  "isExpression": false
-                },
-                "value": {
-                  "value": "1",
-                  "isExpression": false
-                }
-              },
-              "isInverted": {
-                "value": false,
-                "isExpression": false
-              },
-              "styleOverrides": [
-                {
-                  "overrideId": "fcf917ce0e3a49b2a44595131b949327",
-                  "elementId": "box0",
-                  "elementProperty": "color",
-                  "override": {
-                    "value": 1475660,
-                    "isExpression": false
-                  }
-                }
-              ]
-            }
-          ],
-          "steps": {
-            "0": {
-              "action_sets": {
-                "down": [
-                  {
-                    "type": "action",
-                    "id": "8a92abfc8f634d65b707d068075bd1a1",
-                    "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
-                    "definitionId": "oscCustomCommand",
-                    "options": {
-                      "customPath": {
-                        "value": "/km/fri/camera/18/imag/1",
-                        "isExpression": false
-                      },
-                      "relativeType": {
-                        "value": "n",
-                        "isExpression": false
-                      },
-                      "oscType": {
-                        "value": "n",
-                        "isExpression": false
-                      },
-                      "customValue": {
-                        "value": "",
-                        "isExpression": false
-                      }
-                    },
-                    "upgradeIndex": 5
-                  }
-                ],
-                "up": []
-              },
-              "options": {
-                "runWhileHeld": []
-              }
-            }
-          },
-          "localVariables": []
-        },
-        "3": {
-          "type": "button-layered",
-          "style": {
-            "layers": [
-              {
-                "id": "canvas",
-                "name": "Canvas",
-                "usage": "auto",
-                "type": "canvas",
-                "decoration": {
-                  "value": "none",
-                  "isExpression": false
-                },
-                "showStatusIcons": {
-                  "value": "default",
-                  "isExpression": false
-                }
-              },
-              {
-                "id": "box0",
-                "name": "Background",
-                "usage": "auto",
-                "type": "box",
-                "enabled": {
-                  "value": true,
-                  "isExpression": false
-                },
-                "opacity": {
-                  "value": 100,
-                  "isExpression": false
-                },
-                "x": {
-                  "value": 0,
-                  "isExpression": false
-                },
-                "y": {
-                  "value": 0,
-                  "isExpression": false
-                },
-                "width": {
-                  "value": 100,
-                  "isExpression": false
-                },
-                "height": {
-                  "value": 100,
-                  "isExpression": false
-                },
-                "rotation": {
-                  "value": 0,
-                  "isExpression": false
-                },
-                "color": {
-                  "value": 4073564,
-                  "isExpression": false
-                },
-                "borderWidth": {
-                  "value": 0,
-                  "isExpression": false
-                },
-                "borderColor": {
-                  "value": 0,
-                  "isExpression": false
-                },
-                "borderPosition": {
-                  "value": "inside",
-                  "isExpression": false
-                },
-                "pinnedProperties": [
-                  "color"
-                ],
-                "cornerRadius": {
-                  "value": 0,
-                  "isExpression": false
-                }
-              },
-              {
-                "id": "text0",
-                "name": "Text",
-                "usage": "auto",
-                "type": "text",
-                "enabled": {
-                  "value": true,
-                  "isExpression": false
-                },
-                "opacity": {
-                  "value": 100,
-                  "isExpression": false
-                },
-                "x": {
-                  "value": 0,
-                  "isExpression": false
-                },
-                "y": {
-                  "value": 0,
-                  "isExpression": false
-                },
-                "width": {
-                  "value": 100,
-                  "isExpression": false
-                },
-                "height": {
-                  "value": 100,
-                  "isExpression": false
-                },
-                "rotation": {
-                  "value": 0,
-                  "isExpression": false
-                },
-                "text": {
-                  "value": "IMAG\nECHO",
-                  "isExpression": false
-                },
-                "color": {
-                  "value": 16777215,
-                  "isExpression": false
-                },
-                "halign": {
-                  "value": "center",
-                  "isExpression": false
-                },
-                "valign": {
-                  "value": "center",
-                  "isExpression": false
-                },
-                "fontsize": {
-                  "value": 22,
-                  "isExpression": false
-                },
-                "fontsizeAllowShrink": {
-                  "value": true,
-                  "isExpression": false
-                },
-                "font": {
-                  "value": "companion-sans",
-                  "isExpression": false
-                },
-                "outlineColor": {
-                  "value": 4278190080,
-                  "isExpression": false
-                },
-                "pinnedProperties": [
-                  "text",
-                  "fontsize",
-                  "fontsizeAllowShrink",
-                  "color",
-                  "halign",
-                  "valign"
-                ],
-                "weight": {
-                  "value": "normal",
-                  "isExpression": false
-                },
-                "styles": {
-                  "value": [],
-                  "isExpression": false
-                }
-              }
-            ]
-          },
-          "options": {
-            "stepProgression": "auto",
-            "stepExpression": "",
-            "rotaryActions": false,
-            "canModifyStyleInApis": false,
-            "notes": "IMAG: Livebild mit Effekt; Overlay bleibt für Kombination erhalten."
-          },
-          "feedbacks": [
-            {
-              "type": "feedback",
-              "id": "9d0df683e82a4d20b92c7c18130db6d7",
+              "id": "d10216071dd54cb388e6509c1044a2e4",
               "connectionId": "internal",
               "definitionId": "variable_value",
               "options": {
@@ -6525,7 +6525,7 @@
               },
               "styleOverrides": [
                 {
-                  "overrideId": "25ac8e2f14fd4ee0b3918554103e42b5",
+                  "overrideId": "bff2ff5ba97f44e89d83cd85c7fcc316",
                   "elementId": "box0",
                   "elementProperty": "color",
                   "override": {
@@ -6542,7 +6542,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "d1577d5d056a46d4aa97be900265659b",
+                    "id": "2816d15308224b8e9ac6c9b7cd5e4540",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -6684,7 +6684,7 @@
                   "isExpression": false
                 },
                 "text": {
-                  "value": "IMAG\nPRISM",
+                  "value": "IMAG\nEISBLAU",
                   "isExpression": false
                 },
                 "color": {
@@ -6744,7 +6744,7 @@
           "feedbacks": [
             {
               "type": "feedback",
-              "id": "80961db6958649e08848996b8f321d92",
+              "id": "448d1544e95b4cf5a132e2d3f69b31ed",
               "connectionId": "internal",
               "definitionId": "variable_value",
               "options": {
@@ -6767,7 +6767,7 @@
               },
               "styleOverrides": [
                 {
-                  "overrideId": "30c747a2a61d4caa9d496a254581b9ce",
+                  "overrideId": "d264aa0fa5f749ffa2cbf730b38dae1d",
                   "elementId": "box0",
                   "elementProperty": "color",
                   "override": {
@@ -6784,7 +6784,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "af605729e98e4263be38c06a01529f3e",
+                    "id": "8063a4039d724dd9be7ac940e94b2a2a",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -6926,7 +6926,7 @@
                   "isExpression": false
                 },
                 "text": {
-                  "value": "IMAG\nRGB",
+                  "value": "IMAG\nWARM",
                   "isExpression": false
                 },
                 "color": {
@@ -6986,7 +6986,7 @@
           "feedbacks": [
             {
               "type": "feedback",
-              "id": "b0ec10b042e24439a6ae7dddb6ab84f2",
+              "id": "e95488aed3af40c7af193e715c699fd9",
               "connectionId": "internal",
               "definitionId": "variable_value",
               "options": {
@@ -7009,7 +7009,7 @@
               },
               "styleOverrides": [
                 {
-                  "overrideId": "6e3403fd7802461b9bc7c0fd5695e643",
+                  "overrideId": "a2eed611e0a342aca25a0281fc2323e7",
                   "elementId": "box0",
                   "elementProperty": "color",
                   "override": {
@@ -7026,7 +7026,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "a4383754257244eb82d2327c78f42a48",
+                    "id": "2c9c48b09e734c20b3ebd141dd80e86c",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -7168,7 +7168,7 @@
                   "isExpression": false
                 },
                 "text": {
-                  "value": "IMAG\nHOLD",
+                  "value": "IMAG\nRGB SOFT",
                   "isExpression": false
                 },
                 "color": {
@@ -7228,7 +7228,7 @@
           "feedbacks": [
             {
               "type": "feedback",
-              "id": "17378cae6aa1467388b33ccac36651da",
+              "id": "2f42c579fe4b4ea8b058af501f18a9fb",
               "connectionId": "internal",
               "definitionId": "variable_value",
               "options": {
@@ -7251,7 +7251,7 @@
               },
               "styleOverrides": [
                 {
-                  "overrideId": "2a08658145d341dcab23422ada199023",
+                  "overrideId": "00625f1053b64309b1f892709abbd45e",
                   "elementId": "box0",
                   "elementProperty": "color",
                   "override": {
@@ -7268,7 +7268,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "0a5b21780fdf4d5ab37a02885ad1de1e",
+                    "id": "4a52b40339dc417885fb5b2ffbfc5420",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {
@@ -7470,7 +7470,7 @@
           "feedbacks": [
             {
               "type": "feedback",
-              "id": "c7579dce0df24d5b89d3c3cb113ca31e",
+              "id": "21694545ec574404b15752740818eb38",
               "connectionId": "internal",
               "definitionId": "variable_value",
               "options": {
@@ -7493,7 +7493,7 @@
               },
               "styleOverrides": [
                 {
-                  "overrideId": "e308b176f529479daef598a670382939",
+                  "overrideId": "da229a4fc97e4dc1ad8ae36db11ea15b",
                   "elementId": "box0",
                   "elementProperty": "color",
                   "override": {
@@ -7510,7 +7510,7 @@
                 "down": [
                   {
                     "type": "action",
-                    "id": "be9fd07486bc4d6abbf6ca2c47745227",
+                    "id": "315841493d1a4ef1b2cc85046928d2eb",
                     "connectionId": "xHeM8HFL0wO-YpOUGhs5E",
                     "definitionId": "oscCustomCommand",
                     "options": {

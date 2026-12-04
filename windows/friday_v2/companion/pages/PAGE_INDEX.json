@@ -78,5 +78,13 @@
     "file": "PAGE_19.companionconfig",
     "cues": 0,
     "banks": 1
+  },
+  {
+    "number": 20,
+    "name": "Kamera FX Live",
+    "id": "YctTBb5Jvuqk5YPHvYG17",
+    "file": "PAGE_20.companionconfig",
+    "cues": 0,
+    "banks": 1
   }
 ]

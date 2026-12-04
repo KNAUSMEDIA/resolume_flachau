@@ -8281,6 +8281,247 @@
           "height": 0
         }
       ]
+    },
+    {
+      "id": 1796385340249,
+      "name": "Kamera FX Live",
+      "clips": [
+        {
+          "id": 1796385340262,
+          "name": "WALL CLEAN",
+          "layer": 4,
+          "layerId": 1796053322106,
+          "column": 1,
+          "path": null,
+          "source": "Video Router",
+          "video": true,
+          "audio": false,
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "id": 1796385340292,
+          "name": "WALL MONO SOFT",
+          "layer": 4,
+          "layerId": 1796053322106,
+          "column": 2,
+          "path": null,
+          "source": "Video Router",
+          "video": true,
+          "audio": false,
+          "effects": [
+            "Transform",
+            "Saturation"
+          ],
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "id": 1796385340326,
+          "name": "WALL KONTRAST",
+          "layer": 4,
+          "layerId": 1796053322106,
+          "column": 3,
+          "path": null,
+          "source": "Video Router",
+          "video": true,
+          "audio": false,
+          "effects": [
+            "Transform",
+            "BrightnessContrast"
+          ],
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "id": 1796385340358,
+          "name": "WALL EISBLAU",
+          "layer": 4,
+          "layerId": 1796053322106,
+          "column": 4,
+          "path": null,
+          "source": "Video Router",
+          "video": true,
+          "audio": false,
+          "effects": [
+            "Transform",
+            "Colorize"
+          ],
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "id": 1796385340390,
+          "name": "WALL WARM",
+          "layer": 4,
+          "layerId": 1796053322106,
+          "column": 5,
+          "path": null,
+          "source": "Video Router",
+          "video": true,
+          "audio": false,
+          "effects": [
+            "Transform",
+            "Colorize"
+          ],
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "id": 1796385340419,
+          "name": "WALL RGB SOFT",
+          "layer": 4,
+          "layerId": 1796053322106,
+          "column": 6,
+          "path": null,
+          "source": "Video Router",
+          "video": true,
+          "audio": false,
+          "effects": [
+            "Transform",
+            "ShiftRGB"
+          ],
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "id": 1796385340444,
+          "name": "WALL SPIEGEL",
+          "layer": 4,
+          "layerId": 1796053322106,
+          "column": 7,
+          "path": null,
+          "source": "Video Router",
+          "video": true,
+          "audio": false,
+          "effects": [
+            "Transform",
+            "Mirror"
+          ],
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "id": 1796385340271,
+          "name": "DeckLink 8K Pro (4) - SDI 4",
+          "layer": 7,
+          "layerId": 1796053323650,
+          "column": 1,
+          "path": null,
+          "source": "DeckLink 8K Pro (4) - SDI 4",
+          "video": true,
+          "audio": false,
+          "effects": [
+            "Transform"
+          ],
+          "width": 3840,
+          "height": 2160
+        },
+        {
+          "id": 1796385340276,
+          "name": "IMAG CLEAN",
+          "layer": 8,
+          "layerId": 1796053324313,
+          "column": 1,
+          "path": null,
+          "source": "Video Router",
+          "video": true,
+          "audio": false,
+          "effects": [
+            "Transform"
+          ],
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "id": 1796385340306,
+          "name": "IMAG KONTRAST",
+          "layer": 8,
+          "layerId": 1796053324313,
+          "column": 2,
+          "path": null,
+          "source": "Video Router",
+          "video": true,
+          "audio": false,
+          "effects": [
+            "Transform",
+            "BrightnessContrast"
+          ],
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "id": 1796385340337,
+          "name": "IMAG MONO SOFT",
+          "layer": 8,
+          "layerId": 1796053324313,
+          "column": 3,
+          "path": null,
+          "source": "Video Router",
+          "video": true,
+          "audio": false,
+          "effects": [
+            "Transform",
+            "Saturation"
+          ],
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "id": 1796385340369,
+          "name": "IMAG EISBLAU",
+          "layer": 8,
+          "layerId": 1796053324313,
+          "column": 4,
+          "path": null,
+          "source": "Video Router",
+          "video": true,
+          "audio": false,
+          "effects": [
+            "Transform",
+            "Colorize"
+          ],
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "id": 1796385340401,
+          "name": "IMAG WARM",
+          "layer": 8,
+          "layerId": 1796053324313,
+          "column": 5,
+          "path": null,
+          "source": "Video Router",
+          "video": true,
+          "audio": false,
+          "effects": [
+            "Transform",
+            "Colorize"
+          ],
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "id": 1796385340430,
+          "name": "IMAG RGB SOFT",
+          "layer": 8,
+          "layerId": 1796053324313,
+          "column": 6,
+          "path": null,
+          "source": "Video Router",
+          "video": true,
+          "audio": false,
+          "effects": [
+            "Transform",
+            "ShiftRGB"
+          ],
+          "width": 1920,
+          "height": 1080
+        }
+      ]
     }
   ]
 }

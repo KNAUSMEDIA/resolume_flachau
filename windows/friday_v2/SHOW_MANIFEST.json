@@ -380,149 +380,149 @@
       ],
       "mainCamera": {
         "0": {
-          "id": 1796286123046,
-          "name": "Camera Clean | Imag Input",
+          "id": 1796385340262,
+          "name": "WALL CLEAN",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 1,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "1": {
-          "id": 1796286123076,
-          "name": "Camera Mono | Imag Input",
+          "id": 1796385340292,
+          "name": "WALL MONO SOFT",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 2,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "2": {
-          "id": 1796286123111,
-          "name": "Camera Echo | Imag Input",
+          "id": 1796385340326,
+          "name": "WALL KONTRAST",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 3,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "3": {
-          "id": 1796286123150,
-          "name": "Camera Mirror | Imag Input",
+          "id": 1796385340358,
+          "name": "WALL EISBLAU",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 4,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "4": {
-          "id": 1796286123189,
-          "name": "Camera RGB | Imag Input",
+          "id": 1796385340390,
+          "name": "WALL WARM",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 5,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "5": {
-          "id": 1796286123228,
-          "name": "Camera Pop Tiles | Imag Input",
+          "id": 1796385340419,
+          "name": "WALL RGB SOFT",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 6,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "6": {
-          "id": 1796286123263,
-          "name": "Camera Grid Pulse | Imag Input",
+          "id": 1796385340444,
+          "name": "WALL SPIEGEL",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 7,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         }
       },
       "imagCamera": {
         "0": {
-          "id": 1796286123058,
-          "name": "Camera Clean",
+          "id": 1796385340276,
+          "name": "IMAG CLEAN",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 1,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         },
         "1": {
-          "id": 1796286123089,
-          "name": "Camera Mono",
+          "id": 1796385340306,
+          "name": "IMAG KONTRAST",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 2,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         },
         "2": {
-          "id": 1796286123124,
-          "name": "Camera Echo",
+          "id": 1796385340337,
+          "name": "IMAG MONO SOFT",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 3,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         },
         "3": {
-          "id": 1796286123163,
-          "name": "Camera Prism",
+          "id": 1796385340369,
+          "name": "IMAG EISBLAU",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 4,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         },
         "4": {
-          "id": 1796286123202,
-          "name": "Camera RGB Stutter",
+          "id": 1796385340401,
+          "name": "IMAG WARM",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 5,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         },
         "5": {
-          "id": 1796286123241,
-          "name": "Camera Freeze Hold",
+          "id": 1796385340430,
+          "name": "IMAG RGB SOFT",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 6,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         }
       },
       "input": null,
@@ -1183,149 +1183,149 @@
       ],
       "mainCamera": {
         "0": {
-          "id": 1796286123046,
-          "name": "Camera Clean | Imag Input",
+          "id": 1796385340262,
+          "name": "WALL CLEAN",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 1,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "1": {
-          "id": 1796286123076,
-          "name": "Camera Mono | Imag Input",
+          "id": 1796385340292,
+          "name": "WALL MONO SOFT",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 2,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "2": {
-          "id": 1796286123111,
-          "name": "Camera Echo | Imag Input",
+          "id": 1796385340326,
+          "name": "WALL KONTRAST",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 3,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "3": {
-          "id": 1796286123150,
-          "name": "Camera Mirror | Imag Input",
+          "id": 1796385340358,
+          "name": "WALL EISBLAU",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 4,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "4": {
-          "id": 1796286123189,
-          "name": "Camera RGB | Imag Input",
+          "id": 1796385340390,
+          "name": "WALL WARM",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 5,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "5": {
-          "id": 1796286123228,
-          "name": "Camera Pop Tiles | Imag Input",
+          "id": 1796385340419,
+          "name": "WALL RGB SOFT",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 6,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "6": {
-          "id": 1796286123263,
-          "name": "Camera Grid Pulse | Imag Input",
+          "id": 1796385340444,
+          "name": "WALL SPIEGEL",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 7,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         }
       },
       "imagCamera": {
         "0": {
-          "id": 1796286123058,
-          "name": "Camera Clean",
+          "id": 1796385340276,
+          "name": "IMAG CLEAN",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 1,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         },
         "1": {
-          "id": 1796286123089,
-          "name": "Camera Mono",
+          "id": 1796385340306,
+          "name": "IMAG KONTRAST",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 2,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         },
         "2": {
-          "id": 1796286123124,
-          "name": "Camera Echo",
+          "id": 1796385340337,
+          "name": "IMAG MONO SOFT",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 3,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         },
         "3": {
-          "id": 1796286123163,
-          "name": "Camera Prism",
+          "id": 1796385340369,
+          "name": "IMAG EISBLAU",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 4,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         },
         "4": {
-          "id": 1796286123202,
-          "name": "Camera RGB Stutter",
+          "id": 1796385340401,
+          "name": "IMAG WARM",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 5,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         },
         "5": {
-          "id": 1796286123241,
-          "name": "Camera Freeze Hold",
+          "id": 1796385340430,
+          "name": "IMAG RGB SOFT",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 6,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         }
       },
       "input": null,
@@ -2084,136 +2084,149 @@
       ],
       "mainCamera": {
         "0": {
-          "id": 1796149977534,
-          "name": "Camera Clean | Imag Input",
+          "id": 1796385340262,
+          "name": "WALL CLEAN",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
-          "column": 13,
+          "column": 1,
           "source": "Video Router",
-          "target": 1796053322106
+          "target": 1796053322106,
+          "owner": 20
         },
         "1": {
-          "id": 1796149977964,
-          "name": "Camera Mono | Imag Input",
+          "id": 1796385340292,
+          "name": "WALL MONO SOFT",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
-          "column": 14,
+          "column": 2,
           "source": "Video Router",
-          "target": 1796053322106
+          "target": 1796053322106,
+          "owner": 20
         },
         "2": {
-          "id": 1796149978409,
-          "name": "Camera Echo | Imag Input",
+          "id": 1796385340326,
+          "name": "WALL KONTRAST",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
-          "column": 15,
+          "column": 3,
           "source": "Video Router",
-          "target": 1796053322106
+          "target": 1796053322106,
+          "owner": 20
         },
         "3": {
-          "id": 1796149978885,
-          "name": "Camera Mirror | Imag Input",
+          "id": 1796385340358,
+          "name": "WALL EISBLAU",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
-          "column": 16,
+          "column": 4,
           "source": "Video Router",
-          "target": 1796053322106
+          "target": 1796053322106,
+          "owner": 20
         },
         "4": {
-          "id": 1796149979386,
-          "name": "Camera RGB | Imag Input",
+          "id": 1796385340390,
+          "name": "WALL WARM",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
-          "column": 17,
+          "column": 5,
           "source": "Video Router",
-          "target": 1796053322106
+          "target": 1796053322106,
+          "owner": 20
         },
         "5": {
-          "id": 1796149979906,
-          "name": "Camera Pop Tiles | Imag Input",
+          "id": 1796385340419,
+          "name": "WALL RGB SOFT",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
-          "column": 18,
+          "column": 6,
           "source": "Video Router",
-          "target": 1796053322106
+          "target": 1796053322106,
+          "owner": 20
         },
         "6": {
-          "id": 1796149980449,
-          "name": "Camera Grid Pulse | Imag Input",
+          "id": 1796385340444,
+          "name": "WALL SPIEGEL",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
-          "column": 19,
+          "column": 7,
           "source": "Video Router",
-          "target": 1796053322106
+          "target": 1796053322106,
+          "owner": 20
         }
       },
       "imagCamera": {
         "0": {
-          "id": 1796149603301,
-          "name": "Camera Clean",
+          "id": 1796385340276,
+          "name": "IMAG CLEAN",
           "path": null,
-          "layer_id": 1796053324931,
-          "layer": 9,
+          "layer_id": 1796053324313,
+          "layer": 8,
           "column": 1,
           "source": "Video Router",
-          "target": 1796053324931
+          "target": 1796053324313,
+          "owner": 20
         },
         "1": {
-          "id": 1796149603333,
-          "name": "Camera Mono",
+          "id": 1796385340306,
+          "name": "IMAG KONTRAST",
           "path": null,
-          "layer_id": 1796053324931,
-          "layer": 9,
+          "layer_id": 1796053324313,
+          "layer": 8,
           "column": 2,
           "source": "Video Router",
-          "target": 1796053324931
+          "target": 1796053324313,
+          "owner": 20
         },
         "2": {
-          "id": 1796149603373,
-          "name": "Camera Echo",
+          "id": 1796385340337,
+          "name": "IMAG MONO SOFT",
           "path": null,
-          "layer_id": 1796053324931,
-          "layer": 9,
+          "layer_id": 1796053324313,
+          "layer": 8,
           "column": 3,
           "source": "Video Router",
-          "target": 1796053324931
+          "target": 1796053324313,
+          "owner": 20
         },
         "3": {
-          "id": 1796149603413,
-          "name": "Camera Prism",
+          "id": 1796385340369,
+          "name": "IMAG EISBLAU",
           "path": null,
-          "layer_id": 1796053324931,
-          "layer": 9,
+          "layer_id": 1796053324313,
+          "layer": 8,
           "column": 4,
           "source": "Video Router",
-          "target": 1796053324931
+          "target": 1796053324313,
+          "owner": 20
         },
         "4": {
-          "id": 1796149603457,
-          "name": "Camera RGB Stutter",
+          "id": 1796385340401,
+          "name": "IMAG WARM",
           "path": null,
-          "layer_id": 1796053324931,
-          "layer": 9,
+          "layer_id": 1796053324313,
+          "layer": 8,
           "column": 5,
           "source": "Video Router",
-          "target": 1796053324931
+          "target": 1796053324313,
+          "owner": 20
         },
         "5": {
-          "id": 1796149603497,
-          "name": "Camera Freeze Hold",
+          "id": 1796385340430,
+          "name": "IMAG RGB SOFT",
           "path": null,
-          "layer_id": 1796053324931,
-          "layer": 9,
+          "layer_id": 1796053324313,
+          "layer": 8,
           "column": 6,
           "source": "Video Router",
-          "target": 1796053324931
+          "target": 1796053324313,
+          "owner": 20
         }
       },
       "input": {
@@ -2514,136 +2527,149 @@
       ],
       "mainCamera": {
         "0": {
-          "id": 1796286123046,
-          "name": "Camera Clean | Imag Input",
+          "id": 1796385340262,
+          "name": "WALL CLEAN",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 1,
           "source": "Video Router",
-          "target": 1796053322106
+          "target": 1796053322106,
+          "owner": 20
         },
         "1": {
-          "id": 1796286123076,
-          "name": "Camera Mono | Imag Input",
+          "id": 1796385340292,
+          "name": "WALL MONO SOFT",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 2,
           "source": "Video Router",
-          "target": 1796053322106
+          "target": 1796053322106,
+          "owner": 20
         },
         "2": {
-          "id": 1796286123111,
-          "name": "Camera Echo | Imag Input",
+          "id": 1796385340326,
+          "name": "WALL KONTRAST",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 3,
           "source": "Video Router",
-          "target": 1796053322106
+          "target": 1796053322106,
+          "owner": 20
         },
         "3": {
-          "id": 1796286123150,
-          "name": "Camera Mirror | Imag Input",
+          "id": 1796385340358,
+          "name": "WALL EISBLAU",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 4,
           "source": "Video Router",
-          "target": 1796053322106
+          "target": 1796053322106,
+          "owner": 20
         },
         "4": {
-          "id": 1796286123189,
-          "name": "Camera RGB | Imag Input",
+          "id": 1796385340390,
+          "name": "WALL WARM",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 5,
           "source": "Video Router",
-          "target": 1796053322106
+          "target": 1796053322106,
+          "owner": 20
         },
         "5": {
-          "id": 1796286123228,
-          "name": "Camera Pop Tiles | Imag Input",
+          "id": 1796385340419,
+          "name": "WALL RGB SOFT",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 6,
           "source": "Video Router",
-          "target": 1796053322106
+          "target": 1796053322106,
+          "owner": 20
         },
         "6": {
-          "id": 1796286123263,
-          "name": "Camera Grid Pulse | Imag Input",
+          "id": 1796385340444,
+          "name": "WALL SPIEGEL",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 7,
           "source": "Video Router",
-          "target": 1796053322106
+          "target": 1796053322106,
+          "owner": 20
         }
       },
       "imagCamera": {
         "0": {
-          "id": 1796286123058,
-          "name": "Camera Clean",
+          "id": 1796385340276,
+          "name": "IMAG CLEAN",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 1,
           "source": "Video Router",
-          "target": 1796053324313
+          "target": 1796053324313,
+          "owner": 20
         },
         "1": {
-          "id": 1796286123089,
-          "name": "Camera Mono",
+          "id": 1796385340306,
+          "name": "IMAG KONTRAST",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 2,
           "source": "Video Router",
-          "target": 1796053324313
+          "target": 1796053324313,
+          "owner": 20
         },
         "2": {
-          "id": 1796286123124,
-          "name": "Camera Echo",
+          "id": 1796385340337,
+          "name": "IMAG MONO SOFT",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 3,
           "source": "Video Router",
-          "target": 1796053324313
+          "target": 1796053324313,
+          "owner": 20
         },
         "3": {
-          "id": 1796286123163,
-          "name": "Camera Prism",
+          "id": 1796385340369,
+          "name": "IMAG EISBLAU",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 4,
           "source": "Video Router",
-          "target": 1796053324313
+          "target": 1796053324313,
+          "owner": 20
         },
         "4": {
-          "id": 1796286123202,
-          "name": "Camera RGB Stutter",
+          "id": 1796385340401,
+          "name": "IMAG WARM",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 5,
           "source": "Video Router",
-          "target": 1796053324313
+          "target": 1796053324313,
+          "owner": 20
         },
         "5": {
-          "id": 1796286123241,
-          "name": "Camera Freeze Hold",
+          "id": 1796385340430,
+          "name": "IMAG RGB SOFT",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 6,
           "source": "Video Router",
-          "target": 1796053324313
+          "target": 1796053324313,
+          "owner": 20
         }
       },
       "input": {
@@ -2935,143 +2961,149 @@
       ],
       "mainCamera": {
         "0": {
-          "id": 1796286123046,
-          "name": "Camera Clean | Imag Input",
+          "id": 1796385340262,
+          "name": "WALL CLEAN",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 1,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "1": {
-          "id": 1796286123076,
-          "name": "Camera Mono | Imag Input",
+          "id": 1796385340292,
+          "name": "WALL MONO SOFT",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 2,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "2": {
-          "id": 1796286123111,
-          "name": "Camera Echo | Imag Input",
+          "id": 1796385340326,
+          "name": "WALL KONTRAST",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 3,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "3": {
-          "id": 1796286123150,
-          "name": "Camera Mirror | Imag Input",
+          "id": 1796385340358,
+          "name": "WALL EISBLAU",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 4,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "4": {
-          "id": 1796286123189,
-          "name": "Camera RGB | Imag Input",
+          "id": 1796385340390,
+          "name": "WALL WARM",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 5,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "5": {
-          "id": 1796286123228,
-          "name": "Camera Pop Tiles | Imag Input",
+          "id": 1796385340419,
+          "name": "WALL RGB SOFT",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 6,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "6": {
-          "id": 1796286123263,
-          "name": "Camera Grid Pulse | Imag Input",
+          "id": 1796385340444,
+          "name": "WALL SPIEGEL",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 7,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         }
       },
       "imagCamera": {
         "0": {
-          "id": 1796054772852,
-          "name": "Camera Clean",
+          "id": 1796385340276,
+          "name": "IMAG CLEAN",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 1,
           "source": "Video Router",
-          "target": 1796053324313
+          "target": 1796053324313,
+          "owner": 20
         },
         "1": {
-          "id": 1796054772882,
-          "name": "Camera Mono",
+          "id": 1796385340306,
+          "name": "IMAG KONTRAST",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 2,
           "source": "Video Router",
-          "target": 1796053324313
+          "target": 1796053324313,
+          "owner": 20
         },
         "2": {
-          "id": 1796054772920,
-          "name": "Camera Echo",
+          "id": 1796385340337,
+          "name": "IMAG MONO SOFT",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 3,
           "source": "Video Router",
-          "target": 1796053324313
+          "target": 1796053324313,
+          "owner": 20
         },
         "3": {
-          "id": 1796054772958,
-          "name": "Camera Prism",
+          "id": 1796385340369,
+          "name": "IMAG EISBLAU",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 4,
           "source": "Video Router",
-          "target": 1796053324313
+          "target": 1796053324313,
+          "owner": 20
         },
         "4": {
-          "id": 1796054773000,
-          "name": "Camera RGB Stutter",
+          "id": 1796385340401,
+          "name": "IMAG WARM",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 5,
           "source": "Video Router",
-          "target": 1796053324313
+          "target": 1796053324313,
+          "owner": 20
         },
         "5": {
-          "id": 1796054773038,
-          "name": "Camera Freeze Hold",
+          "id": 1796385340430,
+          "name": "IMAG RGB SOFT",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 6,
           "source": "Video Router",
-          "target": 1796053324313
+          "target": 1796053324313,
+          "owner": 20
         }
       },
       "input": {
@@ -3295,143 +3327,149 @@
       ],
       "mainCamera": {
         "0": {
-          "id": 1796286123046,
-          "name": "Camera Clean | Imag Input",
+          "id": 1796385340262,
+          "name": "WALL CLEAN",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 1,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "1": {
-          "id": 1796286123076,
-          "name": "Camera Mono | Imag Input",
+          "id": 1796385340292,
+          "name": "WALL MONO SOFT",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 2,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "2": {
-          "id": 1796286123111,
-          "name": "Camera Echo | Imag Input",
+          "id": 1796385340326,
+          "name": "WALL KONTRAST",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 3,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "3": {
-          "id": 1796286123150,
-          "name": "Camera Mirror | Imag Input",
+          "id": 1796385340358,
+          "name": "WALL EISBLAU",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 4,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "4": {
-          "id": 1796286123189,
-          "name": "Camera RGB | Imag Input",
+          "id": 1796385340390,
+          "name": "WALL WARM",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 5,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "5": {
-          "id": 1796286123228,
-          "name": "Camera Pop Tiles | Imag Input",
+          "id": 1796385340419,
+          "name": "WALL RGB SOFT",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 6,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "6": {
-          "id": 1796286123263,
-          "name": "Camera Grid Pulse | Imag Input",
+          "id": 1796385340444,
+          "name": "WALL SPIEGEL",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 7,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         }
       },
       "imagCamera": {
         "0": {
-          "id": 1796286122044,
-          "name": "Camera Clean",
+          "id": 1796385340276,
+          "name": "IMAG CLEAN",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 1,
           "source": "Video Router",
-          "target": 1796053324313
+          "target": 1796053324313,
+          "owner": 20
         },
         "1": {
-          "id": 1796286122073,
-          "name": "Camera Mono",
+          "id": 1796385340306,
+          "name": "IMAG KONTRAST",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 2,
           "source": "Video Router",
-          "target": 1796053324313
+          "target": 1796053324313,
+          "owner": 20
         },
         "2": {
-          "id": 1796286122106,
-          "name": "Camera Echo",
+          "id": 1796385340337,
+          "name": "IMAG MONO SOFT",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 3,
           "source": "Video Router",
-          "target": 1796053324313
+          "target": 1796053324313,
+          "owner": 20
         },
         "3": {
-          "id": 1796286122143,
-          "name": "Camera Prism",
+          "id": 1796385340369,
+          "name": "IMAG EISBLAU",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 4,
           "source": "Video Router",
-          "target": 1796053324313
+          "target": 1796053324313,
+          "owner": 20
         },
         "4": {
-          "id": 1796286122180,
-          "name": "Camera RGB Stutter",
+          "id": 1796385340401,
+          "name": "IMAG WARM",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 5,
           "source": "Video Router",
-          "target": 1796053324313
+          "target": 1796053324313,
+          "owner": 20
         },
         "5": {
-          "id": 1796286122217,
-          "name": "Camera Freeze Hold",
+          "id": 1796385340430,
+          "name": "IMAG RGB SOFT",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 6,
           "source": "Video Router",
-          "target": 1796053324313
+          "target": 1796053324313,
+          "owner": 20
         }
       },
       "input": {
@@ -3613,149 +3651,149 @@
       ],
       "mainCamera": {
         "0": {
-          "id": 1796286123046,
-          "name": "Camera Clean | Imag Input",
+          "id": 1796385340262,
+          "name": "WALL CLEAN",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 1,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "1": {
-          "id": 1796286123076,
-          "name": "Camera Mono | Imag Input",
+          "id": 1796385340292,
+          "name": "WALL MONO SOFT",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 2,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "2": {
-          "id": 1796286123111,
-          "name": "Camera Echo | Imag Input",
+          "id": 1796385340326,
+          "name": "WALL KONTRAST",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 3,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "3": {
-          "id": 1796286123150,
-          "name": "Camera Mirror | Imag Input",
+          "id": 1796385340358,
+          "name": "WALL EISBLAU",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 4,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "4": {
-          "id": 1796286123189,
-          "name": "Camera RGB | Imag Input",
+          "id": 1796385340390,
+          "name": "WALL WARM",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 5,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "5": {
-          "id": 1796286123228,
-          "name": "Camera Pop Tiles | Imag Input",
+          "id": 1796385340419,
+          "name": "WALL RGB SOFT",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 6,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "6": {
-          "id": 1796286123263,
-          "name": "Camera Grid Pulse | Imag Input",
+          "id": 1796385340444,
+          "name": "WALL SPIEGEL",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 7,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         }
       },
       "imagCamera": {
         "0": {
-          "id": 1796286123058,
-          "name": "Camera Clean",
+          "id": 1796385340276,
+          "name": "IMAG CLEAN",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 1,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         },
         "1": {
-          "id": 1796286123089,
-          "name": "Camera Mono",
+          "id": 1796385340306,
+          "name": "IMAG KONTRAST",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 2,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         },
         "2": {
-          "id": 1796286123124,
-          "name": "Camera Echo",
+          "id": 1796385340337,
+          "name": "IMAG MONO SOFT",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 3,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         },
         "3": {
-          "id": 1796286123163,
-          "name": "Camera Prism",
+          "id": 1796385340369,
+          "name": "IMAG EISBLAU",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 4,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         },
         "4": {
-          "id": 1796286123202,
-          "name": "Camera RGB Stutter",
+          "id": 1796385340401,
+          "name": "IMAG WARM",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 5,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         },
         "5": {
-          "id": 1796286123241,
-          "name": "Camera Freeze Hold",
+          "id": 1796385340430,
+          "name": "IMAG RGB SOFT",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 6,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         }
       },
       "input": null,
@@ -3917,149 +3955,149 @@
       "cues": [],
       "mainCamera": {
         "0": {
-          "id": 1796286123046,
-          "name": "Camera Clean | Imag Input",
+          "id": 1796385340262,
+          "name": "WALL CLEAN",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 1,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "1": {
-          "id": 1796286123076,
-          "name": "Camera Mono | Imag Input",
+          "id": 1796385340292,
+          "name": "WALL MONO SOFT",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 2,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "2": {
-          "id": 1796286123111,
-          "name": "Camera Echo | Imag Input",
+          "id": 1796385340326,
+          "name": "WALL KONTRAST",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 3,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "3": {
-          "id": 1796286123150,
-          "name": "Camera Mirror | Imag Input",
+          "id": 1796385340358,
+          "name": "WALL EISBLAU",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 4,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "4": {
-          "id": 1796286123189,
-          "name": "Camera RGB | Imag Input",
+          "id": 1796385340390,
+          "name": "WALL WARM",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 5,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "5": {
-          "id": 1796286123228,
-          "name": "Camera Pop Tiles | Imag Input",
+          "id": 1796385340419,
+          "name": "WALL RGB SOFT",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 6,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "6": {
-          "id": 1796286123263,
-          "name": "Camera Grid Pulse | Imag Input",
+          "id": 1796385340444,
+          "name": "WALL SPIEGEL",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 7,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         }
       },
       "imagCamera": {
         "0": {
-          "id": 1796286123058,
-          "name": "Camera Clean",
+          "id": 1796385340276,
+          "name": "IMAG CLEAN",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 1,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         },
         "1": {
-          "id": 1796286123089,
-          "name": "Camera Mono",
+          "id": 1796385340306,
+          "name": "IMAG KONTRAST",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 2,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         },
         "2": {
-          "id": 1796286123124,
-          "name": "Camera Echo",
+          "id": 1796385340337,
+          "name": "IMAG MONO SOFT",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 3,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         },
         "3": {
-          "id": 1796286123163,
-          "name": "Camera Prism",
+          "id": 1796385340369,
+          "name": "IMAG EISBLAU",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 4,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         },
         "4": {
-          "id": 1796286123202,
-          "name": "Camera RGB Stutter",
+          "id": 1796385340401,
+          "name": "IMAG WARM",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 5,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         },
         "5": {
-          "id": 1796286123241,
-          "name": "Camera Freeze Hold",
+          "id": 1796385340430,
+          "name": "IMAG RGB SOFT",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 6,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         }
       },
       "input": null,
@@ -5210,143 +5248,149 @@
       ],
       "mainCamera": {
         "0": {
-          "id": 1796286123046,
-          "name": "Camera Clean | Imag Input",
+          "id": 1796385340262,
+          "name": "WALL CLEAN",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 1,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "1": {
-          "id": 1796286123076,
-          "name": "Camera Mono | Imag Input",
+          "id": 1796385340292,
+          "name": "WALL MONO SOFT",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 2,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "2": {
-          "id": 1796286123111,
-          "name": "Camera Echo | Imag Input",
+          "id": 1796385340326,
+          "name": "WALL KONTRAST",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 3,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "3": {
-          "id": 1796286123150,
-          "name": "Camera Mirror | Imag Input",
+          "id": 1796385340358,
+          "name": "WALL EISBLAU",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 4,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "4": {
-          "id": 1796286123189,
-          "name": "Camera RGB | Imag Input",
+          "id": 1796385340390,
+          "name": "WALL WARM",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 5,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "5": {
-          "id": 1796286123228,
-          "name": "Camera Pop Tiles | Imag Input",
+          "id": 1796385340419,
+          "name": "WALL RGB SOFT",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 6,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "6": {
-          "id": 1796286123263,
-          "name": "Camera Grid Pulse | Imag Input",
+          "id": 1796385340444,
+          "name": "WALL SPIEGEL",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 7,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         }
       },
       "imagCamera": {
         "0": {
-          "id": 1796286266281,
-          "name": "Camera Clean",
+          "id": 1796385340276,
+          "name": "IMAG CLEAN",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 1,
           "source": "Video Router",
-          "target": 1796053324313
+          "target": 1796053324313,
+          "owner": 20
         },
         "1": {
-          "id": 1796286266299,
-          "name": "Camera Mono",
+          "id": 1796385340306,
+          "name": "IMAG KONTRAST",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 2,
           "source": "Video Router",
-          "target": 1796053324313
+          "target": 1796053324313,
+          "owner": 20
         },
         "2": {
-          "id": 1796286266321,
-          "name": "Camera Echo",
+          "id": 1796385340337,
+          "name": "IMAG MONO SOFT",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 3,
           "source": "Video Router",
-          "target": 1796053324313
+          "target": 1796053324313,
+          "owner": 20
         },
         "3": {
-          "id": 1796286266347,
-          "name": "Camera Prism",
+          "id": 1796385340369,
+          "name": "IMAG EISBLAU",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 4,
           "source": "Video Router",
-          "target": 1796053324313
+          "target": 1796053324313,
+          "owner": 20
         },
         "4": {
-          "id": 1796286266373,
-          "name": "Camera RGB Stutter",
+          "id": 1796385340401,
+          "name": "IMAG WARM",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 5,
           "source": "Video Router",
-          "target": 1796053324313
+          "target": 1796053324313,
+          "owner": 20
         },
         "5": {
-          "id": 1796286266399,
-          "name": "Camera Freeze Hold",
+          "id": 1796385340430,
+          "name": "IMAG RGB SOFT",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 6,
           "source": "Video Router",
-          "target": 1796053324313
+          "target": 1796053324313,
+          "owner": 20
         }
       },
       "input": {
@@ -6033,153 +6077,400 @@
       "cues": [],
       "mainCamera": {
         "0": {
-          "id": 1796286123046,
-          "name": "Camera Clean | Imag Input",
+          "id": 1796385340262,
+          "name": "WALL CLEAN",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 1,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "1": {
-          "id": 1796286123076,
-          "name": "Camera Mono | Imag Input",
+          "id": 1796385340292,
+          "name": "WALL MONO SOFT",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 2,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "2": {
-          "id": 1796286123111,
-          "name": "Camera Echo | Imag Input",
+          "id": 1796385340326,
+          "name": "WALL KONTRAST",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 3,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "3": {
-          "id": 1796286123150,
-          "name": "Camera Mirror | Imag Input",
+          "id": 1796385340358,
+          "name": "WALL EISBLAU",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 4,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "4": {
-          "id": 1796286123189,
-          "name": "Camera RGB | Imag Input",
+          "id": 1796385340390,
+          "name": "WALL WARM",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 5,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "5": {
-          "id": 1796286123228,
-          "name": "Camera Pop Tiles | Imag Input",
+          "id": 1796385340419,
+          "name": "WALL RGB SOFT",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 6,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         },
         "6": {
-          "id": 1796286123263,
-          "name": "Camera Grid Pulse | Imag Input",
+          "id": 1796385340444,
+          "name": "WALL SPIEGEL",
           "path": null,
           "layer_id": 1796053322106,
           "layer": 4,
           "column": 7,
           "source": "Video Router",
           "target": 1796053322106,
-          "owner": 13
+          "owner": 20
         }
       },
       "imagCamera": {
         "0": {
-          "id": 1796286123058,
-          "name": "Camera Clean",
+          "id": 1796385340276,
+          "name": "IMAG CLEAN",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 1,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         },
         "1": {
-          "id": 1796286123089,
-          "name": "Camera Mono",
+          "id": 1796385340306,
+          "name": "IMAG KONTRAST",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 2,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         },
         "2": {
-          "id": 1796286123124,
-          "name": "Camera Echo",
+          "id": 1796385340337,
+          "name": "IMAG MONO SOFT",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 3,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         },
         "3": {
-          "id": 1796286123163,
-          "name": "Camera Prism",
+          "id": 1796385340369,
+          "name": "IMAG EISBLAU",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 4,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         },
         "4": {
-          "id": 1796286123202,
-          "name": "Camera RGB Stutter",
+          "id": 1796385340401,
+          "name": "IMAG WARM",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 5,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         },
         "5": {
-          "id": 1796286123241,
-          "name": "Camera Freeze Hold",
+          "id": 1796385340430,
+          "name": "IMAG RGB SOFT",
           "path": null,
           "layer_id": 1796053324313,
           "layer": 8,
           "column": 6,
           "source": "Video Router",
           "target": 1796053324313,
-          "owner": 13
+          "owner": 20
         }
       },
       "input": null,
       "anchors": [],
+      "banks": 1
+    },
+    {
+      "number": 20,
+      "id": 1796385340249,
+      "name": "Kamera FX Live",
+      "emergency": false,
+      "ad": false,
+      "capacity": 9,
+      "cues": [],
+      "mainCamera": {
+        "0": {
+          "id": 1796385340262,
+          "name": "WALL CLEAN",
+          "path": null,
+          "layer_id": 1796053322106,
+          "layer": 4,
+          "column": 1,
+          "source": "Video Router",
+          "target": 1796053322106,
+          "owner": 20
+        },
+        "1": {
+          "id": 1796385340292,
+          "name": "WALL MONO SOFT",
+          "path": null,
+          "layer_id": 1796053322106,
+          "layer": 4,
+          "column": 2,
+          "source": "Video Router",
+          "target": 1796053322106,
+          "owner": 20
+        },
+        "2": {
+          "id": 1796385340326,
+          "name": "WALL KONTRAST",
+          "path": null,
+          "layer_id": 1796053322106,
+          "layer": 4,
+          "column": 3,
+          "source": "Video Router",
+          "target": 1796053322106,
+          "owner": 20
+        },
+        "3": {
+          "id": 1796385340358,
+          "name": "WALL EISBLAU",
+          "path": null,
+          "layer_id": 1796053322106,
+          "layer": 4,
+          "column": 4,
+          "source": "Video Router",
+          "target": 1796053322106,
+          "owner": 20
+        },
+        "4": {
+          "id": 1796385340390,
+          "name": "WALL WARM",
+          "path": null,
+          "layer_id": 1796053322106,
+          "layer": 4,
+          "column": 5,
+          "source": "Video Router",
+          "target": 1796053322106,
+          "owner": 20
+        },
+        "5": {
+          "id": 1796385340419,
+          "name": "WALL RGB SOFT",
+          "path": null,
+          "layer_id": 1796053322106,
+          "layer": 4,
+          "column": 6,
+          "source": "Video Router",
+          "target": 1796053322106,
+          "owner": 20
+        },
+        "6": {
+          "id": 1796385340444,
+          "name": "WALL SPIEGEL",
+          "path": null,
+          "layer_id": 1796053322106,
+          "layer": 4,
+          "column": 7,
+          "source": "Video Router",
+          "target": 1796053322106,
+          "owner": 20
+        }
+      },
+      "imagCamera": {
+        "0": {
+          "id": 1796385340276,
+          "name": "IMAG CLEAN",
+          "path": null,
+          "layer_id": 1796053324313,
+          "layer": 8,
+          "column": 1,
+          "source": "Video Router",
+          "target": 1796053324313,
+          "owner": 20
+        },
+        "1": {
+          "id": 1796385340306,
+          "name": "IMAG KONTRAST",
+          "path": null,
+          "layer_id": 1796053324313,
+          "layer": 8,
+          "column": 2,
+          "source": "Video Router",
+          "target": 1796053324313,
+          "owner": 20
+        },
+        "2": {
+          "id": 1796385340337,
+          "name": "IMAG MONO SOFT",
+          "path": null,
+          "layer_id": 1796053324313,
+          "layer": 8,
+          "column": 3,
+          "source": "Video Router",
+          "target": 1796053324313,
+          "owner": 20
+        },
+        "3": {
+          "id": 1796385340369,
+          "name": "IMAG EISBLAU",
+          "path": null,
+          "layer_id": 1796053324313,
+          "layer": 8,
+          "column": 4,
+          "source": "Video Router",
+          "target": 1796053324313,
+          "owner": 20
+        },
+        "4": {
+          "id": 1796385340401,
+          "name": "IMAG WARM",
+          "path": null,
+          "layer_id": 1796053324313,
+          "layer": 8,
+          "column": 5,
+          "source": "Video Router",
+          "target": 1796053324313,
+          "owner": 20
+        },
+        "5": {
+          "id": 1796385340430,
+          "name": "IMAG RGB SOFT",
+          "path": null,
+          "layer_id": 1796053324313,
+          "layer": 8,
+          "column": 6,
+          "source": "Video Router",
+          "target": 1796053324313,
+          "owner": 20
+        }
+      },
+      "input": {
+        "id": 1796385340271,
+        "name": "DeckLink 8K Pro (4) - SDI 4",
+        "path": null,
+        "layer_id": 1796053323650,
+        "layer": 7,
+        "column": 1,
+        "source": "DeckLink 8K Pro (4) - SDI 4",
+        "target": 1796053323650
+      },
+      "anchors": [
+        {
+          "id": 1796385340262,
+          "path": null,
+          "source": "Video Router",
+          "layer_id": 1796053322106
+        },
+        {
+          "id": 1796385340292,
+          "path": null,
+          "source": "Video Router",
+          "layer_id": 1796053322106
+        },
+        {
+          "id": 1796385340326,
+          "path": null,
+          "source": "Video Router",
+          "layer_id": 1796053322106
+        },
+        {
+          "id": 1796385340358,
+          "path": null,
+          "source": "Video Router",
+          "layer_id": 1796053322106
+        },
+        {
+          "id": 1796385340390,
+          "path": null,
+          "source": "Video Router",
+          "layer_id": 1796053322106
+        },
+        {
+          "id": 1796385340419,
+          "path": null,
+          "source": "Video Router",
+          "layer_id": 1796053322106
+        },
+        {
+          "id": 1796385340444,
+          "path": null,
+          "source": "Video Router",
+          "layer_id": 1796053322106
+        },
+        {
+          "id": 1796385340276,
+          "path": null,
+          "source": "Video Router",
+          "layer_id": 1796053324313
+        },
+        {
+          "id": 1796385340306,
+          "path": null,
+          "source": "Video Router",
+          "layer_id": 1796053324313
+        },
+        {
+          "id": 1796385340337,
+          "path": null,
+          "source": "Video Router",
+          "layer_id": 1796053324313
+        },
+        {
+          "id": 1796385340369,
+          "path": null,
+          "source": "Video Router",
+          "layer_id": 1796053324313
+        },
+        {
+          "id": 1796385340401,
+          "path": null,
+          "source": "Video Router",
+          "layer_id": 1796053324313
+        },
+        {
+          "id": 1796385340430,
+          "path": null,
+          "source": "Video Router",
+          "layer_id": 1796053324313
+        }
+      ],
       "banks": 1
     }
   ]

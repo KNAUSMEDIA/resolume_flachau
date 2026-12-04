@@ -16,10 +16,11 @@ Diese Belegung gehört ausschließlich zur Komposition `Flachau_2026_FREITAG_V2`
 | 17 | Utility |
 | 18 | VJ Reserve |
 | 19 | empty |
+| 20 | Kamera FX Live |
 
-Die Seiten 10 bis 19 sind für das Show-Stream-Deck XL `A00NA43330VNFN` und den XL-Emulator freigegeben. Jede Seite nutzt 8 Spalten und 4 Reihen. Links stehen immer `UP`, `PAGE/HOME`, `DOWN` und unten `NOTFALL`. Reihe 3 enthält an denselben sieben Positionen die Content-Wall-Kameraeffekte; Reihe 4 enthält die IMAG-Kameraeffekte. Die neun Clip-Tasten liegen in den ersten zwei Reihen. `BANK` blättert innerhalb eines Reiters.
+Die Seiten 10 bis 20 sind für das Show-Stream-Deck XL `A00NA43330VNFN` und den XL-Emulator freigegeben. Jede Seite nutzt 8 Spalten und 4 Reihen. Links stehen immer `UP`, `PAGE/HOME`, `DOWN` und unten `NOTFALL`. Reihe 3 enthält an denselben sieben Positionen die Content-Wall-Kameraeffekte; Reihe 4 enthält die IMAG-Kameraeffekte. Die neun Clip-Tasten liegen in den ersten zwei Reihen. `BANK` blättert innerhalb eines Reiters.
 
-Die Kameratasten starten bei Bedarf automatisch den Live-Eingang. Auf Lou Bega, Boney M und den anderen Reitern ohne eigene Content-Kameraeffekte werden die vorhandenen LOONA-Effekte verwendet. Ein neues Content-Visual beendet die vorherige Content-Kamera; eine neue Content-Kamera beendet das vorherige Visual. IMAG-Look und IMAG-Overlay können absichtlich zusammenlaufen. `IMAG FX AUS` entfernt den Look und lässt den Live-Eingang aktiv. Die Notfalltaste öffnet die Notfallseite, startet aber noch keine Meldung.
+Die Kameratasten starten bei Bedarf automatisch den Live-Eingang. Auf allen Seiten nutzen sie die leichten Presets aus `Kamera FX Live`, auch wenn ein Künstlerreiter ausgewählt ist. Auf der Content Wall stehen Clean, Mono, Kontrast, Eisblau, Warm, RGB Soft und Spiegel bereit; auf IMAG Clean, Kontrast, Mono, Eisblau, Warm, RGB Soft und Live. Die Presets verwenden keine zeitlichen Effekte wie Trails, Stop Motion oder Freeze; die Video Router arbeiten mit 1920 × 1080 Pixeln. Die tatsächliche Ausgabe-Bildrate muss während einer Probe im Resolume-FPS-Monitor geprüft werden. Ein neues Content-Visual beendet die vorherige Content-Kamera; eine neue Content-Kamera beendet das vorherige Visual. IMAG-Look und IMAG-Overlay können absichtlich zusammenlaufen. `IMAG FX AUS` entfernt den Look und lässt den Live-Eingang aktiv. Die Notfalltaste öffnet die Notfallseite, startet aber noch keine Meldung.
 
 Beim Blättern bleibt das laufende Bild stehen. Wenn mehrere Seitentasten kurz nacheinander gedrückt werden, gilt die letzte Auswahl; ältere noch ladende Anforderungen werden abgebrochen.
 
